@@ -1,0 +1,4 @@
+tier,n_genes,pct_genome,tcga_laml_median_r,tcga_laml_pct_fail_r_lt_05,oxford_133_pct_fail_r_lt_05,oxford_mds_fc_r,aml_pb_high_dropout_pct,seqc_qpcr_severe_err_pct
+Tier 1 (High Reliability),6451,35.6,0.595,35.0,4.1,0.6263,11.6,20.5
+Tier 2 (Moderate / Caution),8573,47.3,0.3523,62.2,35.9,0.5778,68.6,43.8
+Tier 3 (Low / High-Risk),3111,17.2,0.1487,79.7,55.6,0.5475,94.7,62.7

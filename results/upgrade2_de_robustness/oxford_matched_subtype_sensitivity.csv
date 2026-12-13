@@ -1,0 +1,6 @@
+comparison,n_genes,log2FC_pearson_r,log2FC_spearman_rho,ols_slope_arr_on_rna,stat_pearson_r,stat_spearman_rho,sign_agree_all,deg_n_a,deg_n_b,deg_overlap,deg_jaccard,cat100_lfc,cat500_lfc,rbo_lfc,cat100_stat,cat500_stat,rbo_stat
+All MDS vs HD (limma vs voom),15129,0.4714,0.4638,0.1732,0.5459,0.5046,0.6607,84,722,61,0.0819,0.24,0.19,0.1862,0.31,0.23,0.2761
+RARS vs HD vs SF3B1-mut vs HD (voom),15129,0.5188,0.5697,0.2068,0.6511,0.6307,0.6998,206,1181,102,0.0794,0.16,0.172,0.0696,0.06,0.156,0.0431
+RARS vs HD vs SF3B1-mut vs HD (NB),15129,0.5814,0.5906,0.3363,0.6432,0.6261,0.7115,206,1074,119,0.1025,0.11,0.246,0.0503,0.08,0.202,0.0466
+Within-MDS: RARS/Non vs SF3B1/WT (voom),15129,0.5667,0.6211,0.2651,0.73,0.7003,0.7396,100,782,83,0.1039,0.27,0.242,0.2286,0.36,0.364,0.2091
+Within-MDS: RARS/Non vs SF3B1/WT (NB),15129,0.5763,0.6198,0.376,0.7159,0.6877,0.7227,100,427,34,0.069,0.08,0.186,0.0505,0.21,0.276,0.1207

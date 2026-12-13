@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="820" viewBox="0 0 1280 820">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>.title{font:700 18px "Segoe UI",Arial,sans-serif;fill:#0f172a}.sub{font:400 12px "Segoe UI",Arial,sans-serif;fill:#475569}.ptitle{font:700 14px "Segoe UI",Arial,sans-serif;fill:#1e293b}.lbl{font:400 11px "Segoe UI",Arial,sans-serif;fill:#334155}.lblb{font:600 11px "Segoe UI",Arial,sans-serif;fill:#0f172a}.num{font:600 10.5px "Segoe UI",Arial,sans-serif;fill:#0f172a}</style>
+<text x="28" y="32" class="title">Upgrade 2: Field-Standard Statistical Engines (limma-eBayes, TMM+voom, DESeq2-NB) &amp; Equal-N / Subtype Sensitivity</text>
+<text x="28" y="50" class="sub">Cross-platform discordance persists across Welch t-test, Smyth limma-eBayes, TMM+limma-voom, and DESeq2-style NB-GLM; 100x equal-N bootstrap &amp; matched-subtype checks</text>
+<rect x="28" y="72" width="600" height="340" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="42" y="96" class="ptitle">A. Stage 1B (ImmVar N=371 vs GSE137143 RNA-seq): Engine Robustness</text>
+<line x1="84" y1="350.0" x2="604" y2="350.0" stroke="#e2e8f0"/>
+<text x="76" y="354.0" text-anchor="end" class="lbl">0.00</text>
+<line x1="84" y1="295.0" x2="604" y2="295.0" stroke="#e2e8f0"/>
+<text x="76" y="299.0" text-anchor="end" class="lbl">0.25</text>
+<line x1="84" y1="240.0" x2="604" y2="240.0" stroke="#e2e8f0"/>
+<text x="76" y="244.0" text-anchor="end" class="lbl">0.50</text>
+<line x1="84" y1="185.0" x2="604" y2="185.0" stroke="#e2e8f0"/>
+<text x="76" y="189.0" text-anchor="end" class="lbl">0.75</text>
+<line x1="84" y1="130.0" x2="604" y2="130.0" stroke="#e2e8f0"/>
+<text x="76" y="134.0" text-anchor="end" class="lbl">1.00</text>
+<rect x="96.0" y="152.7" width="22.0" height="197.3" fill="#2563eb" rx="2"/>
+<text x="107.0" y="148.7" text-anchor="middle" class="num">0.90</text>
+<rect x="120.0" y="227.3" width="22.0" height="122.7" fill="#0d9488" rx="2"/>
+<text x="131.0" y="223.3" text-anchor="middle" class="num">0.56</text>
+<rect x="144.0" y="235.6" width="22.0" height="114.4" fill="#f59e0b" rx="2"/>
+<text x="155.0" y="231.6" text-anchor="middle" class="num">0.52</text>
+<rect x="168.0" y="323.6" width="22.0" height="26.4" fill="#dc2626" rx="2"/>
+<text x="179.0" y="319.6" text-anchor="middle" class="num">0.12</text>
+<text x="140.0" y="366" text-anchor="middle" class="lbl">Welch</text>
+<text x="140.0" y="379" text-anchor="middle" class="lbl">vs Welch(TPM)</text>
+<rect x="226.0" y="177.4" width="22.0" height="172.6" fill="#2563eb" rx="2"/>
+<text x="237.0" y="173.4" text-anchor="middle" class="num">0.78</text>
+<rect x="250.0" y="252.2" width="22.0" height="97.8" fill="#0d9488" rx="2"/>
+<text x="261.0" y="248.2" text-anchor="middle" class="num">0.44</text>
+<rect x="274.0" y="325.8" width="22.0" height="24.2" fill="#f59e0b" rx="2"/>
+<text x="285.0" y="321.8" text-anchor="middle" class="num">0.11</text>
+<rect x="298.0" y="339.0" width="22.0" height="11.0" fill="#dc2626" rx="2"/>
+<text x="309.0" y="335.0" text-anchor="middle" class="num">0.05</text>
+<text x="270.0" y="366" text-anchor="middle" class="lbl">limma</text>
+<text x="270.0" y="379" text-anchor="middle" class="lbl">vs TMM+voom</text>
+<rect x="356.0" y="179.6" width="22.0" height="170.4" fill="#2563eb" rx="2"/>
+<text x="367.0" y="175.6" text-anchor="middle" class="num">0.77</text>
+<rect x="380.0" y="250.7" width="22.0" height="99.3" fill="#0d9488" rx="2"/>
+<text x="391.0" y="246.7" text-anchor="middle" class="num">0.45</text>
+<rect x="404.0" y="332.4" width="22.0" height="17.6" fill="#f59e0b" rx="2"/>
+<text x="415.0" y="328.4" text-anchor="middle" class="num">0.08</text>
+<rect x="428.0" y="341.2" width="22.0" height="8.8" fill="#dc2626" rx="2"/>
+<text x="439.0" y="337.2" text-anchor="middle" class="num">0.04</text>
+<text x="400.0" y="366" text-anchor="middle" class="lbl">limma</text>
+<text x="400.0" y="379" text-anchor="middle" class="lbl">vs DESeq2-NB</text>
+<rect x="486.0" y="130.6" width="22.0" height="219.4" fill="#2563eb" rx="2"/>
+<text x="497.0" y="126.6" text-anchor="middle" class="num">1.00</text>
+<rect x="510.0" y="134.6" width="22.0" height="215.4" fill="#0d9488" rx="2"/>
+<text x="521.0" y="130.6" text-anchor="middle" class="num">0.98</text>
+<rect x="534.0" y="171.8" width="22.0" height="178.2" fill="#f59e0b" rx="2"/>
+<text x="545.0" y="167.8" text-anchor="middle" class="num">0.81</text>
+<rect x="558.0" y="178.4" width="22.0" height="171.6" fill="#dc2626" rx="2"/>
+<text x="569.0" y="174.4" text-anchor="middle" class="num">0.78</text>
+<text x="530.0" y="366" text-anchor="middle" class="lbl">RNA voom</text>
+<text x="530.0" y="379" text-anchor="middle" class="lbl">vs DESeq2-NB</text>
+<rect x="84" y="388" width="11" height="11" fill="#2563eb" rx="2"/>
+<text x="99" y="397" class="lbl">log2FC r</text>
+<rect x="212" y="388" width="11" height="11" fill="#0d9488" rx="2"/>
+<text x="227" y="397" class="lbl">DEG Jaccard</text>
+<rect x="340" y="388" width="11" height="11" fill="#f59e0b" rx="2"/>
+<text x="355" y="397" class="lbl">Top100 |FC|</text>
+<rect x="468" y="388" width="11" height="11" fill="#dc2626" rx="2"/>
+<text x="483" y="397" class="lbl">Top100 |stat|</text>
+<rect x="652" y="72" width="600" height="340" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="666" y="96" class="ptitle">B. Stage 2A (Oxford MDS CD34+): Welch vs limma vs voom vs DESeq2-NB</text>
+<line x1="708" y1="350.0" x2="1228" y2="350.0" stroke="#e2e8f0"/>
+<text x="700" y="354.0" text-anchor="end" class="lbl">0.00</text>
+<line x1="708" y1="295.0" x2="1228" y2="295.0" stroke="#e2e8f0"/>
+<text x="700" y="299.0" text-anchor="end" class="lbl">0.25</text>
+<line x1="708" y1="240.0" x2="1228" y2="240.0" stroke="#e2e8f0"/>
+<text x="700" y="244.0" text-anchor="end" class="lbl">0.50</text>
+<line x1="708" y1="185.0" x2="1228" y2="185.0" stroke="#e2e8f0"/>
+<text x="700" y="189.0" text-anchor="end" class="lbl">0.75</text>
+<line x1="708" y1="130.0" x2="1228" y2="130.0" stroke="#e2e8f0"/>
+<text x="700" y="134.0" text-anchor="end" class="lbl">1.00</text>
+<rect x="720.0" y="225.5" width="21.5" height="124.5" fill="#2563eb" rx="2"/>
+<text x="730.8" y="221.5" text-anchor="middle" class="num">0.57</text>
+<rect x="743.5" y="304.7" width="21.5" height="45.3" fill="#0d9488" rx="2"/>
+<text x="754.2" y="300.7" text-anchor="middle" class="num">0.21</text>
+<rect x="767.0" y="275.2" width="21.5" height="74.8" fill="#f59e0b" rx="2"/>
+<text x="777.8" y="271.2" text-anchor="middle" class="num">0.34</text>
+<rect x="790.5" y="308.2" width="21.5" height="41.8" fill="#dc2626" rx="2"/>
+<text x="801.2" y="304.2" text-anchor="middle" class="num">0.19</text>
+<text x="763.0" y="366" text-anchor="middle" class="lbl">Welch</text>
+<text x="763.0" y="379" text-anchor="middle" class="lbl">vs Welch(TPM)</text>
+<rect x="824.0" y="246.3" width="21.5" height="103.7" fill="#2563eb" rx="2"/>
+<text x="834.8" y="242.3" text-anchor="middle" class="num">0.47</text>
+<rect x="847.5" y="332.0" width="21.5" height="18.0" fill="#0d9488" rx="2"/>
+<text x="858.2" y="328.0" text-anchor="middle" class="num">0.08</text>
+<rect x="871.0" y="297.2" width="21.5" height="52.8" fill="#f59e0b" rx="2"/>
+<text x="881.8" y="293.2" text-anchor="middle" class="num">0.24</text>
+<rect x="894.5" y="281.8" width="21.5" height="68.2" fill="#dc2626" rx="2"/>
+<text x="905.2" y="277.8" text-anchor="middle" class="num">0.31</text>
+<text x="867.0" y="366" text-anchor="middle" class="lbl">limma</text>
+<text x="867.0" y="379" text-anchor="middle" class="lbl">vs TMM+voom</text>
+<rect x="928.0" y="243.6" width="21.5" height="106.4" fill="#2563eb" rx="2"/>
+<text x="938.8" y="239.6" text-anchor="middle" class="num">0.48</text>
+<rect x="951.5" y="335.0" width="21.5" height="15.0" fill="#0d9488" rx="2"/>
+<text x="962.2" y="331.0" text-anchor="middle" class="num">0.07</text>
+<rect x="975.0" y="328.0" width="21.5" height="22.0" fill="#f59e0b" rx="2"/>
+<text x="985.8" y="324.0" text-anchor="middle" class="num">0.10</text>
+<rect x="998.5" y="330.2" width="21.5" height="19.8" fill="#dc2626" rx="2"/>
+<text x="1009.2" y="326.2" text-anchor="middle" class="num">0.09</text>
+<text x="971.0" y="366" text-anchor="middle" class="lbl">limma</text>
+<text x="971.0" y="379" text-anchor="middle" class="lbl">vs DESeq2-NB</text>
+<rect x="1032.0" y="244.1" width="21.5" height="105.9" fill="#2563eb" rx="2"/>
+<text x="1042.8" y="240.1" text-anchor="middle" class="num">0.48</text>
+<rect x="1055.5" y="317.3" width="21.5" height="32.7" fill="#0d9488" rx="2"/>
+<text x="1066.2" y="313.3" text-anchor="middle" class="num">0.15</text>
+<rect x="1079.0" y="290.6" width="21.5" height="59.4" fill="#f59e0b" rx="2"/>
+<text x="1089.8" y="286.6" text-anchor="middle" class="num">0.27</text>
+<rect x="1102.5" y="277.4" width="21.5" height="72.6" fill="#dc2626" rx="2"/>
+<text x="1113.2" y="273.4" text-anchor="middle" class="num">0.33</text>
+<text x="1075.0" y="366" text-anchor="middle" class="lbl">GC-RMA limma</text>
+<text x="1075.0" y="379" text-anchor="middle" class="lbl">vs voom</text>
+<rect x="1136.0" y="167.5" width="21.5" height="182.5" fill="#2563eb" rx="2"/>
+<text x="1146.8" y="163.5" text-anchor="middle" class="num">0.83</text>
+<rect x="1159.5" y="296.4" width="21.5" height="53.6" fill="#0d9488" rx="2"/>
+<text x="1170.2" y="292.4" text-anchor="middle" class="num">0.24</text>
+<rect x="1183.0" y="323.6" width="21.5" height="26.4" fill="#f59e0b" rx="2"/>
+<text x="1193.8" y="319.6" text-anchor="middle" class="num">0.12</text>
+<rect x="1206.5" y="301.6" width="21.5" height="48.4" fill="#dc2626" rx="2"/>
+<text x="1217.2" y="297.6" text-anchor="middle" class="num">0.22</text>
+<text x="1179.0" y="366" text-anchor="middle" class="lbl">RNA voom</text>
+<text x="1179.0" y="379" text-anchor="middle" class="lbl">vs DESeq2-NB</text>
+<rect x="708" y="388" width="11" height="11" fill="#2563eb" rx="2"/>
+<text x="723" y="397" class="lbl">log2FC r</text>
+<rect x="836" y="388" width="11" height="11" fill="#0d9488" rx="2"/>
+<text x="851" y="397" class="lbl">DEG Jaccard</text>
+<rect x="964" y="388" width="11" height="11" fill="#f59e0b" rx="2"/>
+<text x="979" y="397" class="lbl">Top100 |FC|</text>
+<rect x="1092" y="388" width="11" height="11" fill="#dc2626" rx="2"/>
+<text x="1107" y="397" class="lbl">Top100 |stat|</text>
+<rect x="28" y="434" width="600" height="358" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="42" y="458" class="ptitle">C. 100x Equal-N Bootstrap (82 MDS vs 8 HD): Cross-Platform vs Within-Array Ceiling</text>
+<line x1="84" y1="722.0" x2="604" y2="722.0" stroke="#e2e8f0"/>
+<text x="76" y="726.0" text-anchor="end" class="lbl">0.00</text>
+<line x1="84" y1="664.5" x2="604" y2="664.5" stroke="#e2e8f0"/>
+<text x="76" y="668.5" text-anchor="end" class="lbl">0.25</text>
+<line x1="84" y1="607.0" x2="604" y2="607.0" stroke="#e2e8f0"/>
+<text x="76" y="611.0" text-anchor="end" class="lbl">0.50</text>
+<line x1="84" y1="549.5" x2="604" y2="549.5" stroke="#e2e8f0"/>
+<text x="76" y="553.5" text-anchor="end" class="lbl">0.75</text>
+<line x1="84" y1="492.0" x2="604" y2="492.0" stroke="#e2e8f0"/>
+<text x="76" y="496.0" text-anchor="end" class="lbl">1.00</text>
+<rect x="102.0" y="563.1" width="26.0" height="158.9" fill="#2563eb" rx="2"/>
+<line x1="115.0" y1="622.7" x2="115.0" y2="533.4" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="111.0" y1="622.7" x2="119.0" y2="622.7" stroke="#0f172a" stroke-width="1.4"/>
+<line x1="111.0" y1="533.4" x2="119.0" y2="533.4" stroke="#0f172a" stroke-width="1.4"/>
+<text x="115.0" y="528.4" text-anchor="middle" class="num">0.69</text>
+<rect x="132.0" y="632.8" width="26.0" height="89.2" fill="#0d9488" rx="2"/>
+<line x1="145.0" y1="685.7" x2="145.0" y2="593.7" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="141.0" y1="685.7" x2="149.0" y2="685.7" stroke="#0f172a" stroke-width="1.4"/>
+<line x1="141.0" y1="593.7" x2="149.0" y2="593.7" stroke="#0f172a" stroke-width="1.4"/>
+<text x="145.0" y="588.7" text-anchor="middle" class="num">0.39</text>
+<rect x="162.0" y="640.4" width="26.0" height="81.6" fill="#dc2626" rx="2"/>
+<line x1="175.0" y1="701.3" x2="175.0" y2="619.6" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="171.0" y1="701.3" x2="179.0" y2="701.3" stroke="#0f172a" stroke-width="1.4"/>
+<line x1="171.0" y1="619.6" x2="179.0" y2="619.6" stroke="#0f172a" stroke-width="1.4"/>
+<text x="175.0" y="614.6" text-anchor="middle" class="num">0.35</text>
+<text x="141.0" y="740" text-anchor="middle" class="lbl">Within-Array Split</text>
+<text x="141.0" y="753" text-anchor="middle" class="lbl">(limma vs limma)</text>
+<rect x="232.0" y="613.6" width="26.0" height="108.4" fill="#2563eb" rx="2"/>
+<text x="245.0" y="608.6" text-anchor="middle" class="num">0.47</text>
+<rect x="262.0" y="703.2" width="26.0" height="18.8" fill="#0d9488" rx="2"/>
+<text x="275.0" y="698.2" text-anchor="middle" class="num">0.08</text>
+<rect x="292.0" y="650.7" width="26.0" height="71.3" fill="#dc2626" rx="2"/>
+<text x="305.0" y="645.7" text-anchor="middle" class="num">0.31</text>
+<text x="271.0" y="740" text-anchor="middle" class="lbl">Full Cohort</text>
+<text x="271.0" y="753" text-anchor="middle" class="lbl">(limma vs voom)</text>
+<rect x="362.0" y="623.8" width="26.0" height="98.2" fill="#2563eb" rx="2"/>
+<line x1="375.0" y1="661.4" x2="375.0" y2="602.7" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="371.0" y1="661.4" x2="379.0" y2="661.4" stroke="#0f172a" stroke-width="1.4"/>
+<line x1="371.0" y1="602.7" x2="379.0" y2="602.7" stroke="#0f172a" stroke-width="1.4"/>
+<text x="375.0" y="597.7" text-anchor="middle" class="num">0.43</text>
+<rect x="392.0" y="708.2" width="26.0" height="13.8" fill="#0d9488" rx="2"/>
+<line x1="405.0" y1="716.1" x2="405.0" y2="696.8" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="401.0" y1="716.1" x2="409.0" y2="716.1" stroke="#0f172a" stroke-width="1.4"/>
+<line x1="401.0" y1="696.8" x2="409.0" y2="696.8" stroke="#0f172a" stroke-width="1.4"/>
+<text x="405.0" y="691.8" text-anchor="middle" class="num">0.06</text>
+<rect x="422.0" y="655.3" width="26.0" height="66.7" fill="#dc2626" rx="2"/>
+<line x1="435.0" y1="695.6" x2="435.0" y2="641.5" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="431.0" y1="695.6" x2="439.0" y2="695.6" stroke="#0f172a" stroke-width="1.4"/>
+<line x1="431.0" y1="641.5" x2="439.0" y2="641.5" stroke="#0f172a" stroke-width="1.4"/>
+<text x="435.0" y="636.5" text-anchor="middle" class="num">0.29</text>
+<text x="401.0" y="740" text-anchor="middle" class="lbl">Equal-N Boot</text>
+<text x="401.0" y="753" text-anchor="middle" class="lbl">(limma vs voom)</text>
+<rect x="492.0" y="621.0" width="26.0" height="101.0" fill="#2563eb" rx="2"/>
+<line x1="505.0" y1="654.8" x2="505.0" y2="595.5" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="501.0" y1="654.8" x2="509.0" y2="654.8" stroke="#0f172a" stroke-width="1.4"/>
+<line x1="501.0" y1="595.5" x2="509.0" y2="595.5" stroke="#0f172a" stroke-width="1.4"/>
+<text x="505.0" y="590.5" text-anchor="middle" class="num">0.44</text>
+<rect x="522.0" y="712.9" width="26.0" height="9.1" fill="#0d9488" rx="2"/>
+<line x1="535.0" y1="718.7" x2="535.0" y2="699.2" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="531.0" y1="718.7" x2="539.0" y2="718.7" stroke="#0f172a" stroke-width="1.4"/>
+<line x1="531.0" y1="699.2" x2="539.0" y2="699.2" stroke="#0f172a" stroke-width="1.4"/>
+<text x="535.0" y="694.2" text-anchor="middle" class="num">0.04</text>
+<rect x="552.0" y="705.9" width="26.0" height="16.1" fill="#dc2626" rx="2"/>
+<line x1="565.0" y1="720.9" x2="565.0" y2="688.6" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="561.0" y1="720.9" x2="569.0" y2="720.9" stroke="#0f172a" stroke-width="1.4"/>
+<line x1="561.0" y1="688.6" x2="569.0" y2="688.6" stroke="#0f172a" stroke-width="1.4"/>
+<text x="565.0" y="683.6" text-anchor="middle" class="num">0.07</text>
+<text x="531.0" y="740" text-anchor="middle" class="lbl">Equal-N Boot</text>
+<text x="531.0" y="753" text-anchor="middle" class="lbl">(limma vs NB-GLM)</text>
+<rect x="84" y="768" width="11" height="11" fill="#2563eb" rx="2"/>
+<text x="99" y="777" class="lbl">log2FC r</text>
+<rect x="234" y="768" width="11" height="11" fill="#0d9488" rx="2"/>
+<text x="249" y="777" class="lbl">DEG Jaccard</text>
+<rect x="384" y="768" width="11" height="11" fill="#dc2626" rx="2"/>
+<text x="399" y="777" class="lbl">Top100 |stat| (bar=median, whisk=95% CI)</text>
+<rect x="652" y="434" width="600" height="358" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="666" y="458" class="ptitle">D. Matched-Subtype Sensitivity (RARS / SF3B1-mut) &amp; Within-MDS Contrast</text>
+<rect x="664" y="480" width="576" height="24" fill="#e2e8f0" rx="4"/>
+<text x="670" y="496" class="lblb">Matched Subtype Contrast</text>
+<text x="930" y="496" class="lblb">log2FC r</text>
+<text x="992" y="496" class="lblb">Slope</text>
+<text x="1050" y="496" class="lblb">Sign%</text>
+<text x="1110" y="496" class="lblb">Jaccard</text>
+<text x="1174" y="496" class="lblb">CAT100|t|</text>
+<rect x="664" y="508" width="576" height="32" fill="#ffffff" rx="3"/>
+<text x="670" y="526" class="lblb">All MDS vs HD (limma vs voom)</text>
+<text x="930" y="526" class="lbl">0.471</text>
+<text x="992" y="526" class="lbl">0.173</text>
+<text x="1050" y="526" class="lbl">66.1%</text>
+<text x="1110" y="526" class="lbl">0.082</text>
+<text x="1174" y="526" class="lbl">31.0%</text>
+<rect x="664" y="546" width="576" height="32" fill="#f1f5f9" rx="3"/>
+<text x="670" y="564" class="lblb">RARS vs HD vs SF3B1-mut vs HD (voom)</text>
+<text x="930" y="564" class="lbl">0.519</text>
+<text x="992" y="564" class="lbl">0.207</text>
+<text x="1050" y="564" class="lbl">70.0%</text>
+<text x="1110" y="564" class="lbl">0.079</text>
+<text x="1174" y="564" class="lbl">6.0%</text>
+<rect x="664" y="584" width="576" height="32" fill="#ffffff" rx="3"/>
+<text x="670" y="602" class="lblb">RARS vs HD vs SF3B1-mut vs HD (NB)</text>
+<text x="930" y="602" class="lbl">0.581</text>
+<text x="992" y="602" class="lbl">0.336</text>
+<text x="1050" y="602" class="lbl">71.2%</text>
+<text x="1110" y="602" class="lbl">0.102</text>
+<text x="1174" y="602" class="lbl">8.0%</text>
+<rect x="664" y="622" width="576" height="32" fill="#f1f5f9" rx="3"/>
+<text x="670" y="640" class="lblb">Within-MDS: RARS/Non vs SF3B1/WT (voom)</text>
+<text x="930" y="640" class="lbl">0.567</text>
+<text x="992" y="640" class="lbl">0.265</text>
+<text x="1050" y="640" class="lbl">74.0%</text>
+<text x="1110" y="640" class="lbl">0.104</text>
+<text x="1174" y="640" class="lbl">36.0%</text>
+<rect x="664" y="660" width="576" height="32" fill="#ffffff" rx="3"/>
+<text x="670" y="678" class="lblb">Within-MDS: RARS/Non vs SF3B1/WT (NB)</text>
+<text x="930" y="678" class="lbl">0.576</text>
+<text x="992" y="678" class="lbl">0.376</text>
+<text x="1050" y="678" class="lbl">72.3%</text>
+<text x="1110" y="678" class="lbl">0.069</text>
+<text x="1174" y="678" class="lbl">21.0%</text>
+<text x="670" y="748" class="sub">Key Takeaway: Even after replacing Welch t-test with limma-eBayes, TMM+voom, and DESeq2-NB,</text>
+<text x="670" y="764" class="sub">equalizing sample size (82 vs 8), and matching RARS/SF3B1 biology, structural discordance persists.</text>
+</svg>

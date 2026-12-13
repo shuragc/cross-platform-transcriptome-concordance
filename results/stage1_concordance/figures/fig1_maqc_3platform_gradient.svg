@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="430" viewBox="0 0 940 430">
+<style>
+  text { font-family: "Segoe UI", Arial, "Microsoft YaHei", sans-serif; fill: #1e293b; }
+  .title { font-size: 15.5px; font-weight: 700; }
+  .subtitle { font-size: 11.5px; fill: #475569; }
+  .axis-label { font-size: 11.5px; font-weight: 600; }
+  .tick { font-size: 10px; fill: #475569; }
+  .grid { stroke: #e2e8f0; stroke-width: 1; }
+  .axis { stroke: #334155; stroke-width: 1.2; }
+  .anno { font-size: 10.5px; fill: #0f172a; }
+</style>
+<rect width="940" height="430" fill="#ffffff"/>
+<title>MAQC/SEQC 3-Platform Concordance Collapse From Extreme to Subtle Contrasts</title>
+<text x="24" y="28" class="title">Fig 1. 同管 RNA 三平台基准（qPCR / 芯片 / RNA-seq）：极端对照假象 vs 温和差异与幅度分层衰减</text>
+<text x="24" y="47" class="subtitle">左：从极端对照 (A vs B) 降至温和差异 (A vs C / B vs D) 时的相关性对比；右：按真实 qPCR 变动幅度分层的跨平台相关性崩塌</text>
+<line x1="62" y1="352.0" x2="472" y2="352.0" class="grid"/>
+<text x="54" y="356.0" text-anchor="end" class="tick">0.0</text>
+<line x1="62" y1="298.0" x2="472" y2="298.0" class="grid"/>
+<text x="54" y="302.0" text-anchor="end" class="tick">0.2</text>
+<line x1="62" y1="244.0" x2="472" y2="244.0" class="grid"/>
+<text x="54" y="248.0" text-anchor="end" class="tick">0.4</text>
+<line x1="62" y1="190.0" x2="472" y2="190.0" class="grid"/>
+<text x="54" y="194.0" text-anchor="end" class="tick">0.6</text>
+<line x1="62" y1="136.0" x2="472" y2="136.0" class="grid"/>
+<text x="54" y="140.0" text-anchor="end" class="tick">0.8</text>
+<line x1="62" y1="82.0" x2="472" y2="82.0" class="grid"/>
+<text x="54" y="86.0" text-anchor="end" class="tick">1.0</text>
+<rect x="74.2" y="82.1" width="18" height="269.9" fill="#94a3b8" rx="2"/>
+<text x="83.2" y="78.1" text-anchor="middle" class="tick">1.00</text>
+<rect x="94.2" y="104.3" width="18" height="247.7" fill="#2563eb" rx="2"/>
+<text x="103.2" y="100.3" text-anchor="middle" class="tick">0.92</text>
+<rect x="114.2" y="109.4" width="18" height="242.6" fill="#dc2626" rx="2"/>
+<text x="123.2" y="105.4" text-anchor="middle" class="tick">0.90</text>
+<rect x="134.2" y="90.8" width="18" height="261.2" fill="#7c3aed" rx="2"/>
+<text x="143.2" y="86.8" text-anchor="middle" class="tick">0.97</text>
+<text x="113.2" y="369" text-anchor="middle" class="tick" font-weight="600">A_vs_B</text>
+<rect x="176.8" y="82.6" width="18" height="269.4" fill="#94a3b8" rx="2"/>
+<text x="185.8" y="78.6" text-anchor="middle" class="tick">1.00</text>
+<rect x="196.8" y="113.7" width="18" height="238.3" fill="#2563eb" rx="2"/>
+<text x="205.8" y="109.7" text-anchor="middle" class="tick">0.88</text>
+<rect x="216.8" y="123.8" width="18" height="228.2" fill="#dc2626" rx="2"/>
+<text x="225.8" y="119.8" text-anchor="middle" class="tick">0.85</text>
+<rect x="236.8" y="93.4" width="18" height="258.6" fill="#7c3aed" rx="2"/>
+<text x="245.8" y="89.4" text-anchor="middle" class="tick">0.96</text>
+<text x="215.8" y="369" text-anchor="middle" class="tick" font-weight="600">C_vs_D</text>
+<rect x="279.2" y="82.5" width="18" height="269.5" fill="#94a3b8" rx="2"/>
+<text x="288.2" y="78.5" text-anchor="middle" class="tick">1.00</text>
+<rect x="299.2" y="113.1" width="18" height="238.9" fill="#2563eb" rx="2"/>
+<text x="308.2" y="109.1" text-anchor="middle" class="tick">0.88</text>
+<rect x="319.2" y="123.1" width="18" height="228.9" fill="#dc2626" rx="2"/>
+<text x="328.2" y="119.1" text-anchor="middle" class="tick">0.85</text>
+<rect x="339.2" y="94.2" width="18" height="257.8" fill="#7c3aed" rx="2"/>
+<text x="348.2" y="90.2" text-anchor="middle" class="tick">0.95</text>
+<text x="318.2" y="369" text-anchor="middle" class="tick" font-weight="600">A_vs_C</text>
+<rect x="381.8" y="82.5" width="18" height="269.5" fill="#94a3b8" rx="2"/>
+<text x="390.8" y="78.5" text-anchor="middle" class="tick">1.00</text>
+<rect x="401.8" y="112.2" width="18" height="239.8" fill="#2563eb" rx="2"/>
+<text x="410.8" y="108.2" text-anchor="middle" class="tick">0.89</text>
+<rect x="421.8" y="114.5" width="18" height="237.5" fill="#dc2626" rx="2"/>
+<text x="430.8" y="110.5" text-anchor="middle" class="tick">0.88</text>
+<rect x="441.8" y="92.8" width="18" height="259.2" fill="#7c3aed" rx="2"/>
+<text x="450.8" y="88.8" text-anchor="middle" class="tick">0.96</text>
+<text x="420.8" y="369" text-anchor="middle" class="tick" font-weight="600">B_vs_D</text>
+<line x1="62" y1="352" x2="472" y2="352" class="axis"/>
+<line x1="62" y1="82" x2="62" y2="352" class="axis"/>
+<text x="16" y="217.0" text-anchor="middle" class="axis-label" transform="rotate(-90 16 217.0)">log2FC Pearson r</text>
+<line x1="525" y1="352.0" x2="915" y2="352.0" class="grid"/>
+<text x="517" y="356.0" text-anchor="end" class="tick">0.0</text>
+<line x1="525" y1="298.0" x2="915" y2="298.0" class="grid"/>
+<text x="517" y="302.0" text-anchor="end" class="tick">0.2</text>
+<line x1="525" y1="244.0" x2="915" y2="244.0" class="grid"/>
+<text x="517" y="248.0" text-anchor="end" class="tick">0.4</text>
+<line x1="525" y1="190.0" x2="915" y2="190.0" class="grid"/>
+<text x="517" y="194.0" text-anchor="end" class="tick">0.6</text>
+<line x1="525" y1="136.0" x2="915" y2="136.0" class="grid"/>
+<text x="517" y="140.0" text-anchor="end" class="tick">0.8</text>
+<line x1="525" y1="82.0" x2="915" y2="82.0" class="grid"/>
+<text x="517" y="86.0" text-anchor="end" class="tick">1.0</text>
+<rect x="537.8" y="284.2" width="22" height="67.8" fill="#2563eb" rx="2"/>
+<text x="548.8" y="280.2" text-anchor="middle" class="tick">0.25</text>
+<rect x="562.8" y="297.5" width="22" height="54.5" fill="#dc2626" rx="2"/>
+<text x="573.8" y="293.5" text-anchor="middle" class="tick">0.20</text>
+<rect x="587.8" y="122.7" width="22" height="229.3" fill="#7c3aed" rx="2"/>
+<text x="598.8" y="118.7" text-anchor="middle" class="tick">0.85</text>
+<text x="573.8" y="369" text-anchor="middle" class="tick" font-weight="600">|FC|&lt;0.5 (n=220)</text>
+<rect x="635.2" y="123.0" width="22" height="229.0" fill="#2563eb" rx="2"/>
+<text x="646.2" y="119.0" text-anchor="middle" class="tick">0.85</text>
+<rect x="660.2" y="140.9" width="22" height="211.1" fill="#dc2626" rx="2"/>
+<text x="671.2" y="136.9" text-anchor="middle" class="tick">0.78</text>
+<rect x="685.2" y="112.7" width="22" height="239.3" fill="#7c3aed" rx="2"/>
+<text x="696.2" y="108.7" text-anchor="middle" class="tick">0.89</text>
+<text x="671.2" y="369" text-anchor="middle" class="tick" font-weight="600">0.5-1.5 (n=249)</text>
+<rect x="732.8" y="122.0" width="22" height="230.0" fill="#2563eb" rx="2"/>
+<text x="743.8" y="118.0" text-anchor="middle" class="tick">0.85</text>
+<rect x="757.8" y="132.7" width="22" height="219.3" fill="#dc2626" rx="2"/>
+<text x="768.8" y="128.7" text-anchor="middle" class="tick">0.81</text>
+<rect x="782.8" y="98.7" width="22" height="253.3" fill="#7c3aed" rx="2"/>
+<text x="793.8" y="94.7" text-anchor="middle" class="tick">0.94</text>
+<text x="768.8" y="369" text-anchor="middle" class="tick" font-weight="600">1.5-3.0 (n=181)</text>
+<rect x="830.2" y="98.0" width="22" height="254.0" fill="#2563eb" rx="2"/>
+<text x="841.2" y="94.0" text-anchor="middle" class="tick">0.94</text>
+<rect x="855.2" y="102.9" width="22" height="249.1" fill="#dc2626" rx="2"/>
+<text x="866.2" y="98.9" text-anchor="middle" class="tick">0.92</text>
+<rect x="880.2" y="88.4" width="22" height="263.6" fill="#7c3aed" rx="2"/>
+<text x="891.2" y="84.4" text-anchor="middle" class="tick">0.98</text>
+<text x="866.2" y="369" text-anchor="middle" class="tick" font-weight="600">≥3.0 (n=289)</text>
+<line x1="525" y1="352" x2="915" y2="352" class="axis"/>
+<line x1="525" y1="82" x2="525" y2="352" class="axis"/>
+<rect x="110" y="395" width="12" height="12" fill="#94a3b8" rx="2"/>
+<text x="127" y="405" class="tick">同平台 RNA (BGI vs MAY)</text>
+<rect x="315" y="395" width="12" height="12" fill="#2563eb" rx="2"/>
+<text x="332" y="405" class="tick">qPCR vs RNA-seq</text>
+<rect x="520" y="395" width="12" height="12" fill="#dc2626" rx="2"/>
+<text x="537" y="405" class="tick">qPCR vs Microarray</text>
+<rect x="725" y="395" width="12" height="12" fill="#7c3aed" rx="2"/>
+<text x="742" y="405" class="tick">RNA-seq vs Microarray</text>
+</svg>

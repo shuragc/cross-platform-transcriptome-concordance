@@ -1,0 +1,8 @@
+gate,n_cells,spearman_vs_Oxford_HD_CD34_Bulk,pearson_vs_Oxford_HD_CD34_Bulk,spearman_vs_PB_CD34_Protein,bulk_expr_zero_umi_pct,CD34_log2CPM
+PB_CD34_Protein,633,0.8124,0.8117,1.0,2.28,5.982
+PB_CD34_Prot_CD38neg,159,0.7904,0.7924,0.9653,8.9,6.853
+PB_CD34_Prot_mRNA0,397,0.8084,0.8085,0.995,3.87,0.0
+PB_CD34_Prot_mRNApos,236,0.8059,0.8058,0.9912,5.22,7.227
+PB_Naive_CD34_mRNA,511,0.8125,0.8114,0.9899,2.81,7.42
+PB_HSPC_RNA_Score,725,0.8135,0.8117,0.9887,2.39,6.635
+PB_WholeBM,33454,0.7771,0.773,0.9034,0.0,3.212

@@ -1,0 +1,220 @@
+{
+  "n_common_genes": 18866,
+  "n_expressed_tpm_ge_1": 12533,
+  "probe_qc": {
+    "total_probes": 54675,
+    "multi_gene_ambiguous_probes": 2214,
+    "clean_mapped_probes": 41100,
+    "unannotated_probes": 9557,
+    "no_ensembl_mapping": 1804
+  },
+  "analysis1_same133": {
+    "within_sample_spearman_median": 0.9434,
+    "within_sample_pearson_median": 0.9566,
+    "within_gene_pearson_median": 0.8936,
+    "within_gene_spearman_median": 0.8735,
+    "within_gene_ccc_median": 0.2571,
+    "pct_genes_r_lt_0_5": 30.22,
+    "pct_genes_r_lt_0_8": 43.32,
+    "quartile_medians": {
+      "Q1": {
+        "pearson_r": 0.3155,
+        "lins_ccc": 0.0048
+      },
+      "Q2": {
+        "pearson_r": 0.5923,
+        "lins_ccc": 0.021
+      },
+      "Q3": {
+        "pearson_r": 0.9542,
+        "lins_ccc": 0.6654
+      },
+      "Q4": {
+        "pearson_r": 0.9835,
+        "lins_ccc": 0.6549
+      }
+    }
+  },
+  "analysis2_abundance": {
+    "rho_19429_vs_log2TPM": 0.8245,
+    "rho_19429_vs_log2CPM": 0.8407,
+    "rho_58831_vs_log2TPM": 0.8566,
+    "rho_58831_vs_log2CPM": 0.8753,
+    "rho_19429_vs_58831_mean": 0.9444,
+    "rho_RNA_TPM_vs_CPM_mean": 0.9733
+  },
+  "analysis3_dispersion": {
+    "rho_iqr_19429_vs_rna": 0.523,
+    "rho_iqr_58831_vs_rna": 0.4973,
+    "rho_iqr_19429_vs_58831": 0.8823,
+    "rho_sd_19429_vs_rna_expressed": 0.3502
+  },
+  "analysis4_deg": {
+    "all_genes_fc_pearson_19429_vs_rna": 0.5779,
+    "all_genes_fc_spearman_19429_vs_rna": 0.4648,
+    "all_genes_fc_pearson_58831_vs_rna": 0.6052,
+    "all_genes_fc_spearman_58831_vs_rna": 0.4857,
+    "all_genes_fc_pearson_19429_vs_58831": 0.8876,
+    "all_genes_fc_pearson_19429_max_vs_med_probe": 0.8565,
+    "expressed_fc_pearson_19429_vs_rna": 0.6314,
+    "expressed_fc_spearman_19429_vs_rna": 0.5492,
+    "expressed_ols_slope_19429_on_rna": 0.3915,
+    "expressed_orth_slope_19429_on_rna": 0.4859,
+    "expressed_ols_slope_58831_on_rna": 0.5597,
+    "expressed_orth_slope_58831_on_rna": 0.8065,
+    "deg_overlap_19429_vs_58831": {
+      "n_A": 600,
+      "n_B": 1613,
+      "n_overlap": 519,
+      "n_same_dir": 519,
+      "n_opp_dir": 0,
+      "jaccard": 0.3064
+    },
+    "deg_overlap_19429_vs_rna": {
+      "n_A": 600,
+      "n_B": 637,
+      "n_overlap": 171,
+      "n_same_dir": 171,
+      "n_opp_dir": 0,
+      "jaccard": 0.1604
+    },
+    "deg_overlap_58831_vs_rna": {
+      "n_A": 1613,
+      "n_B": 637,
+      "n_overlap": 253,
+      "n_same_dir": 252,
+      "n_opp_dir": 1,
+      "jaccard": 0.1267
+    },
+    "pct_opposite_sign_among_union_degs_19_rna": 7.41,
+    "rbo_19429_vs_58831": 0.5035,
+    "rbo_19429_vs_rna": 0.172,
+    "rbo_58831_vs_rna": 0.1724,
+    "cat_19429_vs_58831": [
+      {
+        "K": 25,
+        "overlap_count": 12,
+        "cat_proportion": 0.48
+      },
+      {
+        "K": 50,
+        "overlap_count": 22,
+        "cat_proportion": 0.44
+      },
+      {
+        "K": 100,
+        "overlap_count": 44,
+        "cat_proportion": 0.44
+      },
+      {
+        "K": 200,
+        "overlap_count": 92,
+        "cat_proportion": 0.46
+      },
+      {
+        "K": 300,
+        "overlap_count": 143,
+        "cat_proportion": 0.4766666666666667
+      },
+      {
+        "K": 500,
+        "overlap_count": 247,
+        "cat_proportion": 0.494
+      },
+      {
+        "K": 750,
+        "overlap_count": 378,
+        "cat_proportion": 0.504
+      },
+      {
+        "K": 1000,
+        "overlap_count": 523,
+        "cat_proportion": 0.523
+      }
+    ],
+    "cat_19429_vs_rna": [
+      {
+        "K": 25,
+        "overlap_count": 6,
+        "cat_proportion": 0.24
+      },
+      {
+        "K": 50,
+        "overlap_count": 8,
+        "cat_proportion": 0.16
+      },
+      {
+        "K": 100,
+        "overlap_count": 15,
+        "cat_proportion": 0.15
+      },
+      {
+        "K": 200,
+        "overlap_count": 28,
+        "cat_proportion": 0.14
+      },
+      {
+        "K": 300,
+        "overlap_count": 42,
+        "cat_proportion": 0.14
+      },
+      {
+        "K": 500,
+        "overlap_count": 82,
+        "cat_proportion": 0.164
+      },
+      {
+        "K": 750,
+        "overlap_count": 137,
+        "cat_proportion": 0.18266666666666667
+      },
+      {
+        "K": 1000,
+        "overlap_count": 199,
+        "cat_proportion": 0.199
+      }
+    ],
+    "cat_58831_vs_rna": [
+      {
+        "K": 25,
+        "overlap_count": 6,
+        "cat_proportion": 0.24
+      },
+      {
+        "K": 50,
+        "overlap_count": 8,
+        "cat_proportion": 0.16
+      },
+      {
+        "K": 100,
+        "overlap_count": 12,
+        "cat_proportion": 0.12
+      },
+      {
+        "K": 200,
+        "overlap_count": 26,
+        "cat_proportion": 0.13
+      },
+      {
+        "K": 300,
+        "overlap_count": 38,
+        "cat_proportion": 0.12666666666666668
+      },
+      {
+        "K": 500,
+        "overlap_count": 66,
+        "cat_proportion": 0.132
+      },
+      {
+        "K": 750,
+        "overlap_count": 110,
+        "cat_proportion": 0.14666666666666667
+      },
+      {
+        "K": 1000,
+        "overlap_count": 159,
+        "cat_proportion": 0.159
+      }
+    ]
+  }
+}

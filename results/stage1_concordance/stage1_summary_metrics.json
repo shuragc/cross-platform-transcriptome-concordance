@@ -1,0 +1,653 @@
+{
+  "part1a_maqc_seqc": {
+    "n_shared_triad_genes": 939,
+    "contrasts": [
+      {
+        "contrast": "A_vs_B",
+        "label": "极端差异 (UHRR vs Brain)",
+        "qPCR_vs_RNA": {
+          "n": 939,
+          "pearson_r": 0.9173,
+          "spearman_rho": 0.9095,
+          "ols_slope": 0.6223,
+          "orth_slope": 0.6563,
+          "sign_agree_pct": 87.97,
+          "pct_abs_diff_gt_1": 32.48,
+          "pct_abs_diff_gt_05": 51.22
+        },
+        "qPCR_vs_AFX": {
+          "n": 939,
+          "pearson_r": 0.8987,
+          "spearman_rho": 0.8742,
+          "ols_slope": 0.5668,
+          "orth_slope": 0.6011,
+          "sign_agree_pct": 85.3,
+          "pct_abs_diff_gt_1": 36.21,
+          "pct_abs_diff_gt_05": 54.85
+        },
+        "RNA_vs_AFX": {
+          "n": 939,
+          "pearson_r": 0.9673,
+          "spearman_rho": 0.9508,
+          "ols_slope": 0.8993,
+          "orth_slope": 0.9274,
+          "sign_agree_pct": 89.67,
+          "pct_abs_diff_gt_1": 10.54,
+          "pct_abs_diff_gt_05": 29.61
+        },
+        "Within_RNA_BGI_vs_MAY": {
+          "n": 939,
+          "pearson_r": 0.9995,
+          "spearman_rho": 0.9994,
+          "ols_slope": 1.0012,
+          "orth_slope": 1.0017,
+          "sign_agree_pct": 97.76,
+          "pct_abs_diff_gt_1": 0.0,
+          "pct_abs_diff_gt_05": 0.0
+        },
+        "Within_AFX_S1_vs_S2": {
+          "n": 939,
+          "pearson_r": 0.9941,
+          "spearman_rho": 0.9861,
+          "ols_slope": 0.9776,
+          "orth_slope": 0.9833,
+          "sign_agree_pct": 93.5,
+          "pct_abs_diff_gt_1": 0.64,
+          "pct_abs_diff_gt_05": 6.82
+        }
+      },
+      {
+        "contrast": "C_vs_D",
+        "label": "中等差异 (75:25 vs 25:75)",
+        "qPCR_vs_RNA": {
+          "n": 939,
+          "pearson_r": 0.8826,
+          "spearman_rho": 0.8754,
+          "ols_slope": 0.7192,
+          "orth_slope": 0.7933,
+          "sign_agree_pct": 87.01,
+          "pct_abs_diff_gt_1": 5.96,
+          "pct_abs_diff_gt_05": 17.36
+        },
+        "qPCR_vs_AFX": {
+          "n": 939,
+          "pearson_r": 0.8452,
+          "spearman_rho": 0.8356,
+          "ols_slope": 0.6186,
+          "orth_slope": 0.6928,
+          "sign_agree_pct": 84.77,
+          "pct_abs_diff_gt_1": 8.73,
+          "pct_abs_diff_gt_05": 23.64
+        },
+        "RNA_vs_AFX": {
+          "n": 939,
+          "pearson_r": 0.9576,
+          "spearman_rho": 0.946,
+          "ols_slope": 0.8601,
+          "orth_slope": 0.894,
+          "sign_agree_pct": 89.03,
+          "pct_abs_diff_gt_1": 0.64,
+          "pct_abs_diff_gt_05": 5.64
+        },
+        "Within_RNA_BGI_vs_MAY": {
+          "n": 939,
+          "pearson_r": 0.9977,
+          "spearman_rho": 0.9965,
+          "ols_slope": 1.0032,
+          "orth_slope": 1.0055,
+          "sign_agree_pct": 96.49,
+          "pct_abs_diff_gt_1": 0.0,
+          "pct_abs_diff_gt_05": 0.0
+        },
+        "Within_AFX_S1_vs_S2": {
+          "n": 939,
+          "pearson_r": 0.9866,
+          "spearman_rho": 0.9764,
+          "ols_slope": 0.9426,
+          "orth_slope": 0.9548,
+          "sign_agree_pct": 90.63,
+          "pct_abs_diff_gt_1": 0.0,
+          "pct_abs_diff_gt_05": 0.75
+        }
+      },
+      {
+        "contrast": "A_vs_C",
+        "label": "温和差异 (100%A vs 75%A)",
+        "qPCR_vs_RNA": {
+          "n": 939,
+          "pearson_r": 0.8847,
+          "spearman_rho": 0.7529,
+          "ols_slope": 0.6298,
+          "orth_slope": 0.6823,
+          "sign_agree_pct": 80.51,
+          "pct_abs_diff_gt_1": 9.58,
+          "pct_abs_diff_gt_05": 19.06
+        },
+        "qPCR_vs_AFX": {
+          "n": 939,
+          "pearson_r": 0.8476,
+          "spearman_rho": 0.6892,
+          "ols_slope": 0.5401,
+          "orth_slope": 0.5914,
+          "sign_agree_pct": 75.4,
+          "pct_abs_diff_gt_1": 11.18,
+          "pct_abs_diff_gt_05": 21.51
+        },
+        "RNA_vs_AFX": {
+          "n": 939,
+          "pearson_r": 0.9549,
+          "spearman_rho": 0.8994,
+          "ols_slope": 0.8548,
+          "orth_slope": 0.8905,
+          "sign_agree_pct": 84.98,
+          "pct_abs_diff_gt_1": 2.45,
+          "pct_abs_diff_gt_05": 6.5
+        },
+        "Within_RNA_BGI_vs_MAY": {
+          "n": 939,
+          "pearson_r": 0.9982,
+          "spearman_rho": 0.9786,
+          "ols_slope": 1.0033,
+          "orth_slope": 1.0051,
+          "sign_agree_pct": 93.08,
+          "pct_abs_diff_gt_1": 0.0,
+          "pct_abs_diff_gt_05": 0.0
+        },
+        "Within_AFX_S1_vs_S2": {
+          "n": 939,
+          "pearson_r": 0.974,
+          "spearman_rho": 0.7276,
+          "ols_slope": 0.9777,
+          "orth_slope": 1.0039,
+          "sign_agree_pct": 75.93,
+          "pct_abs_diff_gt_1": 0.11,
+          "pct_abs_diff_gt_05": 2.13
+        }
+      },
+      {
+        "contrast": "B_vs_D",
+        "label": "温和差异 (100%B vs 75%B)",
+        "qPCR_vs_RNA": {
+          "n": 939,
+          "pearson_r": 0.888,
+          "spearman_rho": 0.8655,
+          "ols_slope": 0.4672,
+          "orth_slope": 0.4906,
+          "sign_agree_pct": 83.07,
+          "pct_abs_diff_gt_1": 13.74,
+          "pct_abs_diff_gt_05": 22.9
+        },
+        "qPCR_vs_AFX": {
+          "n": 939,
+          "pearson_r": 0.8798,
+          "spearman_rho": 0.8311,
+          "ols_slope": 0.4721,
+          "orth_slope": 0.4984,
+          "sign_agree_pct": 81.79,
+          "pct_abs_diff_gt_1": 13.63,
+          "pct_abs_diff_gt_05": 24.28
+        },
+        "RNA_vs_AFX": {
+          "n": 939,
+          "pearson_r": 0.96,
+          "spearman_rho": 0.9391,
+          "ols_slope": 0.9791,
+          "orth_slope": 1.0207,
+          "sign_agree_pct": 86.47,
+          "pct_abs_diff_gt_1": 2.88,
+          "pct_abs_diff_gt_05": 7.45
+        },
+        "Within_RNA_BGI_vs_MAY": {
+          "n": 939,
+          "pearson_r": 0.9983,
+          "spearman_rho": 0.9912,
+          "ols_slope": 0.9959,
+          "orth_slope": 0.9975,
+          "sign_agree_pct": 93.18,
+          "pct_abs_diff_gt_1": 0.0,
+          "pct_abs_diff_gt_05": 0.0
+        },
+        "Within_AFX_S1_vs_S2": {
+          "n": 939,
+          "pearson_r": 0.9859,
+          "spearman_rho": 0.9294,
+          "ols_slope": 0.971,
+          "orth_slope": 0.9847,
+          "sign_agree_pct": 85.84,
+          "pct_abs_diff_gt_1": 0.0,
+          "pct_abs_diff_gt_05": 1.38
+        }
+      }
+    ],
+    "both_expressed_sensitivity": {
+      "n_genes": 597,
+      "A_vs_B_qPCR_vs_RNA": {
+        "n": 597,
+        "pearson_r": 0.9343,
+        "spearman_rho": 0.9246,
+        "ols_slope": 0.8129,
+        "orth_slope": 0.8617,
+        "sign_agree_pct": 85.93,
+        "pct_abs_diff_gt_1": 11.06,
+        "pct_abs_diff_gt_05": 33.0
+      },
+      "A_vs_B_qPCR_vs_AFX": {
+        "n": 597,
+        "pearson_r": 0.9101,
+        "spearman_rho": 0.904,
+        "ols_slope": 0.7146,
+        "orth_slope": 0.767,
+        "sign_agree_pct": 87.1,
+        "pct_abs_diff_gt_1": 15.58,
+        "pct_abs_diff_gt_05": 38.69
+      },
+      "A_vs_B_RNA_vs_AFX": {
+        "n": 597,
+        "pearson_r": 0.9658,
+        "spearman_rho": 0.9483,
+        "ols_slope": 0.8715,
+        "orth_slope": 0.8992,
+        "sign_agree_pct": 92.8,
+        "pct_abs_diff_gt_1": 4.52,
+        "pct_abs_diff_gt_05": 21.44
+      },
+      "A_vs_C_qPCR_vs_RNA": {
+        "n": 597,
+        "pearson_r": 0.9081,
+        "spearman_rho": 0.7614,
+        "ols_slope": 0.763,
+        "orth_slope": 0.8257,
+        "sign_agree_pct": 78.39,
+        "pct_abs_diff_gt_1": 2.18,
+        "pct_abs_diff_gt_05": 9.88
+      },
+      "A_vs_C_qPCR_vs_AFX": {
+        "n": 597,
+        "pearson_r": 0.8472,
+        "spearman_rho": 0.6852,
+        "ols_slope": 0.6309,
+        "orth_slope": 0.7075,
+        "sign_agree_pct": 75.21,
+        "pct_abs_diff_gt_1": 3.69,
+        "pct_abs_diff_gt_05": 12.73
+      },
+      "A_vs_C_RNA_vs_AFX": {
+        "n": 597,
+        "pearson_r": 0.9592,
+        "spearman_rho": 0.8738,
+        "ols_slope": 0.8501,
+        "orth_slope": 0.8818,
+        "sign_agree_pct": 89.78,
+        "pct_abs_diff_gt_1": 1.17,
+        "pct_abs_diff_gt_05": 3.02
+      }
+    },
+    "fc_regimes_AB": [
+      {
+        "regime": "微弱变化 (|qPCR FC| < 0.5)",
+        "n_genes": 220,
+        "qPCR_vs_RNA": {
+          "n": 220,
+          "pearson_r": 0.251,
+          "spearman_rho": 0.437,
+          "ols_slope": 0.5862,
+          "orth_slope": 7.7278,
+          "sign_agree_pct": 60.91,
+          "pct_abs_diff_gt_1": 5.45,
+          "pct_abs_diff_gt_05": 27.73
+        },
+        "qPCR_vs_AFX": {
+          "n": 220,
+          "pearson_r": 0.2017,
+          "spearman_rho": 0.3427,
+          "ols_slope": 0.5076,
+          "orth_slope": 10.6045,
+          "sign_agree_pct": 61.36,
+          "pct_abs_diff_gt_1": 5.45,
+          "pct_abs_diff_gt_05": 22.73
+        },
+        "RNA_vs_AFX": {
+          "n": 220,
+          "pearson_r": 0.8493,
+          "spearman_rho": 0.7364,
+          "ols_slope": 0.9153,
+          "orth_slope": 1.0921,
+          "sign_agree_pct": 75.91,
+          "pct_abs_diff_gt_1": 1.82,
+          "pct_abs_diff_gt_05": 14.55
+        }
+      },
+      {
+        "regime": "轻中变化 (0.5 ≤ |qPCR FC| < 1.5)",
+        "n_genes": 249,
+        "qPCR_vs_RNA": {
+          "n": 249,
+          "pearson_r": 0.8482,
+          "spearman_rho": 0.83,
+          "ols_slope": 0.7577,
+          "orth_slope": 0.8755,
+          "sign_agree_pct": 93.17,
+          "pct_abs_diff_gt_1": 9.64,
+          "pct_abs_diff_gt_05": 33.73
+        },
+        "qPCR_vs_AFX": {
+          "n": 249,
+          "pearson_r": 0.782,
+          "spearman_rho": 0.7598,
+          "ols_slope": 0.6671,
+          "orth_slope": 0.8166,
+          "sign_agree_pct": 88.76,
+          "pct_abs_diff_gt_1": 11.24,
+          "pct_abs_diff_gt_05": 35.34
+        },
+        "RNA_vs_AFX": {
+          "n": 249,
+          "pearson_r": 0.8864,
+          "spearman_rho": 0.8946,
+          "ols_slope": 0.8465,
+          "orth_slope": 0.9493,
+          "sign_agree_pct": 91.57,
+          "pct_abs_diff_gt_1": 3.61,
+          "pct_abs_diff_gt_05": 16.47
+        }
+      },
+      {
+        "regime": "强差异 (1.5 ≤ |qPCR FC| < 3.0)",
+        "n_genes": 181,
+        "qPCR_vs_RNA": {
+          "n": 181,
+          "pearson_r": 0.8519,
+          "spearman_rho": 0.7724,
+          "ols_slope": 0.6851,
+          "orth_slope": 0.7749,
+          "sign_agree_pct": 95.58,
+          "pct_abs_diff_gt_1": 28.73,
+          "pct_abs_diff_gt_05": 50.83
+        },
+        "qPCR_vs_AFX": {
+          "n": 181,
+          "pearson_r": 0.8122,
+          "spearman_rho": 0.7209,
+          "ols_slope": 0.567,
+          "orth_slope": 0.6454,
+          "sign_agree_pct": 91.71,
+          "pct_abs_diff_gt_1": 39.23,
+          "pct_abs_diff_gt_05": 61.88
+        },
+        "RNA_vs_AFX": {
+          "n": 181,
+          "pearson_r": 0.9383,
+          "spearman_rho": 0.9303,
+          "ols_slope": 0.8146,
+          "orth_slope": 0.8601,
+          "sign_agree_pct": 92.82,
+          "pct_abs_diff_gt_1": 8.29,
+          "pct_abs_diff_gt_05": 30.94
+        }
+      },
+      {
+        "regime": "极端差异 (|qPCR FC| ≥ 3.0)",
+        "n_genes": 289,
+        "qPCR_vs_RNA": {
+          "n": 289,
+          "pearson_r": 0.9406,
+          "spearman_rho": 0.9252,
+          "ols_slope": 0.6189,
+          "orth_slope": 0.6419,
+          "sign_agree_pct": 99.31,
+          "pct_abs_diff_gt_1": 75.09,
+          "pct_abs_diff_gt_05": 84.43
+        },
+        "qPCR_vs_AFX": {
+          "n": 289,
+          "pearson_r": 0.9225,
+          "spearman_rho": 0.915,
+          "ols_slope": 0.5671,
+          "orth_slope": 0.5921,
+          "sign_agree_pct": 96.54,
+          "pct_abs_diff_gt_1": 79.24,
+          "pct_abs_diff_gt_05": 91.7
+        },
+        "RNA_vs_AFX": {
+          "n": 289,
+          "pearson_r": 0.9763,
+          "spearman_rho": 0.9744,
+          "ols_slope": 0.9122,
+          "orth_slope": 0.9328,
+          "sign_agree_pct": 96.54,
+          "pct_abs_diff_gt_1": 24.57,
+          "pct_abs_diff_gt_05": 51.56
+        }
+      }
+    ],
+    "within_sample_abundance": {
+      "A": {
+        "qPCR_vs_RNA_rho": 0.8762,
+        "qPCR_vs_AFX_rho": 0.8436,
+        "RNA_vs_AFX_rho": 0.8871,
+        "Within_RNA_BGI_vs_MAY_rho": 0.9982,
+        "Within_AFX_S1_vs_S2_rho": 0.9873
+      },
+      "B": {
+        "qPCR_vs_RNA_rho": 0.8778,
+        "qPCR_vs_AFX_rho": 0.8366,
+        "RNA_vs_AFX_rho": 0.8792,
+        "Within_RNA_BGI_vs_MAY_rho": 0.9981,
+        "Within_AFX_S1_vs_S2_rho": 0.9855
+      }
+    },
+    "abundance_quartiles": [
+      {
+        "quartile": "Q1 (低丰度)",
+        "n_genes": 235,
+        "qPCR_vs_RNA_r_AB": 0.853,
+        "qPCR_vs_AFX_r_AB": 0.7824,
+        "qPCR_vs_RNA_r_AC": 0.7945,
+        "qPCR_vs_AFX_r_AC": 0.6582,
+        "qPCR_vs_AFX_slope_AB": 0.336,
+        "qPCR_vs_RNA_slope_AB": 0.406
+      },
+      {
+        "quartile": "Q2 (中低)",
+        "n_genes": 235,
+        "qPCR_vs_RNA_r_AB": 0.9603,
+        "qPCR_vs_AFX_r_AB": 0.9476,
+        "qPCR_vs_RNA_r_AC": 0.9218,
+        "qPCR_vs_AFX_r_AC": 0.8793,
+        "qPCR_vs_AFX_slope_AB": 0.5791,
+        "qPCR_vs_RNA_slope_AB": 0.6143
+      },
+      {
+        "quartile": "Q3 (中高)",
+        "n_genes": 234,
+        "qPCR_vs_RNA_r_AB": 0.977,
+        "qPCR_vs_AFX_r_AB": 0.9717,
+        "qPCR_vs_RNA_r_AC": 0.9563,
+        "qPCR_vs_AFX_r_AC": 0.9334,
+        "qPCR_vs_AFX_slope_AB": 0.7345,
+        "qPCR_vs_RNA_slope_AB": 0.8008
+      },
+      {
+        "quartile": "Q4 (高丰度)",
+        "n_genes": 235,
+        "qPCR_vs_RNA_r_AB": 0.9745,
+        "qPCR_vs_AFX_r_AB": 0.9639,
+        "qPCR_vs_RNA_r_AC": 0.9669,
+        "qPCR_vs_AFX_r_AC": 0.9531,
+        "qPCR_vs_AFX_slope_AB": 0.8731,
+        "qPCR_vs_RNA_slope_AB": 0.9847
+      }
+    ]
+  },
+  "part1b_resting_immune": {
+    "gpl6244_qc": {
+      "total_probes": 33297,
+      "unannotated": 11102,
+      "multi_gene_ambiguous": 2143,
+      "clean_mapped": 19458,
+      "no_ensembl": 594
+    },
+    "n_shared_genes": 18135,
+    "n_expressed_cd14_tpm1": 9956,
+    "n_immvar_paired_donors": 371,
+    "n_immvar_cd14_techrep_pairs": 14,
+    "n_r137_hd_cd14": 20,
+    "n_r137_hd_cd4": 20,
+    "n_monaco_c_mono": 4,
+    "n_monaco_naive_cd4": 4,
+    "techrep_ceiling": {
+      "within_sample_spearman_median": 0.99,
+      "median_r": 0.0292,
+      "median_ccc": 0.026,
+      "pct_r_lt_05": 91.35,
+      "pct_r_lt_08": 99.31,
+      "top_positive_controls": [
+        {
+          "symbol": "GSTM1",
+          "techrep_pearson_r": 0.9717
+        },
+        {
+          "symbol": "KDM5D",
+          "techrep_pearson_r": 0.9659
+        },
+        {
+          "symbol": "ZFY",
+          "techrep_pearson_r": 0.955
+        },
+        {
+          "symbol": "EIF1AY",
+          "techrep_pearson_r": 0.9447
+        },
+        {
+          "symbol": "SOCS3",
+          "techrep_pearson_r": 0.9398
+        },
+        {
+          "symbol": "TAS2R60",
+          "techrep_pearson_r": 0.936
+        }
+      ],
+      "quartiles": {
+        "Q1": -0.0337,
+        "Q2": -0.0653,
+        "Q3": 0.0569,
+        "Q4": 0.1508
+      }
+    },
+    "cd14_abundance_and_dispersion": {
+      "rho_abund_ImmVar_vs_R137_TPM": 0.8318,
+      "rho_abund_ImmVar_vs_R137_CPM": 0.8245,
+      "rho_abund_ImmVar_vs_Monaco_TPM": 0.7604,
+      "rho_abund_R137_vs_Monaco_TPM_samePlatform": 0.9108,
+      "rho_iqr_ImmVar_vs_R137_all": 0.3796,
+      "rho_sd_ImmVar_vs_R137_expressed": 0.0364
+    },
+    "lineage_de_cd14_vs_cd4": {
+      "pearson_fc_ImmVar_vs_R137": 0.897,
+      "spearman_fc_ImmVar_vs_R137": 0.8164,
+      "pearson_fc_ImmVar_vs_Monaco": 0.8593,
+      "pearson_fc_R137_vs_Monaco_samePlatform": 0.8831,
+      "ols_slope_ImmVar_on_R137": 0.7226,
+      "orth_slope_ImmVar_on_R137": 0.7862,
+      "ols_slope_ImmVar_on_Monaco": 0.5719,
+      "rbo_ImmVar_vs_R137": 0.0435,
+      "rbo_R137_vs_Monaco": 0.1463,
+      "cat_ImmVar_vs_R137": [
+        {
+          "K": 25,
+          "overlap": 0,
+          "cat": 0.0
+        },
+        {
+          "K": 50,
+          "overlap": 0,
+          "cat": 0.0
+        },
+        {
+          "K": 100,
+          "overlap": 12,
+          "cat": 0.12
+        },
+        {
+          "K": 200,
+          "overlap": 76,
+          "cat": 0.38
+        },
+        {
+          "K": 500,
+          "overlap": 302,
+          "cat": 0.604
+        },
+        {
+          "K": 1000,
+          "overlap": 663,
+          "cat": 0.663
+        }
+      ],
+      "cat_ImmVar_vs_R137_by_absFC": [
+        {
+          "K": 25,
+          "overlap": 9,
+          "cat": 0.36
+        },
+        {
+          "K": 50,
+          "overlap": 25,
+          "cat": 0.5
+        },
+        {
+          "K": 100,
+          "overlap": 52,
+          "cat": 0.52
+        },
+        {
+          "K": 200,
+          "overlap": 119,
+          "cat": 0.595
+        },
+        {
+          "K": 500,
+          "overlap": 359,
+          "cat": 0.718
+        },
+        {
+          "K": 1000,
+          "overlap": 714,
+          "cat": 0.714
+        }
+      ],
+      "cat_R137_vs_Monaco": [
+        {
+          "K": 25,
+          "overlap": 2,
+          "cat": 0.08
+        },
+        {
+          "K": 50,
+          "overlap": 8,
+          "cat": 0.16
+        },
+        {
+          "K": 100,
+          "overlap": 26,
+          "cat": 0.26
+        },
+        {
+          "K": 200,
+          "overlap": 81,
+          "cat": 0.405
+        },
+        {
+          "K": 500,
+          "overlap": 273,
+          "cat": 0.546
+        },
+        {
+          "K": 1000,
+          "overlap": 569,
+          "cat": 0.569
+        }
+      ]
+    }
+  }
+}

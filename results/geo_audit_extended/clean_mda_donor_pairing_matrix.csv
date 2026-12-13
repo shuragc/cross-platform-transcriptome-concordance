@@ -1,0 +1,51 @@
+﻿canonical_patient_id,disease_group,disease_subtypes_observed,pattern_label_conflict_flag,age,sex,n_compartments_or_modalities,n_total_samples,scRNA_GSE137429,LT_HSC_GSE136815,LMPP_GSE136812,CMP_GSE178840,GMP_GSE178840
+GSE137429_HEALTHY_DONOR_1,HD,Healthy_Donor,NO,,Male,1,1,GSM4079129(GSE137429:Healthy_Donor),,,,
+GSE137429_HEALTHY_DONOR_2,HD,Healthy_Donor,NO,,Male,1,1,GSM4079130(GSE137429:Healthy_Donor),,,,
+GSE137429__AML_476_PDX_ABT_199,sAML/MDS-AML,,NO,,Male,1,1,GSM5399757(GSE137429:AML 476 PDX + ABT-199),,,,
+GSE137429__AML_476_PDX_VEHICLE,sAML/MDS-AML,,NO,,Male,1,1,GSM5399758(GSE137429:AML 476 PDX + Vehicle),,,,
+GSE137429__AML_881_PDX_RUN_1,sAML/MDS-AML,,NO,,Male,1,1,GSM4079131(GSE137429:AML 881 PDX run 1),,,,
+GSE137429__AML_881_PDX_RUN_2,sAML/MDS-AML,,NO,,Male,1,1,GSM4079132(GSE137429:AML 881 PDX run 2),,,,
+GSE137429__AML_882_PDX_BMS_345541,sAML/MDS-AML,,NO,,Male,1,1,GSM5399759(GSE137429:AML 882 PDX + BMS-345541),,,,
+GSE137429__AML_882_PDX_VEHICLE,sAML/MDS-AML,,NO,,Male,1,1,GSM5399760(GSE137429:AML 882 PDX + Vehicle),,,,
+GSE137429__CMP_PATTERN_MDS,MDS,,NO,,Male,1,1,GSM4079127(GSE137429:CMP pattern MDS),,,,
+GSE137429__GMP_PATTERN_MDS,MDS,,NO,,Male,1,1,GSM4079128(GSE137429:GMP pattern MDS),,,,
+MDA_HD_110,HD,Healthy_Donor,NO,19,Female,2,2,,,,GSM5398987(GSE178840:Healthy_Donor),GSM5399018(GSE178840:Healthy_Donor)
+MDA_HD_111,HD,Healthy_Donor,NO,54,Female,2,2,,,,GSM5398988(GSE178840:Healthy_Donor),GSM5399019(GSE178840:Healthy_Donor)
+MDA_HD_17,HD,Healthy_Donor,NO,37,Male,2,2,,,,GSM5398989(GSE178840:Healthy_Donor),GSM5399012(GSE178840:Healthy_Donor)
+MDA_HD_18,HD,Healthy_Donor,NO,61,Male,2,2,,,,GSM5398990(GSE178840:Healthy_Donor),GSM5399013(GSE178840:Healthy_Donor)
+MDA_HD_19,HD,Healthy_Donor,NO,31,Female,2,2,,,,GSM5398991(GSE178840:Healthy_Donor),GSM5399014(GSE178840:Healthy_Donor)
+MDA_HD_20,HD,Healthy_Donor,NO,25,Male,2,2,,,,GSM5398992(GSE178840:Healthy_Donor),GSM5399015(GSE178840:Healthy_Donor)
+MDA_HD_21,HD,Healthy_Donor,NO,27,Female,2,2,,,,GSM5398993(GSE178840:Healthy_Donor),GSM5399016(GSE178840:Healthy_Donor)
+MDA_HD_23,HD,Healthy_Donor,NO,30,Male,2,2,,,,GSM5398994(GSE178840:Healthy_Donor),GSM5399017(GSE178840:Healthy_Donor)
+MDA_MDS_101,MDS,Relapsed_GMP_pattern,NO,74,Male,1,1,,,GSM4058472(GSE136812:Relapsed_GMP_pattern),,
+MDA_MDS_104,MDS,Baseline_CMP_pattern,NO,70,Male,2,2,,,,GSM5398969(GSE178840:Baseline_CMP_pattern),GSM5399001(GSE178840:Baseline_CMP_pattern)
+MDA_MDS_117,MDS,Baseline_GMP_pattern,NO,77,Male,1,1,,,,GSM5398980(GSE178840:Baseline_GMP_pattern),
+MDA_MDS_12,MDS,Baseline_CMP_pattern,NO,68;69,Male,3,3,,GSM4058603(GSE136815:Baseline_CMP_pattern),,GSM5398970(GSE178840:Baseline_CMP_pattern),GSM5398995(GSE178840:Baseline_CMP_pattern)
+MDA_MDS_120,MDS,Baseline_GMP_pattern,NO,61,Male,3,3,,,GSM4058466(GSE136812:Baseline_GMP_pattern),GSM5398981(GSE178840:Baseline_GMP_pattern),GSM5399008(GSE178840:Baseline_GMP_pattern)
+MDA_MDS_127,MDS,Baseline_GMP_pattern,NO,70;71,Female,2,2,,,GSM4058467(GSE136812:Baseline_GMP_pattern),,GSM5399009(GSE178840:Baseline_GMP_pattern)
+MDA_MDS_141,MDS,Baseline_GMP_pattern; Relapsed_GMP_pattern,NO,76;77,Male,1,2,,,GSM4058468(GSE136812:Baseline_GMP_pattern); GSM4058473(GSE136812:Relapsed_GMP_pattern),,
+MDA_MDS_151,MDS,Baseline_GMP_pattern,NO,67,Female,1,1,,,GSM4058469(GSE136812:Baseline_GMP_pattern),,
+MDA_MDS_166,MDS,Relapsed_GMP_pattern,NO,80,Male,1,1,,,GSM4058474(GSE136812:Relapsed_GMP_pattern),,
+MDA_MDS_189,MDS,Relapsed_GMP_pattern,NO,76,Male,1,1,,,GSM4058475(GSE136812:Relapsed_GMP_pattern),,
+MDA_MDS_2,MDS,Relapsed_CMP_pattern,NO,86,Male,1,1,,GSM4058608(GSE136815:Relapsed_CMP_pattern),,,
+MDA_MDS_22,MDS,Baseline_GMP_pattern,NO,68,Male,1,1,,,,,GSM5399005(GSE178840:Baseline_GMP_pattern)
+MDA_MDS_25,MDS,Baseline_GMP_pattern,NO,64,Male,1,1,,,,GSM5398982(GSE178840:Baseline_GMP_pattern),
+MDA_MDS_32,MDS,Baseline_CMP_pattern,NO,59;60,Female,3,3,,GSM4058604(GSE136815:Baseline_CMP_pattern),,GSM5398971(GSE178840:Baseline_CMP_pattern),GSM5398996(GSE178840:Baseline_CMP_pattern)
+MDA_MDS_34,MDS,Relapsed_GMP_pattern,NO,72,Male,1,1,,,GSM4058470(GSE136812:Relapsed_GMP_pattern),,
+MDA_MDS_35,MDS,Relapsed_CMP_pattern,NO,81,Female,1,1,,GSM4058609(GSE136815:Relapsed_CMP_pattern),,,
+MDA_MDS_39,MDS,Baseline_CMP_pattern,NO,71,Male,2,2,,,,GSM5398972(GSE178840:Baseline_CMP_pattern),GSM5398999(GSE178840:Baseline_CMP_pattern)
+MDA_MDS_48,MDS,Baseline_CMP_pattern,NO,73;74,Male,3,3,,GSM4058605(GSE136815:Baseline_CMP_pattern),,GSM5398973(GSE178840:Baseline_CMP_pattern),GSM5398997(GSE178840:Baseline_CMP_pattern)
+MDA_MDS_56,MDS,Relapsed_CMP_pattern,NO,79,Male,1,1,,GSM4058611(GSE136815:Relapsed_CMP_pattern),,,
+MDA_MDS_62,MDS,Baseline_CMP_pattern,NO,73,Male,1,1,,,,GSM5398974(GSE178840:Baseline_CMP_pattern),
+MDA_MDS_64,MDS,Baseline_CMP_pattern,NO,61,Male,2,2,,,,GSM5398975(GSE178840:Baseline_CMP_pattern),GSM5398998(GSE178840:Baseline_CMP_pattern)
+MDA_MDS_66,MDS,Baseline_CMP_pattern; Baseline_GMP_pattern,YES,59,Female,2,2,,,,GSM5398976(GSE178840:Baseline_CMP_pattern),GSM5399006(GSE178840:Baseline_GMP_pattern)
+MDA_MDS_69,MDS,Baseline_CMP_pattern,NO,76,Female,1,1,,,,GSM5398977(GSE178840:Baseline_CMP_pattern),
+MDA_MDS_71,MDS,Baseline_CMP_pattern,NO,54,Male,2,2,,GSM4058606(GSE136815:Baseline_CMP_pattern),,,GSM5399000(GSE178840:Baseline_CMP_pattern)
+MDA_MDS_72,MDS,Baseline_CMP_pattern,NO,74,Male,3,3,,GSM4058607(GSE136815:Baseline_CMP_pattern),,GSM5398978(GSE178840:Baseline_CMP_pattern),GSM5399002(GSE178840:Baseline_CMP_pattern)
+MDA_MDS_75,MDS,Baseline_CMP_pattern; Baseline_GMP_pattern; Relapsed_GMP_pattern,YES,85;87,Male,3,3,,,GSM4058471(GSE136812:Relapsed_GMP_pattern),GSM5398979(GSE178840:Baseline_CMP_pattern),GSM5399010(GSE178840:Baseline_GMP_pattern)
+MDA_MDS_83,MDS,Relapsed_CMP_pattern,NO,66,Female,1,1,,GSM4058610(GSE136815:Relapsed_CMP_pattern),,,
+MDA_MDS_86,MDS,Baseline_GMP_pattern,NO,50,Female,2,2,,,GSM4058464(GSE136812:Baseline_GMP_pattern),GSM5398983(GSE178840:Baseline_GMP_pattern),
+MDA_MDS_87,MDS,Baseline_GMP_pattern,NO,67;68,Male,2,2,,,GSM4058465(GSE136812:Baseline_GMP_pattern),,GSM5399007(GSE178840:Baseline_GMP_pattern)
+MDA_MDS_90,MDS,Baseline_CMP_pattern; Baseline_GMP_pattern,YES,80,Male,2,2,,,,GSM5398984(GSE178840:Baseline_GMP_pattern),GSM5399003(GSE178840:Baseline_CMP_pattern)
+MDA_MDS_92,MDS,Baseline_CMP_pattern; Baseline_GMP_pattern,YES,76,Male,2,2,,,,GSM5398985(GSE178840:Baseline_GMP_pattern),GSM5399004(GSE178840:Baseline_CMP_pattern)
+MDA_MDS_95,MDS,Baseline_GMP_pattern,NO,77,Male,2,2,,,,GSM5398986(GSE178840:Baseline_GMP_pattern),GSM5399011(GSE178840:Baseline_GMP_pattern)

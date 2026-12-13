@@ -1,0 +1,8 @@
+# Large raw downloaded public GEO / TCGA / RefSeq archives (re-downloadable via scripts/fetch_*.py)
+data/
+release/
+__pycache__/
+*.pyc
+*.part
+.DS_Store
+Thumbs.db

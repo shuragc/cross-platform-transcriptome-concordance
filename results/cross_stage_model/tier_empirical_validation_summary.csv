@@ -1,0 +1,4 @@
+﻿tier,n_genes,pct_of_genome,mds_abund_rho,mds_fc_pearson_r,mds_fc_spearman_rho,mds_sign_flip_pct,same133_r_lt_05_pct,aml_pb_dropout_ge25_pct
+Tier1_HighReliability,6286,38.2,0.4448,0.6643,0.6037,29.08,2.88,8.8
+Tier2_Caution,5256,31.9,0.5597,0.6235,0.5233,32.63,14.19,58.62
+Tier3_HighRisk,4925,29.9,0.1783,0.2115,0.1444,50.48,70.17,97.22

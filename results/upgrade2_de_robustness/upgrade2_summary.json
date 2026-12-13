@@ -1,0 +1,631 @@
+{
+  "engine_hyperparams": {
+    "stage1b_immvar_limma": {
+      "d0": 4.765,
+      "s02": 0.05084,
+      "df_res": 740.0
+    },
+    "stage1b_gse137143_voom": {
+      "d0": 3.719,
+      "s02": 0.73947,
+      "df_res": 38.0,
+      "tmm_min": 0.845,
+      "tmm_max": 1.157,
+      "voom_trend_lo_hi": [
+        1.11,
+        0.378
+      ]
+    },
+    "stage1b_gse137143_nb": {
+      "a0": 0.0059,
+      "a1": 4.3493,
+      "prior_var": 0.9633,
+      "shrink_w": 0.9469,
+      "sf_min": 0.659,
+      "sf_max": 1.306,
+      "max_statsmodels_diff": 5e-06
+    },
+    "stage2a_gse19429_limma": {
+      "d0": 3.05,
+      "s02": 0.13492,
+      "df_res": 198.0
+    },
+    "stage2a_gse58831_limma": {
+      "d0": 1.21,
+      "s02": 0.0812,
+      "df_res": 174.0
+    },
+    "stage2a_gse114922_voom": {
+      "d0": 5.071,
+      "s02": 0.8214,
+      "df_res": 88.0,
+      "tmm_min": 0.79,
+      "tmm_max": 1.119,
+      "voom_trend_lo_hi": [
+        1.631,
+        0.529
+      ]
+    },
+    "stage2a_gse114922_nb": {
+      "a0": 0.0602,
+      "a1": 25.6916,
+      "prior_var": 0.5128,
+      "shrink_w": 0.9571,
+      "sf_min": 0.603,
+      "sf_max": 1.446,
+      "max_statsmodels_diff": 0.0
+    }
+  },
+  "stage1b_engines": [
+    {
+      "comparison": "Welch vs Welch(TPM)",
+      "n_genes": 18142,
+      "log2FC_pearson_r": 0.897,
+      "log2FC_spearman_rho": 0.8164,
+      "ols_slope_arr_on_rna": 0.7226,
+      "stat_pearson_r": 0.8588,
+      "stat_spearman_rho": 0.7646,
+      "sign_agree_all": 0.6643,
+      "deg_n_a": 3163,
+      "deg_n_b": 3827,
+      "deg_overlap": 2503,
+      "deg_jaccard": 0.5578,
+      "cat100_lfc": 0.52,
+      "cat500_lfc": 0.718,
+      "rbo_lfc": 0.4666,
+      "cat100_stat": 0.12,
+      "cat500_stat": 0.604,
+      "rbo_stat": 0.0435
+    },
+    {
+      "comparison": "limma vs TMM+voom",
+      "n_genes": 12366,
+      "log2FC_pearson_r": 0.7844,
+      "log2FC_spearman_rho": 0.8662,
+      "ols_slope_arr_on_rna": 0.3682,
+      "stat_pearson_r": 0.8106,
+      "stat_spearman_rho": 0.8731,
+      "sign_agree_all": 0.7204,
+      "deg_n_a": 3069,
+      "deg_n_b": 5533,
+      "deg_overlap": 2647,
+      "deg_jaccard": 0.4445,
+      "cat100_lfc": 0.11,
+      "cat500_lfc": 0.5,
+      "rbo_lfc": 0.0679,
+      "cat100_stat": 0.05,
+      "cat500_stat": 0.352,
+      "rbo_stat": 0.0169
+    },
+    {
+      "comparison": "limma vs DESeq2-NB",
+      "n_genes": 12366,
+      "log2FC_pearson_r": 0.7747,
+      "log2FC_spearman_rho": 0.8667,
+      "ols_slope_arr_on_rna": 0.3635,
+      "stat_pearson_r": 0.8313,
+      "stat_spearman_rho": 0.8796,
+      "sign_agree_all": 0.7261,
+      "deg_n_a": 3069,
+      "deg_n_b": 5482,
+      "deg_overlap": 2660,
+      "deg_jaccard": 0.4515,
+      "cat100_lfc": 0.08,
+      "cat500_lfc": 0.434,
+      "rbo_lfc": 0.0496,
+      "cat100_stat": 0.04,
+      "cat500_stat": 0.372,
+      "rbo_stat": 0.0147
+    },
+    {
+      "comparison": "RNA voom vs DESeq2-NB",
+      "n_genes": 12366,
+      "log2FC_pearson_r": 0.9973,
+      "log2FC_spearman_rho": 0.9986,
+      "ols_slope_arr_on_rna": 0.9969,
+      "stat_pearson_r": 0.9837,
+      "stat_spearman_rho": 0.9931,
+      "sign_agree_all": 0.9918,
+      "deg_n_a": 5533,
+      "deg_n_b": 5482,
+      "deg_overlap": 5449,
+      "deg_jaccard": 0.979,
+      "cat100_lfc": 0.81,
+      "cat500_lfc": 0.844,
+      "rbo_lfc": 0.6971,
+      "cat100_stat": 0.78,
+      "cat500_stat": 0.814,
+      "rbo_stat": 0.7812
+    }
+  ],
+  "stage1b_equalN_22vs21_30x": {
+    "limma_vs_voom_cat100_stat_median": 0.055,
+    "limma_vs_nb_cat100_stat_median": 0.06,
+    "limma_vs_voom_jaccard_median": 0.4445
+  },
+  "stage2a_engines": [
+    {
+      "comparison": "Welch vs Welch(TPM)",
+      "n_genes": 18866,
+      "log2FC_pearson_r": 0.5661,
+      "log2FC_spearman_rho": 0.4462,
+      "ols_slope_arr_on_rna": 0.3693,
+      "stat_pearson_r": 0.4299,
+      "stat_spearman_rho": 0.3704,
+      "sign_agree_all": 0.6229,
+      "deg_n_a": 97,
+      "deg_n_b": 225,
+      "deg_overlap": 55,
+      "deg_jaccard": 0.206,
+      "cat100_lfc": 0.34,
+      "cat500_lfc": 0.318,
+      "rbo_lfc": 0.3466,
+      "cat100_stat": 0.19,
+      "cat500_stat": 0.176,
+      "rbo_stat": 0.2424
+    },
+    {
+      "comparison": "limma vs TMM+voom",
+      "n_genes": 15129,
+      "log2FC_pearson_r": 0.4714,
+      "log2FC_spearman_rho": 0.4638,
+      "ols_slope_arr_on_rna": 0.1732,
+      "stat_pearson_r": 0.5459,
+      "stat_spearman_rho": 0.5046,
+      "sign_agree_all": 0.6607,
+      "deg_n_a": 84,
+      "deg_n_b": 722,
+      "deg_overlap": 61,
+      "deg_jaccard": 0.0819,
+      "cat100_lfc": 0.24,
+      "cat500_lfc": 0.19,
+      "rbo_lfc": 0.1862,
+      "cat100_stat": 0.31,
+      "cat500_stat": 0.23,
+      "rbo_stat": 0.2761
+    },
+    {
+      "comparison": "limma vs DESeq2-NB",
+      "n_genes": 15129,
+      "log2FC_pearson_r": 0.4837,
+      "log2FC_spearman_rho": 0.47,
+      "ols_slope_arr_on_rna": 0.3021,
+      "stat_pearson_r": 0.5029,
+      "stat_spearman_rho": 0.4831,
+      "sign_agree_all": 0.6802,
+      "deg_n_a": 84,
+      "deg_n_b": 355,
+      "deg_overlap": 28,
+      "deg_jaccard": 0.0681,
+      "cat100_lfc": 0.1,
+      "cat500_lfc": 0.21,
+      "rbo_lfc": 0.0369,
+      "cat100_stat": 0.09,
+      "cat500_stat": 0.166,
+      "rbo_stat": 0.0364
+    },
+    {
+      "comparison": "GC-RMA limma vs voom",
+      "n_genes": 15129,
+      "log2FC_pearson_r": 0.4812,
+      "log2FC_spearman_rho": 0.4628,
+      "ols_slope_arr_on_rna": 0.2468,
+      "stat_pearson_r": 0.5595,
+      "stat_spearman_rho": 0.5159,
+      "sign_agree_all": 0.6561,
+      "deg_n_a": 221,
+      "deg_n_b": 722,
+      "deg_overlap": 122,
+      "deg_jaccard": 0.1486,
+      "cat100_lfc": 0.27,
+      "cat500_lfc": 0.206,
+      "rbo_lfc": 0.1982,
+      "cat100_stat": 0.33,
+      "cat500_stat": 0.236,
+      "rbo_stat": 0.2615
+    },
+    {
+      "comparison": "RNA voom vs DESeq2-NB",
+      "n_genes": 15129,
+      "log2FC_pearson_r": 0.8294,
+      "log2FC_spearman_rho": 0.8877,
+      "ols_slope_arr_on_rna": 1.4102,
+      "stat_pearson_r": 0.9239,
+      "stat_spearman_rho": 0.9507,
+      "sign_agree_all": 0.8806,
+      "deg_n_a": 722,
+      "deg_n_b": 355,
+      "deg_overlap": 211,
+      "deg_jaccard": 0.2436,
+      "cat100_lfc": 0.12,
+      "cat500_lfc": 0.402,
+      "rbo_lfc": 0.0969,
+      "cat100_stat": 0.22,
+      "cat500_stat": 0.46,
+      "rbo_stat": 0.1045
+    }
+  ],
+  "oxford_equalN_bootstrap100": {
+    "n_iterations": 100,
+    "target_sample_size": "82 MDS vs 8 HD",
+    "full_limma_vs_voom_ref": {
+      "comparison": "limma vs TMM+voom",
+      "n_genes": 15129,
+      "log2FC_pearson_r": 0.4714,
+      "log2FC_spearman_rho": 0.4638,
+      "ols_slope_arr_on_rna": 0.1732,
+      "stat_pearson_r": 0.5459,
+      "stat_spearman_rho": 0.5046,
+      "sign_agree_all": 0.6607,
+      "deg_n_a": 84,
+      "deg_n_b": 722,
+      "deg_overlap": 61,
+      "deg_jaccard": 0.0819,
+      "cat100_lfc": 0.24,
+      "cat500_lfc": 0.19,
+      "rbo_lfc": 0.1862,
+      "cat100_stat": 0.31,
+      "cat500_stat": 0.23,
+      "rbo_stat": 0.2761
+    },
+    "within_array_equalN": {
+      "log2FC_pearson_r": {
+        "median": 0.6908,
+        "mean": 0.6674,
+        "p2_5": 0.4318,
+        "p97_5": 0.8198
+      },
+      "ols_slope_arr_on_rna": {
+        "median": 0.6666,
+        "mean": 0.6749,
+        "p2_5": 0.3733,
+        "p97_5": 0.9281
+      },
+      "sign_agree_all": {
+        "median": 0.7169,
+        "mean": 0.7082,
+        "p2_5": 0.6083,
+        "p97_5": 0.7931
+      },
+      "deg_jaccard": {
+        "median": 0.3879,
+        "mean": 0.3847,
+        "p2_5": 0.1579,
+        "p97_5": 0.5579
+      },
+      "cat100_lfc": {
+        "median": 0.57,
+        "mean": 0.5566,
+        "p2_5": 0.3948,
+        "p97_5": 0.6752
+      },
+      "cat100_stat": {
+        "median": 0.355,
+        "mean": 0.3337,
+        "p2_5": 0.09,
+        "p97_5": 0.4452
+      },
+      "rbo_stat": {
+        "median": 0.4123,
+        "mean": 0.3778,
+        "p2_5": 0.0801,
+        "p97_5": 0.5328
+      },
+      "deg_n_a": {
+        "median": 47.5,
+        "mean": 53.5,
+        "p2_5": 20.475,
+        "p97_5": 114.775
+      },
+      "deg_n_b": {
+        "median": 48.5,
+        "mean": 57.05,
+        "p2_5": 20.375,
+        "p97_5": 139.25
+      }
+    },
+    "cross_equalN_limma_vs_voom": {
+      "log2FC_pearson_r": {
+        "median": 0.4268,
+        "mean": 0.4237,
+        "p2_5": 0.2633,
+        "p97_5": 0.5187
+      },
+      "ols_slope_arr_on_rna": {
+        "median": 0.1739,
+        "mean": 0.1728,
+        "p2_5": 0.1053,
+        "p97_5": 0.2321
+      },
+      "sign_agree_all": {
+        "median": 0.6431,
+        "mean": 0.6418,
+        "p2_5": 0.5742,
+        "p97_5": 0.6876
+      },
+      "deg_jaccard": {
+        "median": 0.0601,
+        "mean": 0.0625,
+        "p2_5": 0.0255,
+        "p97_5": 0.1095
+      },
+      "cat100_lfc": {
+        "median": 0.24,
+        "mean": 0.2323,
+        "p2_5": 0.1748,
+        "p97_5": 0.28
+      },
+      "cat100_stat": {
+        "median": 0.29,
+        "mean": 0.2778,
+        "p2_5": 0.1148,
+        "p97_5": 0.35
+      },
+      "rbo_stat": {
+        "median": 0.2571,
+        "mean": 0.2523,
+        "p2_5": 0.1073,
+        "p97_5": 0.336
+      },
+      "deg_n_a": {
+        "median": 47.5,
+        "mean": 53.5,
+        "p2_5": 20.475,
+        "p97_5": 114.775
+      },
+      "deg_n_b": {
+        "median": 722.0,
+        "mean": 722.0,
+        "p2_5": 722.0,
+        "p97_5": 722.0
+      }
+    },
+    "cross_equalN_limma_vs_nb": {
+      "log2FC_pearson_r": {
+        "median": 0.4393,
+        "mean": 0.4374,
+        "p2_5": 0.292,
+        "p97_5": 0.55
+      },
+      "ols_slope_arr_on_rna": {
+        "median": 0.3065,
+        "mean": 0.3028,
+        "p2_5": 0.1908,
+        "p97_5": 0.4062
+      },
+      "sign_agree_all": {
+        "median": 0.6581,
+        "mean": 0.6597,
+        "p2_5": 0.6012,
+        "p97_5": 0.7082
+      },
+      "deg_jaccard": {
+        "median": 0.0394,
+        "mean": 0.0438,
+        "p2_5": 0.0145,
+        "p97_5": 0.0993
+      },
+      "cat100_lfc": {
+        "median": 0.1,
+        "mean": 0.1054,
+        "p2_5": 0.0448,
+        "p97_5": 0.1852
+      },
+      "cat100_stat": {
+        "median": 0.07,
+        "mean": 0.0646,
+        "p2_5": 0.0048,
+        "p97_5": 0.1452
+      },
+      "rbo_stat": {
+        "median": 0.027,
+        "mean": 0.029,
+        "p2_5": 0.0031,
+        "p97_5": 0.0624
+      },
+      "deg_n_a": {
+        "median": 47.5,
+        "mean": 53.5,
+        "p2_5": 20.475,
+        "p97_5": 114.775
+      },
+      "deg_n_b": {
+        "median": 355.0,
+        "mean": 355.0,
+        "p2_5": 355.0,
+        "p97_5": 355.0
+      }
+    }
+  },
+  "oxford_matched_subtype": [
+    {
+      "comparison": "All MDS vs HD (limma vs voom)",
+      "n_genes": 15129,
+      "log2FC_pearson_r": 0.4714,
+      "log2FC_spearman_rho": 0.4638,
+      "ols_slope_arr_on_rna": 0.1732,
+      "stat_pearson_r": 0.5459,
+      "stat_spearman_rho": 0.5046,
+      "sign_agree_all": 0.6607,
+      "deg_n_a": 84,
+      "deg_n_b": 722,
+      "deg_overlap": 61,
+      "deg_jaccard": 0.0819,
+      "cat100_lfc": 0.24,
+      "cat500_lfc": 0.19,
+      "rbo_lfc": 0.1862,
+      "cat100_stat": 0.31,
+      "cat500_stat": 0.23,
+      "rbo_stat": 0.2761
+    },
+    {
+      "comparison": "RARS vs HD vs SF3B1-mut vs HD (voom)",
+      "n_genes": 15129,
+      "log2FC_pearson_r": 0.5188,
+      "log2FC_spearman_rho": 0.5697,
+      "ols_slope_arr_on_rna": 0.2068,
+      "stat_pearson_r": 0.6511,
+      "stat_spearman_rho": 0.6307,
+      "sign_agree_all": 0.6998,
+      "deg_n_a": 206,
+      "deg_n_b": 1181,
+      "deg_overlap": 102,
+      "deg_jaccard": 0.0794,
+      "cat100_lfc": 0.16,
+      "cat500_lfc": 0.172,
+      "rbo_lfc": 0.0696,
+      "cat100_stat": 0.06,
+      "cat500_stat": 0.156,
+      "rbo_stat": 0.0431
+    },
+    {
+      "comparison": "RARS vs HD vs SF3B1-mut vs HD (NB)",
+      "n_genes": 15129,
+      "log2FC_pearson_r": 0.5814,
+      "log2FC_spearman_rho": 0.5906,
+      "ols_slope_arr_on_rna": 0.3363,
+      "stat_pearson_r": 0.6432,
+      "stat_spearman_rho": 0.6261,
+      "sign_agree_all": 0.7115,
+      "deg_n_a": 206,
+      "deg_n_b": 1074,
+      "deg_overlap": 119,
+      "deg_jaccard": 0.1025,
+      "cat100_lfc": 0.11,
+      "cat500_lfc": 0.246,
+      "rbo_lfc": 0.0503,
+      "cat100_stat": 0.08,
+      "cat500_stat": 0.202,
+      "rbo_stat": 0.0466
+    },
+    {
+      "comparison": "Within-MDS: RARS/Non vs SF3B1/WT (voom)",
+      "n_genes": 15129,
+      "log2FC_pearson_r": 0.5667,
+      "log2FC_spearman_rho": 0.6211,
+      "ols_slope_arr_on_rna": 0.2651,
+      "stat_pearson_r": 0.73,
+      "stat_spearman_rho": 0.7003,
+      "sign_agree_all": 0.7396,
+      "deg_n_a": 100,
+      "deg_n_b": 782,
+      "deg_overlap": 83,
+      "deg_jaccard": 0.1039,
+      "cat100_lfc": 0.27,
+      "cat500_lfc": 0.242,
+      "rbo_lfc": 0.2286,
+      "cat100_stat": 0.36,
+      "cat500_stat": 0.364,
+      "rbo_stat": 0.2091
+    },
+    {
+      "comparison": "Within-MDS: RARS/Non vs SF3B1/WT (NB)",
+      "n_genes": 15129,
+      "log2FC_pearson_r": 0.5763,
+      "log2FC_spearman_rho": 0.6198,
+      "ols_slope_arr_on_rna": 0.376,
+      "stat_pearson_r": 0.7159,
+      "stat_spearman_rho": 0.6877,
+      "sign_agree_all": 0.7227,
+      "deg_n_a": 100,
+      "deg_n_b": 427,
+      "deg_overlap": 34,
+      "deg_jaccard": 0.069,
+      "cat100_lfc": 0.08,
+      "cat500_lfc": 0.186,
+      "rbo_lfc": 0.0505,
+      "cat100_stat": 0.21,
+      "cat500_stat": 0.276,
+      "rbo_stat": 0.1207
+    }
+  ],
+  "gsea_robustness": {
+    "Hallmark_limma_vs_voom": {
+      "n_pathways": 50,
+      "nes_pearson_r": 0.5293,
+      "nes_spearman_rho": 0.6141,
+      "sign_agree": 0.66,
+      "sig_fdr05_a": 19,
+      "sig_fdr05_b": 33,
+      "sig_same_dir": 13,
+      "sig_opp_dir": 1,
+      "sig_jaccard": 0.3421,
+      "opposite_sig_pathways": [
+        "p53 Pathway"
+      ]
+    },
+    "Hallmark_limma_vs_NB": {
+      "n_pathways": 50,
+      "nes_pearson_r": 0.5973,
+      "nes_spearman_rho": 0.6515,
+      "sign_agree": 0.7,
+      "sig_fdr05_a": 19,
+      "sig_fdr05_b": 25,
+      "sig_same_dir": 12,
+      "sig_opp_dir": 1,
+      "sig_jaccard": 0.3871,
+      "opposite_sig_pathways": [
+        "p53 Pathway"
+      ]
+    },
+    "Hallmark_voom_vs_NB": {
+      "n_pathways": 50,
+      "nes_pearson_r": 0.8581,
+      "nes_spearman_rho": 0.9043,
+      "sign_agree": 0.88,
+      "sig_fdr05_a": 33,
+      "sig_fdr05_b": 25,
+      "sig_same_dir": 23,
+      "sig_opp_dir": 0,
+      "sig_jaccard": 0.6571,
+      "opposite_sig_pathways": []
+    },
+    "KEGG_limma_vs_voom": {
+      "n_pathways": 309,
+      "nes_pearson_r": 0.26,
+      "nes_spearman_rho": 0.2535,
+      "sign_agree": 0.3689,
+      "sig_fdr05_a": 13,
+      "sig_fdr05_b": 132,
+      "sig_same_dir": 7,
+      "sig_opp_dir": 0,
+      "sig_jaccard": 0.0507,
+      "opposite_sig_pathways": []
+    },
+    "KEGG_limma_vs_NB": {
+      "n_pathways": 309,
+      "nes_pearson_r": 0.1769,
+      "nes_spearman_rho": 0.1108,
+      "sign_agree": 0.4369,
+      "sig_fdr05_a": 13,
+      "sig_fdr05_b": 134,
+      "sig_same_dir": 5,
+      "sig_opp_dir": 1,
+      "sig_jaccard": 0.0355,
+      "opposite_sig_pathways": [
+        "Endocytosis"
+      ]
+    },
+    "KEGG_voom_vs_NB": {
+      "n_pathways": 309,
+      "nes_pearson_r": 0.8613,
+      "nes_spearman_rho": 0.9027,
+      "sign_agree": 0.8738,
+      "sig_fdr05_a": 132,
+      "sig_fdr05_b": 134,
+      "sig_same_dir": 104,
+      "sig_opp_dir": 0,
+      "sig_jaccard": 0.642,
+      "opposite_sig_pathways": []
+    }
+  },
+  "ifn_gamma_detail": {
+    "pathway": "Interferon Gamma Response",
+    "limma_NES": 1.347,
+    "limma_FDR": 0.0595,
+    "voom_NES": -1.208,
+    "voom_FDR": 0.1286,
+    "nb_NES": 1.284,
+    "nb_FDR": 0.0714
+  }
+}

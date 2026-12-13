@@ -1,0 +1,114 @@
+{
+  "train_stage1b": {
+    "n_genes": 18135,
+    "n_discordant": 7187,
+    "cv5_auroc_mean": 0.7649,
+    "cv5_auroc_sd": 0.0051,
+    "oof_pr_auc": 0.6846,
+    "coef_table": [
+      {
+        "feature": "log2_tpm",
+        "label": "基线表达丰度 log2(TPM+1)",
+        "beta_std": -0.5073,
+        "odds_ratio_per_sd": 0.6021,
+        "or_ci_low": 0.5623,
+        "or_ci_high": 0.6447,
+        "z_stat": -14.536,
+        "pval": 7.135537790882678e-48
+      },
+      {
+        "feature": "is_low_abund",
+        "label": "低丰度标志 (TPM < 1)",
+        "beta_std": 0.521,
+        "odds_ratio_per_sd": 1.6838,
+        "or_ci_low": 1.5856,
+        "or_ci_high": 1.7881,
+        "z_stat": 16.989,
+        "pval": 9.914359780796024e-65
+      },
+      {
+        "feature": "log2_length",
+        "label": "精确 RSEM 转录本长度 log2(bp)",
+        "beta_std": -0.1862,
+        "odds_ratio_per_sd": 0.8301,
+        "or_ci_low": 0.7992,
+        "or_ci_high": 0.8622,
+        "z_stat": -9.608,
+        "pval": 7.416064802288258e-22
+      },
+      {
+        "feature": "log2_isoforms",
+        "label": "精确 RSEM 异构体数 log2(N)",
+        "beta_std": -0.0355,
+        "odds_ratio_per_sd": 0.9651,
+        "or_ci_low": 0.9295,
+        "or_ci_high": 1.0021,
+        "z_stat": -1.851,
+        "pval": 0.06414558424798689
+      },
+      {
+        "feature": "is_ncrna",
+        "label": "非编码 RNA (ncRNA/other)",
+        "beta_std": 0.0537,
+        "odds_ratio_per_sd": 1.0552,
+        "or_ci_low": 1.0165,
+        "or_ci_high": 1.0953,
+        "z_stat": 2.821,
+        "pval": 0.004791570967442426
+      },
+      {
+        "feature": "is_single_probe",
+        "label": "芯片单探针覆盖 (1 probe)",
+        "beta_std": -0.0021,
+        "odds_ratio_per_sd": 0.9979,
+        "or_ci_low": 0.9639,
+        "or_ci_high": 1.0332,
+        "z_stat": -0.116,
+        "pval": 0.9074584842458887
+      }
+    ]
+  },
+  "zero_shot_transfer_aurocs": {
+    "T1_MDS_CD34_sign_flip_all": 0.6056,
+    "T1b_MDS_CD34_sign_flip_absFC_ge_03": 0.6096,
+    "T2_Same133Array_RMA_vs_GCRMA_r_lt_05": 0.8968,
+    "T3_AML_PB_dropout_ge_25pct": 0.9364,
+    "T4_MAQC_qPCR_vs_Affy_AvsC_sign_flip": 0.5249
+  },
+  "tier_validation": [
+    {
+      "tier": "Tier1_HighReliability",
+      "n_genes": 6286,
+      "pct_of_genome": 38.2,
+      "mds_abund_rho": 0.4448,
+      "mds_fc_pearson_r": 0.6643,
+      "mds_fc_spearman_rho": 0.6037,
+      "mds_sign_flip_pct": 29.08,
+      "same133_r_lt_05_pct": 2.88,
+      "aml_pb_dropout_ge25_pct": 8.8
+    },
+    {
+      "tier": "Tier2_Caution",
+      "n_genes": 5256,
+      "pct_of_genome": 31.9,
+      "mds_abund_rho": 0.5597,
+      "mds_fc_pearson_r": 0.6235,
+      "mds_fc_spearman_rho": 0.5233,
+      "mds_sign_flip_pct": 32.63,
+      "same133_r_lt_05_pct": 14.19,
+      "aml_pb_dropout_ge25_pct": 58.62
+    },
+    {
+      "tier": "Tier3_HighRisk",
+      "n_genes": 4925,
+      "pct_of_genome": 29.9,
+      "mds_abund_rho": 0.1783,
+      "mds_fc_pearson_r": 0.2115,
+      "mds_fc_spearman_rho": 0.1444,
+      "mds_sign_flip_pct": 50.48,
+      "same133_r_lt_05_pct": 70.17,
+      "aml_pb_dropout_ge25_pct": 97.22
+    }
+  ],
+  "atlas_total_genes": 16467
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Cross-Platform Transcriptome Concordance Atlas and Diagnostic Framework (RT-qPCR, Microarray, Bulk RNA-seq, and scRNA-seq Pseudo-Bulk)",
+  "upload_type": "software",
+  "version": "v1.0.0",
+  "description": "Reproducible analysis codebase, 18,135-gene Human Cross-Platform Reliability Atlas v2, zero-dependency offline interactive HTML5 Atlas Explorer, CLI gene-list auditor, and six multi-panel publication figures accompanying the manuscript 'Structural Cross-Platform Discordance Across RT-qPCR, Microarray, Bulk RNA-seq, and Single-Cell Pseudo-Bulk Quantifications Causes Clinical Risk Reclassification in Myeloid Malignancies'.",
+  "license": "mit",
+  "access_right": "open",
+  "creators": [
+    {"name": "Guo, Chao", "affiliation": "Department of Hematology, China-Japan Friendship Hospital, Beijing, China", "orcid": "0000-0003-3729-4594"},
+    {"name": "Gao, Ya-yue", "affiliation": "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"},
+    {"name": "Ju, Qian-qian", "affiliation": "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"},
+    {"name": "Wang, Min", "affiliation": "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"},
+    {"name": "Liu, Zi-xian", "affiliation": "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"},
+    {"name": "Huang, Yuan", "affiliation": "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"},
+    {"name": "Huang, Li-ling", "affiliation": "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"},
+    {"name": "Qiu, Yu", "affiliation": "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"},
+    {"name": "Wang, Jing-ya", "affiliation": "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"},
+    {"name": "Li, Yang", "affiliation": "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"},
+    {"name": "Zhang, Chun-xia", "affiliation": "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"},
+    {"name": "Gong, Ming", "affiliation": "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"},
+    {"name": "Li, Zhen-ling", "affiliation": "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"}
+  ],
+  "keywords": [
+    "cross-platform transcriptome concordance",
+    "RT-qPCR",
+    "microarray",
+    "bulk RNA-seq",
+    "scRNA-seq pseudo-bulk",
+    "CITE-seq",
+    "TCGA-LAML",
+    "LSC17",
+    "myelodysplastic syndromes",
+    "reliability atlas"
+  ]
+}

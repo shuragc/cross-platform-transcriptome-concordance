@@ -1,0 +1,11 @@
+feature,logit_tcga_delta_auroc,gbdt_tcga_delta_auroc,logit_std_coef
+log2_abundance,0.17251,0.07878,-0.7246
+gc_content,0.02717,-0.00896,0.2066
+log2_rsem_len,0.01564,0.02707,-0.2092
+gc_extreme,0.01057,-0.00244,0.2607
+log2_genomic_span,0.00811,0.00026,-0.1242
+is_single_probe,0.00033,0.0,-0.0196
+is_protein_coding,-4e-05,0.00036,0.003
+log2_isoforms,-0.00227,-0.00098,0.0708
+log2_refseq_tx,-0.0023,-0.00082,0.0714
+log2_utr_len,-0.00246,-0.00112,0.15

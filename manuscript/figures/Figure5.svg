@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="880" viewBox="0 0 1360 880">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>.ftitle{font:700 18px "Segoe UI",Arial,Helvetica,sans-serif;fill:#0f172a}.fsub{font:400 12px "Segoe UI",Arial,Helvetica,sans-serif;fill:#475569}.ptitle{font:700 13.5px "Segoe UI",Arial,Helvetica,sans-serif;fill:#0f172a}.psub{font:400 11px "Segoe UI",Arial,Helvetica,sans-serif;fill:#475569}.lbl{font:400 10.5px "Segoe UI",Arial,Helvetica,sans-serif;fill:#334155}.lblb{font:600 10.5px "Segoe UI",Arial,Helvetica,sans-serif;fill:#0f172a}.num{font:600 10px "Segoe UI",Arial,Helvetica,sans-serif;fill:#0f172a}.badge{font:700 11px "Segoe UI",Arial,Helvetica,sans-serif;fill:#ffffff}</style>
+<text x="24" y="30" class="ftitle">Figure 5 | Pathway-Level GSEA Rescue vs Failure: Partial Hallmark Rescue, KEGG Collapse &amp; Naive CD34&gt;0 Inversion</text>
+<text x="24" y="48" class="fsub">Evaluating MSigDB Hallmark (50) and KEGG (320) across Oxford MDS statistical engines and AML single-cell pseudo-bulk gating modes</text>
+<rect x="24" y="66" width="646" height="380" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="34" y="76" width="22" height="22" rx="5" fill="#0f172a"/>
+<text x="45" y="91" text-anchor="middle" class="badge">A</text>
+<text x="64" y="92" class="ptitle">Oxford MDS CD34+: Hallmark (50) vs KEGG (320) GSEA Engine Robustness</text>
+<text x="64" y="108" class="psub">Within-RNA-seq voom vs NB reaches r = 0.86; cross-platform Hallmark = 0.53–0.60 while KEGG collapses to 0.18–0.26</text>
+<line x1="80" y1="358.0" x2="644" y2="358.0" stroke="#e2e8f0"/>
+<text x="72" y="362.0" text-anchor="end" class="lbl">0.00</text>
+<line x1="80" y1="302.0" x2="644" y2="302.0" stroke="#e2e8f0"/>
+<text x="72" y="306.0" text-anchor="end" class="lbl">0.25</text>
+<line x1="80" y1="246.0" x2="644" y2="246.0" stroke="#e2e8f0"/>
+<text x="72" y="250.0" text-anchor="end" class="lbl">0.50</text>
+<line x1="80" y1="190.0" x2="644" y2="190.0" stroke="#e2e8f0"/>
+<text x="72" y="194.0" text-anchor="end" class="lbl">0.75</text>
+<line x1="80" y1="134.0" x2="644" y2="134.0" stroke="#e2e8f0"/>
+<text x="72" y="138.0" text-anchor="end" class="lbl">1.00</text>
+<rect x="92.0" y="165.8" width="26.0" height="192.2" fill="#1d4ed8" rx="2"/>
+<text x="105.0" y="161.8" text-anchor="middle" class="num">0.86</text>
+<rect x="121.0" y="165.1" width="26.0" height="192.9" fill="#dc2626" rx="2"/>
+<text x="134.0" y="161.1" text-anchor="middle" class="num">0.86</text>
+<rect x="150.0" y="210.8" width="26.0" height="147.2" fill="#0d9488" rx="2"/>
+<text x="163.0" y="206.8" text-anchor="middle" class="num">0.66</text>
+<rect x="179.0" y="214.2" width="26.0" height="143.8" fill="#d97706" rx="2"/>
+<text x="192.0" y="210.2" text-anchor="middle" class="num">0.64</text>
+<text x="148.0" y="374" text-anchor="middle" class="lblb">Within-RNA</text>
+<text x="148.0" y="387" text-anchor="middle" class="lblb">voom vs NB</text>
+<rect x="233.0" y="236.3" width="26.0" height="121.7" fill="#1d4ed8" rx="2"/>
+<text x="246.0" y="232.3" text-anchor="middle" class="num">0.54</text>
+<rect x="262.0" y="309.6" width="26.0" height="48.4" fill="#dc2626" rx="2"/>
+<text x="275.0" y="305.6" text-anchor="middle" class="num">0.22</text>
+<rect x="291.0" y="302.0" width="26.0" height="56.0" fill="#0d9488" rx="2"/>
+<text x="304.0" y="298.0" text-anchor="middle" class="num">0.25</text>
+<rect x="320.0" y="352.8" width="26.0" height="5.2" fill="#d97706" rx="2"/>
+<text x="333.0" y="348.8" text-anchor="middle" class="num">0.02</text>
+<text x="289.0" y="374" text-anchor="middle" class="lblb">Cross-Platform</text>
+<text x="289.0" y="387" text-anchor="middle" class="lblb">Welch (TPM)</text>
+<rect x="374.0" y="239.4" width="26.0" height="118.6" fill="#1d4ed8" rx="2"/>
+<text x="387.0" y="235.4" text-anchor="middle" class="num">0.53</text>
+<rect x="403.0" y="299.8" width="26.0" height="58.2" fill="#dc2626" rx="2"/>
+<text x="416.0" y="295.8" text-anchor="middle" class="num">0.26</text>
+<rect x="432.0" y="281.4" width="26.0" height="76.6" fill="#0d9488" rx="2"/>
+<text x="445.0" y="277.4" text-anchor="middle" class="num">0.34</text>
+<rect x="461.0" y="346.6" width="26.0" height="11.4" fill="#d97706" rx="2"/>
+<text x="474.0" y="342.6" text-anchor="middle" class="num">0.05</text>
+<text x="430.0" y="374" text-anchor="middle" class="lblb">Cross-Platform</text>
+<text x="430.0" y="387" text-anchor="middle" class="lblb">limma vs voom</text>
+<rect x="515.0" y="224.2" width="26.0" height="133.8" fill="#1d4ed8" rx="2"/>
+<text x="528.0" y="220.2" text-anchor="middle" class="num">0.60</text>
+<rect x="544.0" y="318.4" width="26.0" height="39.6" fill="#dc2626" rx="2"/>
+<text x="557.0" y="314.4" text-anchor="middle" class="num">0.18</text>
+<rect x="573.0" y="271.3" width="26.0" height="86.7" fill="#0d9488" rx="2"/>
+<text x="586.0" y="267.3" text-anchor="middle" class="num">0.39</text>
+<rect x="602.0" y="350.0" width="26.0" height="8.0" fill="#d97706" rx="2"/>
+<text x="615.0" y="346.0" text-anchor="middle" class="num">0.04</text>
+<text x="571.0" y="374" text-anchor="middle" class="lblb">Cross-Platform</text>
+<text x="571.0" y="387" text-anchor="middle" class="lblb">limma vs NB</text>
+<rect x="80" y="420" width="11" height="11" fill="#1d4ed8" rx="2"/><text x="95" y="429" class="lbl">Hallmark NES r</text>
+<rect x="218" y="420" width="11" height="11" fill="#dc2626" rx="2"/><text x="233" y="429" class="lbl">KEGG NES r</text>
+<rect x="356" y="420" width="11" height="11" fill="#0d9488" rx="2"/><text x="371" y="429" class="lbl">Hallmark Jacc</text>
+<rect x="494" y="420" width="11" height="11" fill="#d97706" rx="2"/><text x="509" y="429" class="lbl">KEGG Jacc</text>
+<rect x="690" y="66" width="646" height="380" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="700" y="76" width="22" height="22" rx="5" fill="#0f172a"/>
+<text x="711" y="91" text-anchor="middle" class="badge">B</text>
+<text x="730" y="92" class="ptitle">Oxford MDS Hallmark NES Scatter (Bulk RNA-seq vs Microarray)</text>
+<text x="730" y="108" class="psub">Red points: pathways discordant in direction (e.g., Interferon Gamma Response, p53 Pathway, Complement)</text>
+<rect x="758" y="128" width="360" height="258" fill="#ffffff" stroke="#cbd5e1"/>
+<line x1="938.0" y1="128" x2="938.0" y2="386" stroke="#94a3b8" stroke-dasharray="4,3"/>
+<line x1="758" y1="257.0" x2="1118" y2="257.0" stroke="#94a3b8" stroke-dasharray="4,3"/>
+<circle cx="771.7" cy="358.9" r="3.8" fill="#1d4ed8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="818.3" cy="328.5" r="3.8" fill="#1d4ed8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="836.9" cy="312.3" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="847.3" cy="315.9" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="838.0" cy="315.7" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="801.8" cy="340.9" r="3.8" fill="#1d4ed8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="817.4" cy="209.9" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="991.7" cy="211.1" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="871.5" cy="349.7" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="820.8" cy="323.3" r="3.8" fill="#1d4ed8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="858.3" cy="206.3" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="886.4" cy="198.6" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="854.9" cy="212.2" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="857.3" cy="210.3" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="856.2" cy="300.2" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="854.3" cy="218.3" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="983.9" cy="200.2" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1056.4" cy="155.6" r="3.8" fill="#1d4ed8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="856.6" cy="185.7" r="5.0" fill="#dc2626" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="856.0" cy="205.3" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="855.3" cy="297.7" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="848.7" cy="292.4" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="830.1" cy="198.0" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="856.0" cy="302.0" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="875.1" cy="219.1" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="867.3" cy="217.5" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="879.5" cy="361.1" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="991.4" cy="319.5" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1035.3" cy="206.6" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="804.8" cy="314.1" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="792.6" cy="317.0" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="862.0" cy="197.1" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1008.0" cy="203.0" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1030.7" cy="196.3" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="872.3" cy="215.0" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="986.4" cy="191.2" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="842.3" cy="200.9" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="850.4" cy="205.3" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="845.2" cy="206.6" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="814.9" cy="324.2" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1007.4" cy="169.9" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="828.9" cy="207.4" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="811.8" cy="321.0" r="3.8" fill="#1d4ed8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1008.5" cy="203.0" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1021.3" cy="203.3" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="824.9" cy="309.4" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="876.5" cy="301.5" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="813.1" cy="324.8" r="3.8" fill="#1d4ed8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="848.3" cy="312.7" r="3.8" fill="#94a3b8" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="890.3" cy="227.1" r="3.8" fill="#d97706" fill-opacity="0.85" stroke="#ffffff" stroke-width="0.6"/>
+<text x="862.6" y="179.7" class="num" fill="#0f172a">Interferon Gamma</text>
+<text x="966.4" y="147.6" class="num" fill="#0f172a">Interferon Alpha</text>
+<text x="777.7" y="370.9" class="num" fill="#0f172a">TNF-alpha</text>
+<text x="848.3" y="194.9" class="num" fill="#0f172a">p53 Pathway</text>
+<text x="938.0" y="408" text-anchor="middle" class="lblb">Bulk RNA-seq Hallmark NES (GSE114922)</text>
+<text x="716" y="257.0" text-anchor="middle" transform="rotate(-90 716 257.0)" class="lblb">Microarray Hallmark NES (GSE19429)</text>
+<rect x="1134" y="138" width="188" height="236" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="1144" y="160" class="lblb" fill="#dc2626">Opposite-Sign Warnings</text>
+<text x="1144" y="180" class="lbl">• IFN-gamma (Welch):</text>
+<text x="1144" y="196" class="lbl">  RNA NES=-1.36 (p=.041)</text>
+<text x="1144" y="212" class="lbl">  Array NES=+1.66 (p=.023)</text>
+<text x="1144" y="228" class="lbl"></text>
+<text x="1144" y="244" class="lbl">• p53 Pathway (limma vs</text>
+<text x="1144" y="260" class="lbl">  voom AND limma vs NB):</text>
+<text x="1144" y="276" class="lbl">  Significant in OPPOSITE</text>
+<text x="1144" y="292" class="lbl">  directions across BOTH</text>
+<text x="1144" y="308" class="lbl">  RNA-seq DE engines!</text>
+<text x="1144" y="324" class="lbl"></text>
+<text x="1144" y="340" class="lbl">• KEGG (320 pathways):</text>
+<text x="1144" y="356" class="lbl">  Only 36–45% sign agree!</text>
+<rect x="24" y="468" width="520" height="386" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="34" y="478" width="22" height="22" rx="5" fill="#0f172a"/>
+<text x="45" y="493" text-anchor="middle" class="badge">C</text>
+<text x="64" y="494" class="ptitle">AML Pseudo-Bulk GSEA: HSPC-Anno Direction Rescue vs CD34&gt;0 Collapse</text>
+<text x="64" y="510" class="psub">HSPC-Anno keeps 88% sign agreement with Bulk (0 opp-sig); naive CD34&gt;0 collapses to 26% sign!</text>
+<line x1="78" y1="760.0" x2="522" y2="760.0" stroke="#e2e8f0"/>
+<text x="70" y="764.0" text-anchor="end" class="lbl">0.00</text>
+<line x1="78" y1="704.0" x2="522" y2="704.0" stroke="#e2e8f0"/>
+<text x="70" y="708.0" text-anchor="end" class="lbl">0.25</text>
+<line x1="78" y1="648.0" x2="522" y2="648.0" stroke="#e2e8f0"/>
+<text x="70" y="652.0" text-anchor="end" class="lbl">0.50</text>
+<line x1="78" y1="592.0" x2="522" y2="592.0" stroke="#e2e8f0"/>
+<text x="70" y="596.0" text-anchor="end" class="lbl">0.75</text>
+<line x1="78" y1="536.0" x2="522" y2="536.0" stroke="#e2e8f0"/>
+<text x="70" y="540.0" text-anchor="end" class="lbl">1.00</text>
+<rect x="92.0" y="696.8" width="34.0" height="63.2" fill="#0d9488" rx="2"/>
+<text x="109.0" y="692.8" text-anchor="middle" class="num">0.28</text>
+<rect x="130.0" y="562.9" width="34.0" height="197.1" fill="#1d4ed8" rx="2"/>
+<text x="147.0" y="558.9" text-anchor="middle" class="num">88%</text>
+<text x="128.0" y="776" text-anchor="middle" class="lblb">PB HSPC-Anno</text>
+<text x="128.0" y="789" text-anchor="middle" class="lblb">vs GSE30029</text>
+<rect x="203.0" y="694.4" width="34.0" height="65.6" fill="#0d9488" rx="2"/>
+<text x="220.0" y="690.4" text-anchor="middle" class="num">0.29</text>
+<rect x="241.0" y="562.9" width="34.0" height="197.1" fill="#1d4ed8" rx="2"/>
+<text x="258.0" y="558.9" text-anchor="middle" class="num">88%</text>
+<text x="239.0" y="776" text-anchor="middle" class="lblb">PB Non-Cycling</text>
+<text x="239.0" y="789" text-anchor="middle" class="lblb">vs GSE30029</text>
+<rect x="314.0" y="728.0" width="34.0" height="32.0" fill="#dc2626" rx="2"/>
+<text x="331.0" y="724.0" text-anchor="middle" class="num">0.14</text>
+<rect x="352.0" y="701.8" width="34.0" height="58.2" fill="#ea580c" rx="2"/>
+<text x="369.0" y="697.8" text-anchor="middle" class="num">26%</text>
+<text x="350.0" y="776" text-anchor="middle" class="lblb">PB Naive CD34&gt;0</text>
+<text x="350.0" y="789" text-anchor="middle" class="lblb">vs GSE30029</text>
+<rect x="425.0" y="648.8" width="34.0" height="111.2" fill="#dc2626" rx="2"/>
+<text x="442.0" y="644.8" text-anchor="middle" class="num">0.50</text>
+<rect x="463.0" y="674.9" width="34.0" height="85.1" fill="#ea580c" rx="2"/>
+<text x="480.0" y="670.9" text-anchor="middle" class="num">38%</text>
+<text x="461.0" y="776" text-anchor="middle" class="lblb">PB CD34&gt;0</text>
+<text x="461.0" y="789" text-anchor="middle" class="lblb">vs PB HSPC-Anno</text>
+<rect x="78" y="828" width="11" height="11" fill="#0d9488" rx="2"/><text x="93" y="837" class="lbl">Hallmark NES r (Teal=HSPC, Red=CD34&gt;0)</text>
+<rect x="336" y="828" width="11" height="11" fill="#1d4ed8" rx="2"/><text x="351" y="837" class="lbl">Direction Sign%</text>
+<rect x="564" y="468" width="772" height="386" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="574" y="478" width="22" height="22" rx="5" fill="#0f172a"/>
+<text x="585" y="493" text-anchor="middle" class="badge">D</text>
+<text x="604" y="494" class="ptitle">Catastrophic Inversion of 8/10 Core Cancer Hallmarks Under Naive CD34 &gt; 0 Gating</text>
+<text x="604" y="510" class="psub">Bulk GSE30029 (Blue) and PB HSPC-Anno (Teal) align; Naive PB CD34&gt;0 (Red) flips E2F, G2M, MYC, OXPHOS, DNA Repair!</text>
+<rect x="768" y="534" width="536" height="260" fill="#ffffff" stroke="#cbd5e1"/>
+<line x1="829.8" y1="534" x2="829.8" y2="794" stroke="#e2e8f0" stroke-width="1"/>
+<text x="829.8" y="810" text-anchor="middle" class="lbl">-2.0</text>
+<line x1="932.9" y1="534" x2="932.9" y2="794" stroke="#e2e8f0" stroke-width="1"/>
+<text x="932.9" y="810" text-anchor="middle" class="lbl">-1.0</text>
+<line x1="1036.0" y1="534" x2="1036.0" y2="794" stroke="#0f172a" stroke-width="1.4"/>
+<text x="1036.0" y="810" text-anchor="middle" class="lbl">+0.0</text>
+<line x1="1139.1" y1="534" x2="1139.1" y2="794" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1139.1" y="810" text-anchor="middle" class="lbl">+1.0</text>
+<line x1="1242.2" y1="534" x2="1242.2" y2="794" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1242.2" y="810" text-anchor="middle" class="lbl">+2.0</text>
+<text x="760" y="551.0" text-anchor="end" class="lblb">G2-M Checkpoint</text>
+<line x1="808.1" y1="547.0" x2="1143.5" y2="547.0" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="808.1" cy="547.0" r="5.2" fill="#1d4ed8"/>
+<circle cx="936.3" cy="547.0" r="4.8" fill="#0d9488"/>
+<circle cx="1143.5" cy="547.0" r="5.2" fill="#dc2626"/>
+<text x="760" y="577.0" text-anchor="end" class="lblb">Mitotic Spindle</text>
+<line x1="839.1" y1="573.0" x2="1127.4" y2="573.0" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="839.1" cy="573.0" r="5.2" fill="#1d4ed8"/>
+<circle cx="907.9" cy="573.0" r="4.8" fill="#0d9488"/>
+<circle cx="1127.4" cy="573.0" r="5.2" fill="#dc2626"/>
+<text x="760" y="603.0" text-anchor="end" class="lblb">E2F Targets</text>
+<line x1="803.9" y1="599.0" x2="1143.1" y2="599.0" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="803.9" cy="599.0" r="5.2" fill="#1d4ed8"/>
+<circle cx="909.7" cy="599.0" r="4.8" fill="#0d9488"/>
+<circle cx="1143.1" cy="599.0" r="5.2" fill="#dc2626"/>
+<text x="760" y="629.0" text-anchor="end" class="lblb">Myc Targets V1</text>
+<line x1="927.8" y1="625.0" x2="1103.3" y2="625.0" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="927.8" cy="625.0" r="5.2" fill="#1d4ed8"/>
+<circle cx="945.7" cy="625.0" r="4.8" fill="#0d9488"/>
+<circle cx="1103.3" cy="625.0" r="5.2" fill="#dc2626"/>
+<text x="760" y="655.0" text-anchor="end" class="lblb">Oxidative Phosphorylation</text>
+<line x1="970.7" y1="651.0" x2="1143.8" y2="651.0" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="970.7" cy="651.0" r="5.2" fill="#1d4ed8"/>
+<circle cx="980.7" cy="651.0" r="4.8" fill="#0d9488"/>
+<circle cx="1143.8" cy="651.0" r="5.2" fill="#dc2626"/>
+<text x="760" y="681.0" text-anchor="end" class="lblb">DNA Repair</text>
+<line x1="931.2" y1="677.0" x2="1145.7" y2="677.0" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="931.2" cy="677.0" r="5.2" fill="#1d4ed8"/>
+<circle cx="956.3" cy="677.0" r="4.8" fill="#0d9488"/>
+<circle cx="1145.7" cy="677.0" r="5.2" fill="#dc2626"/>
+<text x="760" y="707.0" text-anchor="end" class="lblb">Hypoxia</text>
+<line x1="876.4" y1="703.0" x2="1151.7" y2="703.0" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="876.4" cy="703.0" r="5.2" fill="#1d4ed8"/>
+<circle cx="933.5" cy="703.0" r="4.8" fill="#0d9488"/>
+<circle cx="1151.7" cy="703.0" r="5.2" fill="#dc2626"/>
+<text x="760" y="733.0" text-anchor="end" class="lblb">TNF-alpha Signaling via NF-k</text>
+<line x1="937.4" y1="729.0" x2="1154.0" y2="729.0" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="937.4" cy="729.0" r="5.2" fill="#1d4ed8"/>
+<circle cx="919.9" cy="729.0" r="4.8" fill="#0d9488"/>
+<circle cx="1154.0" cy="729.0" r="5.2" fill="#dc2626"/>
+<text x="760" y="759.0" text-anchor="end" class="lblb">Interferon Gamma Response</text>
+<line x1="894.6" y1="755.0" x2="1187.4" y2="755.0" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="894.6" cy="755.0" r="5.2" fill="#1d4ed8"/>
+<circle cx="943.6" cy="755.0" r="4.8" fill="#0d9488"/>
+<circle cx="1187.4" cy="755.0" r="5.2" fill="#dc2626"/>
+<text x="760" y="785.0" text-anchor="end" class="lblb">Apoptosis</text>
+<line x1="902.5" y1="781.0" x2="1168.2" y2="781.0" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="902.5" cy="781.0" r="5.2" fill="#1d4ed8"/>
+<circle cx="932.2" cy="781.0" r="4.8" fill="#0d9488"/>
+<circle cx="1168.2" cy="781.0" r="5.2" fill="#dc2626"/>
+<circle cx="778" cy="832" r="5" fill="#1d4ed8"/><text x="788" y="836" class="lblb">GSE30029 Bulk CD34+ AML</text>
+<circle cx="958" cy="832" r="5" fill="#0d9488"/><text x="968" y="836" class="lblb">PB HSPC-Anno (concordant)</text>
+<circle cx="1143" cy="832" r="5" fill="#dc2626"/><text x="1153" y="836" class="lblb">Naive PB CD34&gt;0 (INVERTED!)</text>
+</svg>

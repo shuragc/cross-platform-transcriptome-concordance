@@ -1,0 +1,688 @@
+{
+  "part1a_tcga_laml_paired": {
+    "n_paired_patients": 163,
+    "n_shared_genes": 17253,
+    "within_sample_spearman_median": 0.8487,
+    "within_sample_spearman_iqr": [
+      0.8369,
+      0.8583
+    ],
+    "within_gene_pearson_r_median": 0.4531,
+    "within_gene_spearman_rho_median": 0.441,
+    "within_gene_ccc_median": 0.0476,
+    "pct_genes_r_lt_05": 54.94,
+    "pct_genes_r_lt_03": 36.92,
+    "pct_genes_r_lt_00": 8.03,
+    "active_genes_n": 13577,
+    "active_genes_median_r": 0.5448,
+    "active_genes_pct_r_lt_05": 43.93,
+    "quartile_stratification": [
+      {
+        "stratum": "Q1 (Low)",
+        "n_genes": 4152,
+        "median_r": 0.0769,
+        "median_rho": 0.0635,
+        "pct_r_lt_05": 94.85,
+        "pct_r_lt_03": 86.1
+      },
+      {
+        "stratum": "Q2 (Mid-Low)",
+        "n_genes": 4313,
+        "median_r": 0.4907,
+        "median_rho": 0.4967,
+        "pct_r_lt_05": 50.92,
+        "pct_r_lt_03": 32.18
+      },
+      {
+        "stratum": "Q3 (Mid-High)",
+        "n_genes": 4313,
+        "median_r": 0.577,
+        "median_rho": 0.5685,
+        "pct_r_lt_05": 39.0,
+        "pct_r_lt_03": 16.69
+      },
+      {
+        "stratum": "Q4 (High)",
+        "n_genes": 4313,
+        "median_r": 0.5864,
+        "median_rho": 0.5688,
+        "pct_r_lt_05": 36.49,
+        "pct_r_lt_03": 14.54
+      }
+    ],
+    "same_patient_de": {
+      "Poor_vs_Favorable_Cytogenetics": {
+        "n_poor": 35,
+        "n_favorable": 30,
+        "log2FC_r": 0.7402,
+        "ols_slope_arr_on_rna": 0.5441,
+        "sign_agree": 0.7282,
+        "deg_arr": 454,
+        "deg_rna": 1136,
+        "deg_jaccard": 0.3339,
+        "cat100_t": 0.48
+      }
+    },
+    "lsc17_n_genes": 17,
+    "lsc17_raw_log2": {
+      "n_patients": 163,
+      "n_with_survival": 140,
+      "score_pearson_r": 0.9376,
+      "score_spearman_rho": 0.9344,
+      "n_reclassified": 20,
+      "pct_reclassified": 12.27,
+      "cohens_kappa": 0.7546,
+      "cohens_kappa_95ci": [
+        0.6539,
+        0.8553
+      ],
+      "array_logrank_p": 0.0004888,
+      "rnaseq_logrank_p": 0.000318,
+      "array_binary_HR": 2.127,
+      "array_binary_HR_95ci": [
+        1.374,
+        3.293
+      ],
+      "rnaseq_binary_HR": 2.175,
+      "rnaseq_binary_HR_95ci": [
+        1.406,
+        3.366
+      ],
+      "array_cont_HR_perSD": 1.542,
+      "rnaseq_cont_HR_perSD": 1.433,
+      "array_c_index": 0.6199,
+      "rnaseq_c_index": 0.6133,
+      "four_group_survival": {
+        "Both_Low": {
+          "n": 65,
+          "events": 30,
+          "median_OS_months": 28.1
+        },
+        "ArrayHigh_RNALow": {
+          "n": 8,
+          "events": 5,
+          "median_OS_months": 19.0
+        },
+        "ArrayLow_RNAHigh": {
+          "n": 8,
+          "events": 6,
+          "median_OS_months": 8.0
+        },
+        "Both_High": {
+          "n": 59,
+          "events": 44,
+          "median_OS_months": 11.0
+        }
+      }
+    },
+    "lsc17_z_scored": {
+      "n_patients": 163,
+      "n_with_survival": 140,
+      "score_pearson_r": 0.9156,
+      "score_spearman_rho": 0.9098,
+      "n_reclassified": 26,
+      "pct_reclassified": 15.95,
+      "cohens_kappa": 0.681,
+      "cohens_kappa_95ci": [
+        0.5685,
+        0.7934
+      ],
+      "array_logrank_p": 0.001244,
+      "rnaseq_logrank_p": 0.0004632,
+      "array_binary_HR": 2.007,
+      "array_binary_HR_95ci": [
+        1.3,
+        3.1
+      ],
+      "rnaseq_binary_HR": 2.126,
+      "rnaseq_binary_HR_95ci": [
+        1.376,
+        3.284
+      ],
+      "array_cont_HR_perSD": 1.573,
+      "rnaseq_cont_HR_perSD": 1.516,
+      "array_c_index": 0.6215,
+      "rnaseq_c_index": 0.625,
+      "four_group_survival": {
+        "Both_Low": {
+          "n": 61,
+          "events": 29,
+          "median_OS_months": 27.0
+        },
+        "ArrayHigh_RNALow": {
+          "n": 12,
+          "events": 7,
+          "median_OS_months": 46.0
+        },
+        "ArrayLow_RNAHigh": {
+          "n": 11,
+          "events": 7,
+          "median_OS_months": 8.0
+        },
+        "Both_High": {
+          "n": 56,
+          "events": 42,
+          "median_OS_months": 11.0
+        }
+      }
+    },
+    "lsc17_per_gene": [
+      {
+        "symbol": "DNMT3B",
+        "ensembl_id": "ENSG00000088305",
+        "ng2016_weight": 0.0874,
+        "same_patient_r": 0.9384,
+        "same_patient_rho": 0.9259,
+        "arr_mean": 11.406,
+        "arr_sd": 1.043,
+        "rna_mean": 9.111,
+        "rna_sd": 1.391
+      },
+      {
+        "symbol": "ZBTB46",
+        "ensembl_id": "ENSG00000130584",
+        "ng2016_weight": -0.0347,
+        "same_patient_r": 0.6967,
+        "same_patient_rho": 0.8108,
+        "arr_mean": 9.156,
+        "arr_sd": 1.323,
+        "rna_mean": 7.959,
+        "rna_sd": 1.307
+      },
+      {
+        "symbol": "NYNRIN",
+        "ensembl_id": "ENSG00000205978",
+        "ng2016_weight": 0.00865,
+        "same_patient_r": 0.7296,
+        "same_patient_rho": 0.81,
+        "arr_mean": 9.479,
+        "arr_sd": 1.354,
+        "rna_mean": 9.335,
+        "rna_sd": 1.539
+      },
+      {
+        "symbol": "ARHGAP22",
+        "ensembl_id": "ENSG00000128805",
+        "ng2016_weight": -0.0138,
+        "same_patient_r": 0.9195,
+        "same_patient_rho": 0.9235,
+        "arr_mean": 9.174,
+        "arr_sd": 2.358,
+        "rna_mean": 7.233,
+        "rna_sd": 1.899
+      },
+      {
+        "symbol": "LAPTM4B",
+        "ensembl_id": "ENSG00000104341",
+        "ng2016_weight": 0.00582,
+        "same_patient_r": 0.9706,
+        "same_patient_rho": 0.9761,
+        "arr_mean": 12.542,
+        "arr_sd": 1.853,
+        "rna_mean": 8.891,
+        "rna_sd": 2.064
+      },
+      {
+        "symbol": "MMRN1",
+        "ensembl_id": "ENSG00000138722",
+        "ng2016_weight": 0.0258,
+        "same_patient_r": 0.9163,
+        "same_patient_rho": 0.9493,
+        "arr_mean": 9.871,
+        "arr_sd": 2.095,
+        "rna_mean": 9.014,
+        "rna_sd": 2.34
+      },
+      {
+        "symbol": "DPYSL3",
+        "ensembl_id": "ENSG00000113657",
+        "ng2016_weight": 0.0284,
+        "same_patient_r": 0.7744,
+        "same_patient_rho": 0.7946,
+        "arr_mean": 8.47,
+        "arr_sd": 1.71,
+        "rna_mean": 6.497,
+        "rna_sd": 2.535
+      },
+      {
+        "symbol": "FAM30A",
+        "ensembl_id": "ENSG00000226777",
+        "ng2016_weight": 0.0196,
+        "same_patient_r": 0.9634,
+        "same_patient_rho": 0.9636,
+        "arr_mean": 12.276,
+        "arr_sd": 2.073,
+        "rna_mean": 11.143,
+        "rna_sd": 2.307
+      },
+      {
+        "symbol": "CDK6",
+        "ensembl_id": "ENSG00000105810",
+        "ng2016_weight": -0.0704,
+        "same_patient_r": 0.6743,
+        "same_patient_rho": 0.7287,
+        "arr_mean": 15.211,
+        "arr_sd": 1.05,
+        "rna_mean": 13.935,
+        "rna_sd": 0.953
+      },
+      {
+        "symbol": "CPXM1",
+        "ensembl_id": "ENSG00000088882",
+        "ng2016_weight": -0.0258,
+        "same_patient_r": 0.8294,
+        "same_patient_rho": 0.8718,
+        "arr_mean": 11.394,
+        "arr_sd": 1.393,
+        "rna_mean": 10.604,
+        "rna_sd": 1.318
+      },
+      {
+        "symbol": "SOCS2",
+        "ensembl_id": "ENSG00000120833",
+        "ng2016_weight": 0.0271,
+        "same_patient_r": 0.9726,
+        "same_patient_rho": 0.976,
+        "arr_mean": 11.943,
+        "arr_sd": 1.863,
+        "rna_mean": 8.451,
+        "rna_sd": 2.132
+      },
+      {
+        "symbol": "SMIM24",
+        "ensembl_id": "ENSG00000095932",
+        "ng2016_weight": -0.0226,
+        "same_patient_r": 0.943,
+        "same_patient_rho": 0.9234,
+        "arr_mean": 12.398,
+        "arr_sd": 2.269,
+        "rna_mean": 9.194,
+        "rna_sd": 1.879
+      },
+      {
+        "symbol": "EMP1",
+        "ensembl_id": "ENSG00000134531",
+        "ng2016_weight": 0.0146,
+        "same_patient_r": 0.9458,
+        "same_patient_rho": 0.9557,
+        "arr_mean": 11.039,
+        "arr_sd": 1.839,
+        "rna_mean": 8.663,
+        "rna_sd": 1.755
+      },
+      {
+        "symbol": "BEX3",
+        "ensembl_id": "ENSG00000166681",
+        "ng2016_weight": 0.0465,
+        "same_patient_r": 0.9469,
+        "same_patient_rho": 0.9521,
+        "arr_mean": 12.064,
+        "arr_sd": 2.443,
+        "rna_mean": 6.813,
+        "rna_sd": 2.615
+      },
+      {
+        "symbol": "CD34",
+        "ensembl_id": "ENSG00000174059",
+        "ng2016_weight": 0.0338,
+        "same_patient_r": 0.8983,
+        "same_patient_rho": 0.9446,
+        "arr_mean": 11.011,
+        "arr_sd": 2.258,
+        "rna_mean": 10.001,
+        "rna_sd": 3.998
+      },
+      {
+        "symbol": "AKR1C3",
+        "ensembl_id": "ENSG00000196139",
+        "ng2016_weight": -0.0402,
+        "same_patient_r": 0.934,
+        "same_patient_rho": 0.9283,
+        "arr_mean": 12.324,
+        "arr_sd": 1.497,
+        "rna_mean": 8.472,
+        "rna_sd": 1.652
+      },
+      {
+        "symbol": "ADGRG1",
+        "ensembl_id": "ENSG00000205336",
+        "ng2016_weight": 0.0501,
+        "same_patient_r": 0.9251,
+        "same_patient_rho": 0.9527,
+        "arr_mean": 10.849,
+        "arr_sd": 2.102,
+        "rna_mean": 9.756,
+        "rna_sd": 2.021
+      }
+    ]
+  },
+  "part1b_citeseq_bm": {
+    "n_total_cells": 33454,
+    "n_rna_genes": 17009,
+    "cd34_adt_clr_valley": 1.306,
+    "n_cd34_prot_all": 1057,
+    "n_cd34_prot_linneg": 633,
+    "n_cd34_bright_top50": 317,
+    "n_hsc_cd34p_cd38n": 159,
+    "n_naive_cd34_mrna_gt0": 511,
+    "cd34_mrna_dropout_in_all_cd34_prot_pct": 60.45,
+    "cd34_mrna_dropout_in_linneg_cd34_prot_pct": 62.72,
+    "cd34_mrna_dropout_in_cd34_bright_pct": 52.68,
+    "cd34_mrna_dropout_in_hsc_cd38n_pct": 51.57,
+    "naive_mrna_gate_sensitivity_pct": 37.28,
+    "naive_mrna_gate_precision_pct": 81.8,
+    "naive_mrna_gate_adt_neg_contamination_pct": 18.2,
+    "median_umi_prot_mrna0": 7002.0,
+    "median_umi_prot_mrna_pos": 9974.5,
+    "cd34_artificial_inflation_log2FC": 1.438,
+    "n_genes_shifted_gt1_naive_vs_prot": 99,
+    "gate_benchmarks": [
+      {
+        "gate": "PB_CD34_Protein",
+        "n_cells": 633,
+        "spearman_vs_Oxford_HD_CD34_Bulk": 0.8124,
+        "pearson_vs_Oxford_HD_CD34_Bulk": 0.8117,
+        "spearman_vs_PB_CD34_Protein": 1.0,
+        "bulk_expr_zero_umi_pct": 2.28,
+        "CD34_log2CPM": 5.982
+      },
+      {
+        "gate": "PB_CD34_Prot_CD38neg",
+        "n_cells": 159,
+        "spearman_vs_Oxford_HD_CD34_Bulk": 0.7904,
+        "pearson_vs_Oxford_HD_CD34_Bulk": 0.7924,
+        "spearman_vs_PB_CD34_Protein": 0.9653,
+        "bulk_expr_zero_umi_pct": 8.9,
+        "CD34_log2CPM": 6.853
+      },
+      {
+        "gate": "PB_CD34_Prot_mRNA0",
+        "n_cells": 397,
+        "spearman_vs_Oxford_HD_CD34_Bulk": 0.8084,
+        "pearson_vs_Oxford_HD_CD34_Bulk": 0.8085,
+        "spearman_vs_PB_CD34_Protein": 0.995,
+        "bulk_expr_zero_umi_pct": 3.87,
+        "CD34_log2CPM": 0.0
+      },
+      {
+        "gate": "PB_CD34_Prot_mRNApos",
+        "n_cells": 236,
+        "spearman_vs_Oxford_HD_CD34_Bulk": 0.8059,
+        "pearson_vs_Oxford_HD_CD34_Bulk": 0.8058,
+        "spearman_vs_PB_CD34_Protein": 0.9912,
+        "bulk_expr_zero_umi_pct": 5.22,
+        "CD34_log2CPM": 7.227
+      },
+      {
+        "gate": "PB_Naive_CD34_mRNA",
+        "n_cells": 511,
+        "spearman_vs_Oxford_HD_CD34_Bulk": 0.8125,
+        "pearson_vs_Oxford_HD_CD34_Bulk": 0.8114,
+        "spearman_vs_PB_CD34_Protein": 0.9899,
+        "bulk_expr_zero_umi_pct": 2.81,
+        "CD34_log2CPM": 7.42
+      },
+      {
+        "gate": "PB_HSPC_RNA_Score",
+        "n_cells": 725,
+        "spearman_vs_Oxford_HD_CD34_Bulk": 0.8135,
+        "pearson_vs_Oxford_HD_CD34_Bulk": 0.8117,
+        "spearman_vs_PB_CD34_Protein": 0.9887,
+        "bulk_expr_zero_umi_pct": 2.39,
+        "CD34_log2CPM": 6.635
+      },
+      {
+        "gate": "PB_WholeBM",
+        "n_cells": 33454,
+        "spearman_vs_Oxford_HD_CD34_Bulk": 0.7771,
+        "pearson_vs_Oxford_HD_CD34_Bulk": 0.773,
+        "spearman_vs_PB_CD34_Protein": 0.9034,
+        "bulk_expr_zero_umi_pct": 0.0,
+        "CD34_log2CPM": 3.212
+      }
+    ]
+  },
+  "part1c_aml_subgroups": {
+    "hd_cd34_dropout_median_pct": 87.0,
+    "subgroups": {
+      "All_AML_D0": {
+        "n_aml": 16,
+        "n_hd": 2,
+        "patients": [
+          "AML1012-D0",
+          "AML210A-D0",
+          "AML314-D0",
+          "AML328-D0",
+          "AML329-D0",
+          "AML371-D0",
+          "AML419A-D0",
+          "AML420B-D0",
+          "AML475-D0",
+          "AML556-D0",
+          "AML707B-D0",
+          "AML722B-D0",
+          "AML870-D0",
+          "AML916-D0",
+          "AML921A-D0",
+          "AML997-D0"
+        ],
+        "cd34_dropout_median_pct": 92.6,
+        "cd34_dropout_range_pct": [
+          42.9,
+          100.0
+        ],
+        "log2FC_pearson_r_vs_GSE30029": 0.3706,
+        "log2FC_spearman_rho_vs_GSE30029": 0.2715,
+        "sign_agree_all": 0.5161,
+        "sign_agree_bulkFC_ge_05": 0.606,
+        "lsc17_n": 15,
+        "lsc17_log2FC_r": 0.5148,
+        "lsc17_sign_agree": 0.6,
+        "CD34_gene_PB_log2FC": -0.944,
+        "CD34_gene_GSE30029_log2FC": 0.977
+      },
+      "CD34pos_NPM1wt_AML": {
+        "n_aml": 11,
+        "n_hd": 2,
+        "patients": [
+          "AML1012-D0",
+          "AML314-D0",
+          "AML328-D0",
+          "AML371-D0",
+          "AML420B-D0",
+          "AML475-D0",
+          "AML707B-D0",
+          "AML722B-D0",
+          "AML870-D0",
+          "AML916-D0",
+          "AML921A-D0"
+        ],
+        "cd34_dropout_median_pct": 84.8,
+        "cd34_dropout_range_pct": [
+          42.9,
+          100.0
+        ],
+        "log2FC_pearson_r_vs_GSE30029": 0.3595,
+        "log2FC_spearman_rho_vs_GSE30029": 0.2629,
+        "sign_agree_all": 0.5099,
+        "sign_agree_bulkFC_ge_05": 0.598,
+        "lsc17_n": 15,
+        "lsc17_log2FC_r": 0.5309,
+        "lsc17_sign_agree": 0.5333,
+        "CD34_gene_PB_log2FC": 0.435,
+        "CD34_gene_GSE30029_log2FC": 0.977
+      },
+      "CD34neg_NPM1mut_AML": {
+        "n_aml": 5,
+        "n_hd": 2,
+        "patients": [
+          "AML210A-D0",
+          "AML329-D0",
+          "AML419A-D0",
+          "AML556-D0",
+          "AML997-D0"
+        ],
+        "cd34_dropout_median_pct": 99.6,
+        "cd34_dropout_range_pct": [
+          98.5,
+          100.0
+        ],
+        "log2FC_pearson_r_vs_GSE30029": 0.3073,
+        "log2FC_spearman_rho_vs_GSE30029": 0.2295,
+        "sign_agree_all": 0.4848,
+        "sign_agree_bulkFC_ge_05": 0.576,
+        "lsc17_n": 15,
+        "lsc17_log2FC_r": 0.1791,
+        "lsc17_sign_agree": 0.4667,
+        "CD34_gene_PB_log2FC": -3.977,
+        "CD34_gene_GSE30029_log2FC": 0.977
+      }
+    },
+    "per_patient_table": [
+      {
+        "sample": "AML1012-D0",
+        "category": "AML_Diagnosis_D0",
+        "subgroup": "AML_NPM1wt_CD34pos",
+        "n_hspc_cells": 748,
+        "n_npm1_mut_cells": 0,
+        "cd34_dropout_in_hspc_pct": 70.45
+      },
+      {
+        "sample": "AML210A-D0",
+        "category": "AML_Diagnosis_D0",
+        "subgroup": "AML_NPM1mut_CD34neg",
+        "n_hspc_cells": 228,
+        "n_npm1_mut_cells": 42,
+        "cd34_dropout_in_hspc_pct": 99.56
+      },
+      {
+        "sample": "AML314-D0",
+        "category": "AML_Diagnosis_D0",
+        "subgroup": "AML_NPM1wt_CD34pos",
+        "n_hspc_cells": 84,
+        "n_npm1_mut_cells": 0,
+        "cd34_dropout_in_hspc_pct": 91.67
+      },
+      {
+        "sample": "AML328-D0",
+        "category": "AML_Diagnosis_D0",
+        "subgroup": "AML_NPM1wt_CD34pos",
+        "n_hspc_cells": 501,
+        "n_npm1_mut_cells": 0,
+        "cd34_dropout_in_hspc_pct": 42.91
+      },
+      {
+        "sample": "AML329-D0",
+        "category": "AML_Diagnosis_D0",
+        "subgroup": "AML_NPM1mut_CD34neg",
+        "n_hspc_cells": 260,
+        "n_npm1_mut_cells": 82,
+        "cd34_dropout_in_hspc_pct": 98.46
+      },
+      {
+        "sample": "AML371-D0",
+        "category": "AML_Diagnosis_D0",
+        "subgroup": "AML_NPM1wt_CD34pos",
+        "n_hspc_cells": 335,
+        "n_npm1_mut_cells": 0,
+        "cd34_dropout_in_hspc_pct": 84.78
+      },
+      {
+        "sample": "AML419A-D0",
+        "category": "AML_Diagnosis_D0",
+        "subgroup": "AML_NPM1mut_CD34neg",
+        "n_hspc_cells": 457,
+        "n_npm1_mut_cells": 105,
+        "cd34_dropout_in_hspc_pct": 99.56
+      },
+      {
+        "sample": "AML420B-D0",
+        "category": "AML_Diagnosis_D0",
+        "subgroup": "AML_NPM1wt_CD34pos",
+        "n_hspc_cells": 153,
+        "n_npm1_mut_cells": 0,
+        "cd34_dropout_in_hspc_pct": 71.24
+      },
+      {
+        "sample": "AML475-D0",
+        "category": "AML_Diagnosis_D0",
+        "subgroup": "AML_NPM1wt_CD34pos",
+        "n_hspc_cells": 78,
+        "n_npm1_mut_cells": 0,
+        "cd34_dropout_in_hspc_pct": 93.59
+      },
+      {
+        "sample": "AML556-D0",
+        "category": "AML_Diagnosis_D0",
+        "subgroup": "AML_NPM1mut_CD34neg",
+        "n_hspc_cells": 1102,
+        "n_npm1_mut_cells": 320,
+        "cd34_dropout_in_hspc_pct": 99.64
+      },
+      {
+        "sample": "AML707B-D0",
+        "category": "AML_Diagnosis_D0",
+        "subgroup": "AML_NPM1wt_CD34pos",
+        "n_hspc_cells": 1519,
+        "n_npm1_mut_cells": 0,
+        "cd34_dropout_in_hspc_pct": 44.24
+      },
+      {
+        "sample": "AML722B-D0",
+        "category": "AML_Diagnosis_D0",
+        "subgroup": "AML_NPM1wt_CD34pos",
+        "n_hspc_cells": 70,
+        "n_npm1_mut_cells": 0,
+        "cd34_dropout_in_hspc_pct": 95.71
+      },
+      {
+        "sample": "AML870-D0",
+        "category": "AML_Diagnosis_D0",
+        "subgroup": "AML_NPM1wt_CD34pos",
+        "n_hspc_cells": 313,
+        "n_npm1_mut_cells": 0,
+        "cd34_dropout_in_hspc_pct": 100.0
+      },
+      {
+        "sample": "AML916-D0",
+        "category": "AML_Diagnosis_D0",
+        "subgroup": "AML_NPM1wt_CD34pos",
+        "n_hspc_cells": 804,
+        "n_npm1_mut_cells": 0,
+        "cd34_dropout_in_hspc_pct": 46.64
+      },
+      {
+        "sample": "AML921A-D0",
+        "category": "AML_Diagnosis_D0",
+        "subgroup": "AML_NPM1wt_CD34pos",
+        "n_hspc_cells": 1821,
+        "n_npm1_mut_cells": 0,
+        "cd34_dropout_in_hspc_pct": 89.68
+      },
+      {
+        "sample": "AML997-D0",
+        "category": "AML_Diagnosis_D0",
+        "subgroup": "AML_NPM1mut_CD34neg",
+        "n_hspc_cells": 75,
+        "n_npm1_mut_cells": 6,
+        "cd34_dropout_in_hspc_pct": 100.0
+      },
+      {
+        "sample": "BM3",
+        "category": "HD_WholeBM",
+        "subgroup": "HD_WholeBM",
+        "n_hspc_cells": 262,
+        "n_npm1_mut_cells": 0,
+        "cd34_dropout_in_hspc_pct": 91.22
+      },
+      {
+        "sample": "BM4",
+        "category": "HD_WholeBM",
+        "subgroup": "HD_WholeBM",
+        "n_hspc_cells": 1706,
+        "n_npm1_mut_cells": 0,
+        "cd34_dropout_in_hspc_pct": 82.88
+      }
+    ]
+  }
+}

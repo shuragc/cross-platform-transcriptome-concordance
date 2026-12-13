@@ -1,0 +1,177 @@
+{
+  "n_shared_4platform_genes": 16610,
+  "gse30029_cd34_counts": {
+    "AML_CD34+": 46,
+    "Normal_CD34+": 31
+  },
+  "gse116256_cd34_dropout_in_hspc_median_pct": 85.69,
+  "gse116256_non_hspc_among_cd34gt0_median_pct": 17.41,
+  "gse137429_cd34_dropout_in_sorted_cd34_median_pct": 51.18,
+  "hd_4platform_spearman_matrix": {
+    "PB_10x_SortedCD34": {
+      "PB_10x_SortedCD34": 1.0,
+      "PB_SeqWell_SortedCD34": 0.8636,
+      "PB_SeqWell_HSPC_Anno": 0.8768,
+      "Bulk_RNAseq_TPM": 0.88,
+      "Bulk_RNAseq_CPM": 0.8812,
+      "Bulk_Affy_GPL570": 0.8282,
+      "Bulk_Ilmn_GPL6947": 0.7726
+    },
+    "PB_SeqWell_SortedCD34": {
+      "PB_10x_SortedCD34": 0.8636,
+      "PB_SeqWell_SortedCD34": 1.0,
+      "PB_SeqWell_HSPC_Anno": 0.9528,
+      "Bulk_RNAseq_TPM": 0.8346,
+      "Bulk_RNAseq_CPM": 0.8678,
+      "Bulk_Affy_GPL570": 0.8184,
+      "Bulk_Ilmn_GPL6947": 0.7145
+    },
+    "PB_SeqWell_HSPC_Anno": {
+      "PB_10x_SortedCD34": 0.8768,
+      "PB_SeqWell_SortedCD34": 0.9528,
+      "PB_SeqWell_HSPC_Anno": 1.0,
+      "Bulk_RNAseq_TPM": 0.845,
+      "Bulk_RNAseq_CPM": 0.8724,
+      "Bulk_Affy_GPL570": 0.8285,
+      "Bulk_Ilmn_GPL6947": 0.7375
+    },
+    "Bulk_RNAseq_TPM": {
+      "PB_10x_SortedCD34": 0.88,
+      "PB_SeqWell_SortedCD34": 0.8346,
+      "PB_SeqWell_HSPC_Anno": 0.845,
+      "Bulk_RNAseq_TPM": 1.0,
+      "Bulk_RNAseq_CPM": 0.97,
+      "Bulk_Affy_GPL570": 0.8224,
+      "Bulk_Ilmn_GPL6947": 0.7862
+    },
+    "Bulk_RNAseq_CPM": {
+      "PB_10x_SortedCD34": 0.8812,
+      "PB_SeqWell_SortedCD34": 0.8678,
+      "PB_SeqWell_HSPC_Anno": 0.8724,
+      "Bulk_RNAseq_TPM": 0.97,
+      "Bulk_RNAseq_CPM": 1.0,
+      "Bulk_Affy_GPL570": 0.8382,
+      "Bulk_Ilmn_GPL6947": 0.7715
+    },
+    "Bulk_Affy_GPL570": {
+      "PB_10x_SortedCD34": 0.8282,
+      "PB_SeqWell_SortedCD34": 0.8184,
+      "PB_SeqWell_HSPC_Anno": 0.8285,
+      "Bulk_RNAseq_TPM": 0.8224,
+      "Bulk_RNAseq_CPM": 0.8382,
+      "Bulk_Affy_GPL570": 1.0,
+      "Bulk_Ilmn_GPL6947": 0.7413
+    },
+    "Bulk_Ilmn_GPL6947": {
+      "PB_10x_SortedCD34": 0.7726,
+      "PB_SeqWell_SortedCD34": 0.7145,
+      "PB_SeqWell_HSPC_Anno": 0.7375,
+      "Bulk_RNAseq_TPM": 0.7862,
+      "Bulk_RNAseq_CPM": 0.7715,
+      "Bulk_Affy_GPL570": 0.7413,
+      "Bulk_Ilmn_GPL6947": 1.0
+    }
+  },
+  "gene_length_scaling_bias": [
+    {
+      "length_tertile": "Short (T1)",
+      "n_genes": 3760,
+      "rho_PB10x_vs_BulkTPM": 0.7851,
+      "rho_PB10x_vs_BulkCPM": 0.7847,
+      "median_diff_vs_Bulk_TPM": -0.8624,
+      "median_diff_vs_Bulk_CPM": -0.6775
+    },
+    {
+      "length_tertile": "Medium (T2)",
+      "n_genes": 3759,
+      "rho_PB10x_vs_BulkTPM": 0.7823,
+      "rho_PB10x_vs_BulkCPM": 0.7828,
+      "median_diff_vs_Bulk_TPM": -0.4402,
+      "median_diff_vs_Bulk_CPM": -1.1695
+    },
+    {
+      "length_tertile": "Long (T3)",
+      "n_genes": 3759,
+      "rho_PB10x_vs_BulkTPM": 0.7597,
+      "rho_PB10x_vs_BulkCPM": 0.7684,
+      "median_diff_vs_Bulk_TPM": 0.0262,
+      "median_diff_vs_Bulk_CPM": -1.4816
+    }
+  ],
+  "gating_modes_comparison": [
+    {
+      "mode": "HSPC_Anno",
+      "n_aml_samples": 16,
+      "n_hd_samples": 4,
+      "n_expressed_pb_genes": 13519,
+      "hd_abund_rho_vs_bulk_tpm": 0.8508,
+      "hd_abund_rho_vs_bulk_affy": 0.8303,
+      "aml_vs_hd_fc_r_vs_gse30029": 0.2541,
+      "aml_vs_hd_fc_rho_vs_gse30029": 0.1705,
+      "ols_slope_gse30029_on_pb": 0.4045,
+      "sign_agree_pct_vs_gse30029": 54.43,
+      "cat_top50_pct": 4.0,
+      "cat_top100_pct": 4.0,
+      "cat_top500_pct": 9.6,
+      "rbo_vs_gse30029": 0.0266
+    },
+    {
+      "mode": "HSPC_NonCycling",
+      "n_aml_samples": 16,
+      "n_hd_samples": 4,
+      "n_expressed_pb_genes": 13446,
+      "hd_abund_rho_vs_bulk_tpm": 0.8474,
+      "hd_abund_rho_vs_bulk_affy": 0.8274,
+      "aml_vs_hd_fc_r_vs_gse30029": 0.2502,
+      "aml_vs_hd_fc_rho_vs_gse30029": 0.1725,
+      "ols_slope_gse30029_on_pb": 0.3814,
+      "sign_agree_pct_vs_gse30029": 53.67,
+      "cat_top50_pct": 2.0,
+      "cat_top100_pct": 2.0,
+      "cat_top500_pct": 8.8,
+      "rbo_vs_gse30029": 0.0096
+    },
+    {
+      "mode": "CD34_mRNA_gt0",
+      "n_aml_samples": 7,
+      "n_hd_samples": 4,
+      "n_expressed_pb_genes": 13705,
+      "hd_abund_rho_vs_bulk_tpm": 0.8429,
+      "hd_abund_rho_vs_bulk_affy": 0.8269,
+      "aml_vs_hd_fc_r_vs_gse30029": 0.1728,
+      "aml_vs_hd_fc_rho_vs_gse30029": 0.0989,
+      "ols_slope_gse30029_on_pb": 0.2242,
+      "sign_agree_pct_vs_gse30029": 53.16,
+      "cat_top50_pct": 4.0,
+      "cat_top100_pct": 3.0,
+      "cat_top500_pct": 5.6,
+      "rbo_vs_gse30029": 0.032
+    },
+    {
+      "mode": "WholeBM",
+      "n_aml_samples": 16,
+      "n_hd_samples": 6,
+      "n_expressed_pb_genes": 13907,
+      "hd_abund_rho_vs_bulk_tpm": 0.8589,
+      "hd_abund_rho_vs_bulk_affy": 0.8316,
+      "aml_vs_hd_fc_r_vs_gse30029": 0.3473,
+      "aml_vs_hd_fc_rho_vs_gse30029": 0.2574,
+      "ols_slope_gse30029_on_pb": 0.664,
+      "sign_agree_pct_vs_gse30029": 57.45,
+      "cat_top50_pct": 4.0,
+      "cat_top100_pct": 4.0,
+      "cat_top500_pct": 7.2,
+      "rbo_vs_gse30029": 0.0203
+    }
+  ],
+  "internal_pb_sensitivity": {
+    "r_fc_HSPC_All_vs_NonCycling": 0.9585,
+    "r_fc_HSPC_All_vs_CD34gt0": 0.6638
+  },
+  "mds_10x_n2v2_cross_check": {
+    "r_fc_GSE137429_vs_Oxford_BulkRNA": 0.3158,
+    "r_fc_GSE137429_vs_Oxford_Affy": 0.2218
+  },
+  "lsc17_n_found": 15,
+  "lsc17_n_same_direction_PB_vs_GSE30029": 7
+}

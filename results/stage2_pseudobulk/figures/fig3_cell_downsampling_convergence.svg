@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="410" viewBox="0 0 920 410">
+<style>
+  text { font-family: "Segoe UI", Arial, "Microsoft YaHei", sans-serif; fill: #1e293b; }
+  .title { font-size: 15px; font-weight: 700; }
+  .subtitle { font-size: 11.5px; fill: #475569; }
+  .axis-label { font-size: 11.5px; font-weight: 600; }
+  .tick { font-size: 10px; fill: #475569; }
+  .grid { stroke: #e2e8f0; stroke-width: 1; }
+  .axis { stroke: #334155; stroke-width: 1.2; }
+  .anno { font-size: 10.5px; fill: #0f172a; }
+</style>
+<rect width="920" height="410" fill="#ffffff"/>
+<title>Single-Cell Count Downsampling Convergence Curve</title>
+<text x="24" y="28" class="title">Fig 3. Pseudo-bulk 单样本细胞数降采样收敛曲线（25 → 2,000 个单细胞）</text>
+<text x="24" y="47" class="subtitle">左：与 Bulk RNA-seq TPM 的丰度相关性随细胞数收敛曲线；右：Bulk 活跃表达基因 (TPM ≥ 1) 在 Pseudo-bulk 中的完全丢零率</text>
+<line x1="65" y1="343.0" x2="445" y2="343.0" class="grid"/>
+<text x="57" y="347.0" text-anchor="end" class="tick">0.45</text>
+<line x1="65" y1="276.8" x2="445" y2="276.8" class="grid"/>
+<text x="57" y="280.8" text-anchor="end" class="tick">0.55</text>
+<line x1="65" y1="210.5" x2="445" y2="210.5" class="grid"/>
+<text x="57" y="214.5" text-anchor="end" class="tick">0.65</text>
+<line x1="65" y1="144.2" x2="445" y2="144.2" class="grid"/>
+<text x="57" y="148.2" text-anchor="end" class="tick">0.75</text>
+<line x1="65" y1="78.0" x2="445" y2="78.0" class="grid"/>
+<text x="57" y="82.0" text-anchor="end" class="tick">0.85</text>
+<line x1="65.0" y1="78" x2="65.0" y2="343" class="grid"/>
+<text x="65.0" y="359" text-anchor="middle" class="tick">25</text>
+<line x1="141.0" y1="78" x2="141.0" y2="343" class="grid"/>
+<text x="141.0" y="359" text-anchor="middle" class="tick">50</text>
+<line x1="217.0" y1="78" x2="217.0" y2="343" class="grid"/>
+<text x="217.0" y="359" text-anchor="middle" class="tick">100</text>
+<line x1="293.0" y1="78" x2="293.0" y2="343" class="grid"/>
+<text x="293.0" y="359" text-anchor="middle" class="tick">200</text>
+<line x1="369.0" y1="78" x2="369.0" y2="343" class="grid"/>
+<text x="369.0" y="359" text-anchor="middle" class="tick">500</text>
+<line x1="445.0" y1="78" x2="445.0" y2="343" class="grid"/>
+<text x="445.0" y="359" text-anchor="middle" class="tick">1000</text>
+<polyline points="65.0,218.3 141.0,173.7 217.0,141.3 293.0,121.1 369.0,106.8" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+<circle cx="65.0" cy="218.3" r="3.4" fill="#2563eb"/>
+<circle cx="141.0" cy="173.7" r="3.4" fill="#2563eb"/>
+<circle cx="217.0" cy="141.3" r="3.4" fill="#2563eb"/>
+<circle cx="293.0" cy="121.1" r="3.4" fill="#2563eb"/>
+<circle cx="369.0" cy="106.8" r="3.4" fill="#2563eb"/>
+<polyline points="65.0,182.8 141.0,145.2 217.0,118.3 293.0,107.1" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+<circle cx="65.0" cy="182.8" r="3.4" fill="#dc2626"/>
+<circle cx="141.0" cy="145.2" r="3.4" fill="#dc2626"/>
+<circle cx="217.0" cy="118.3" r="3.4" fill="#dc2626"/>
+<circle cx="293.0" cy="107.1" r="3.4" fill="#dc2626"/>
+<polyline points="65.0,191.8 141.0,152.6 217.0,127.8 293.0,115.2" fill="none" stroke="#059669" stroke-width="2.2"/>
+<circle cx="65.0" cy="191.8" r="3.4" fill="#059669"/>
+<circle cx="141.0" cy="152.6" r="3.4" fill="#059669"/>
+<circle cx="217.0" cy="127.8" r="3.4" fill="#059669"/>
+<circle cx="293.0" cy="115.2" r="3.4" fill="#059669"/>
+<polyline points="65.0,205.7 141.0,160.5 217.0,133.6 293.0,112.4 369.0,98.1 445.0,91.4" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<circle cx="65.0" cy="205.7" r="3.4" fill="#7c3aed"/>
+<circle cx="141.0" cy="160.5" r="3.4" fill="#7c3aed"/>
+<circle cx="217.0" cy="133.6" r="3.4" fill="#7c3aed"/>
+<circle cx="293.0" cy="112.4" r="3.4" fill="#7c3aed"/>
+<circle cx="369.0" cy="98.1" r="3.4" fill="#7c3aed"/>
+<circle cx="445.0" cy="91.4" r="3.4" fill="#7c3aed"/>
+<polyline points="65.0,120.9 141.0,96.2 217.0,79.8 293.0,72.4 369.0,65.7" fill="none" stroke="#d97706" stroke-width="2.2"/>
+<circle cx="65.0" cy="120.9" r="3.4" fill="#d97706"/>
+<circle cx="141.0" cy="96.2" r="3.4" fill="#d97706"/>
+<circle cx="217.0" cy="79.8" r="3.4" fill="#d97706"/>
+<circle cx="293.0" cy="72.4" r="3.4" fill="#d97706"/>
+<circle cx="369.0" cy="65.7" r="3.4" fill="#d97706"/>
+<line x1="65" y1="78" x2="65" y2="343" class="axis"/>
+<line x1="65" y1="343" x2="445" y2="343" class="axis"/>
+<text x="255.0" y="381" text-anchor="middle" class="axis-label">聚合单细胞数量 (Cells per Sample)</text>
+<text x="16" y="210.5" text-anchor="middle" class="axis-label" transform="rotate(-90 16 210.5)">vs Bulk RNA-seq TPM Spearman ρ</text>
+<line x1="520" y1="343.0" x2="895" y2="343.0" class="grid"/>
+<text x="512" y="347.0" text-anchor="end" class="tick">0%</text>
+<line x1="520" y1="276.8" x2="895" y2="276.8" class="grid"/>
+<text x="512" y="280.8" text-anchor="end" class="tick">15%</text>
+<line x1="520" y1="210.5" x2="895" y2="210.5" class="grid"/>
+<text x="512" y="214.5" text-anchor="end" class="tick">30%</text>
+<line x1="520" y1="144.2" x2="895" y2="144.2" class="grid"/>
+<text x="512" y="148.2" text-anchor="end" class="tick">45%</text>
+<line x1="520" y1="78.0" x2="895" y2="78.0" class="grid"/>
+<text x="512" y="82.0" text-anchor="end" class="tick">60%</text>
+<line x1="520.0" y1="78" x2="520.0" y2="343" class="grid"/>
+<text x="520.0" y="359" text-anchor="middle" class="tick">25</text>
+<line x1="595.0" y1="78" x2="595.0" y2="343" class="grid"/>
+<text x="595.0" y="359" text-anchor="middle" class="tick">50</text>
+<line x1="670.0" y1="78" x2="670.0" y2="343" class="grid"/>
+<text x="670.0" y="359" text-anchor="middle" class="tick">100</text>
+<line x1="745.0" y1="78" x2="745.0" y2="343" class="grid"/>
+<text x="745.0" y="359" text-anchor="middle" class="tick">200</text>
+<line x1="820.0" y1="78" x2="820.0" y2="343" class="grid"/>
+<text x="820.0" y="359" text-anchor="middle" class="tick">500</text>
+<line x1="895.0" y1="78" x2="895.0" y2="343" class="grid"/>
+<text x="895.0" y="359" text-anchor="middle" class="tick">1000</text>
+<polyline points="520.0,132.3 595.0,184.3 670.0,228.5 745.0,261.2 820.0,288.3" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+<circle cx="520.0" cy="132.3" r="3.4" fill="#2563eb"/>
+<circle cx="595.0" cy="184.3" r="3.4" fill="#2563eb"/>
+<circle cx="670.0" cy="228.5" r="3.4" fill="#2563eb"/>
+<circle cx="745.0" cy="261.2" r="3.4" fill="#2563eb"/>
+<circle cx="820.0" cy="288.3" r="3.4" fill="#2563eb"/>
+<polyline points="520.0,185.3 595.0,234.5 670.0,272.8 745.0,294.9" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+<circle cx="520.0" cy="185.3" r="3.4" fill="#dc2626"/>
+<circle cx="595.0" cy="234.5" r="3.4" fill="#dc2626"/>
+<circle cx="670.0" cy="272.8" r="3.4" fill="#dc2626"/>
+<circle cx="745.0" cy="294.9" r="3.4" fill="#dc2626"/>
+<polyline points="520.0,178.5 595.0,227.2 670.0,261.6 745.0,283.6" fill="none" stroke="#059669" stroke-width="2.2"/>
+<circle cx="520.0" cy="178.5" r="3.4" fill="#059669"/>
+<circle cx="595.0" cy="227.2" r="3.4" fill="#059669"/>
+<circle cx="670.0" cy="261.6" r="3.4" fill="#059669"/>
+<circle cx="745.0" cy="283.6" r="3.4" fill="#059669"/>
+<polyline points="520.0,152.9 595.0,208.1 670.0,248.1 745.0,280.3 820.0,308.0 895.0,321.2" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<circle cx="520.0" cy="152.9" r="3.4" fill="#7c3aed"/>
+<circle cx="595.0" cy="208.1" r="3.4" fill="#7c3aed"/>
+<circle cx="670.0" cy="248.1" r="3.4" fill="#7c3aed"/>
+<circle cx="745.0" cy="280.3" r="3.4" fill="#7c3aed"/>
+<circle cx="820.0" cy="308.0" r="3.4" fill="#7c3aed"/>
+<circle cx="895.0" cy="321.2" r="3.4" fill="#7c3aed"/>
+<polyline points="520.0,219.8 595.0,255.9 670.0,284.2 745.0,300.6 820.0,315.7" fill="none" stroke="#d97706" stroke-width="2.2"/>
+<circle cx="520.0" cy="219.8" r="3.4" fill="#d97706"/>
+<circle cx="595.0" cy="255.9" r="3.4" fill="#d97706"/>
+<circle cx="670.0" cy="284.2" r="3.4" fill="#d97706"/>
+<circle cx="745.0" cy="300.6" r="3.4" fill="#d97706"/>
+<circle cx="820.0" cy="315.7" r="3.4" fill="#d97706"/>
+<line x1="520" y1="78" x2="520" y2="343" class="axis"/>
+<line x1="520" y1="343" x2="895" y2="343" class="axis"/>
+<text x="707.5" y="381" text-anchor="middle" class="axis-label">聚合单细胞数量 (Cells per Sample)</text>
+<text x="480" y="210.5" text-anchor="middle" class="axis-label" transform="rotate(-90 480 210.5)">Bulk 活跃基因 (TPM≥1) 完全丢零比例</text>
+<line x1="110" y1="392" x2="130" y2="392" stroke="#2563eb" stroke-width="2.6"/>
+<text x="135" y="396" class="tick">AML1012-D0</text>
+<line x1="275" y1="392" x2="295" y2="392" stroke="#dc2626" stroke-width="2.6"/>
+<text x="300" y="396" class="tick">AML328-D0</text>
+<line x1="440" y1="392" x2="460" y2="392" stroke="#059669" stroke-width="2.6"/>
+<text x="465" y="396" class="tick">AML419A-D0</text>
+<line x1="605" y1="392" x2="625" y2="392" stroke="#7c3aed" stroke-width="2.6"/>
+<text x="630" y="396" class="tick">BM5-34p</text>
+<line x1="770" y1="392" x2="790" y2="392" stroke="#d97706" stroke-width="2.6"/>
+<text x="795" y="396" class="tick">HD_137429_2</text>
+</svg>

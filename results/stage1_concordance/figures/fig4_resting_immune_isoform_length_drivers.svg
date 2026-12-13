@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460">
+<style>
+  text { font-family: "Segoe UI", Arial, "Microsoft YaHei", sans-serif; fill: #1e293b; }
+  .title { font-size: 15.5px; font-weight: 700; }
+  .subtitle { font-size: 11.5px; fill: #475569; }
+  .axis-label { font-size: 11.5px; font-weight: 600; }
+  .tick { font-size: 10px; fill: #475569; }
+  .grid { stroke: #e2e8f0; stroke-width: 1; }
+  .axis { stroke: #334155; stroke-width: 1.2; }
+  .anno { font-size: 10.5px; fill: #0f172a; }
+</style>
+<rect width="920" height="460" fill="#ffffff"/>
+<title>Stage 1B Stratified Discordance Drivers (Abundance, RSEM Isoforms, Length, Biotype)</title>
+<text x="24" y="28" class="title">Fig 4. 纯化静息免疫细胞跨平台分歧结构归因（按丰度、精确 RSEM 异构体数、基因长度与类型分层）</text>
+<text x="24" y="47" class="subtitle">蓝色：跨平台 CD14+ vs CD4+ T log2FC 相关 (ImmVar 芯片 vs GSE137143 RNA-seq)；绿色：同平台双 RNA-seq 参照</text>
+<line x1="245.0" y1="72" x2="245.0" y2="412" class="grid"/>
+<text x="245.0" y="428" text-anchor="middle" class="tick">0.0</text>
+<line x1="368.0" y1="72" x2="368.0" y2="412" class="grid"/>
+<text x="368.0" y="428" text-anchor="middle" class="tick">0.2</text>
+<line x1="491.0" y1="72" x2="491.0" y2="412" class="grid"/>
+<text x="491.0" y="428" text-anchor="middle" class="tick">0.4</text>
+<line x1="614.0" y1="72" x2="614.0" y2="412" class="grid"/>
+<text x="614.0" y="428" text-anchor="middle" class="tick">0.6</text>
+<line x1="737.0" y1="72" x2="737.0" y2="412" class="grid"/>
+<text x="737.0" y="428" text-anchor="middle" class="tick">0.8</text>
+<line x1="860.0" y1="72" x2="860.0" y2="412" class="grid"/>
+<text x="860.0" y="428" text-anchor="middle" class="tick">1.0</text>
+<text x="237" y="89.1" text-anchor="end" class="tick">表达丰度: VeryLow (&lt;0.5 TPM) (n=7534)</text>
+<rect x="245" y="74.7" width="251.4" height="9.4" fill="#2563eb" rx="2"/>
+<text x="500.4" y="83.6" class="tick">0.409</text>
+<rect x="245" y="86.1" width="324.1" height="9.4" fill="#0d9488" rx="2"/>
+<text x="573.1" y="96.0" class="tick">0.527</text>
+<text x="237" y="115.2" text-anchor="end" class="tick">表达丰度: Low (0.5-5) (n=2757)</text>
+<rect x="245" y="100.8" width="538.6" height="9.4" fill="#2563eb" rx="2"/>
+<text x="787.6" y="109.7" class="tick">0.876</text>
+<rect x="245" y="112.2" width="511.9" height="9.4" fill="#0d9488" rx="2"/>
+<text x="760.9" y="122.1" class="tick">0.832</text>
+<text x="237" y="141.4" text-anchor="end" class="tick">表达丰度: Med (5-30) (n=5082)</text>
+<rect x="245" y="127.0" width="557.1" height="9.4" fill="#2563eb" rx="2"/>
+<text x="806.1" y="135.9" class="tick">0.906</text>
+<rect x="245" y="138.4" width="527.6" height="9.4" fill="#0d9488" rx="2"/>
+<text x="776.6" y="148.3" class="tick">0.858</text>
+<text x="237" y="167.5" text-anchor="end" class="tick">表达丰度: High (&gt;30 TPM) (n=2762)</text>
+<rect x="245" y="153.1" width="578.5" height="9.4" fill="#2563eb" rx="2"/>
+<text x="827.5" y="162.0" class="tick">0.941</text>
+<rect x="245" y="164.5" width="563.8" height="9.4" fill="#0d9488" rx="2"/>
+<text x="812.8" y="174.5" class="tick">0.917</text>
+<text x="237" y="193.7" text-anchor="end" class="tick">RSEM 异构体数: 1 isoform (n=2426)</text>
+<rect x="245" y="179.3" width="326.4" height="9.4" fill="#2563eb" rx="2"/>
+<text x="575.4" y="188.2" class="tick">0.531</text>
+<rect x="245" y="190.7" width="326.7" height="9.4" fill="#0d9488" rx="2"/>
+<text x="575.7" y="200.6" class="tick">0.531</text>
+<text x="237" y="219.8" text-anchor="end" class="tick">RSEM 异构体数: 2-4 isoforms (n=4730)</text>
+<rect x="245" y="205.4" width="457.3" height="9.4" fill="#2563eb" rx="2"/>
+<text x="706.3" y="214.3" class="tick">0.744</text>
+<rect x="245" y="216.8" width="425.4" height="9.4" fill="#0d9488" rx="2"/>
+<text x="674.4" y="226.8" class="tick">0.692</text>
+<text x="237" y="246.0" text-anchor="end" class="tick">RSEM 异构体数: 5-10 isoforms (n=6463)</text>
+<rect x="245" y="231.6" width="527.1" height="9.4" fill="#2563eb" rx="2"/>
+<text x="776.1" y="240.5" class="tick">0.857</text>
+<rect x="245" y="243.0" width="487.8" height="9.4" fill="#0d9488" rx="2"/>
+<text x="736.8" y="252.9" class="tick">0.793</text>
+<text x="237" y="272.2" text-anchor="end" class="tick">RSEM 异构体数: &gt;10 isoforms (n=4516)</text>
+<rect x="245" y="257.7" width="552.9" height="9.4" fill="#2563eb" rx="2"/>
+<text x="801.9" y="266.7" class="tick">0.899</text>
+<rect x="245" y="269.2" width="531.1" height="9.4" fill="#0d9488" rx="2"/>
+<text x="780.1" y="279.1" class="tick">0.864</text>
+<text x="237" y="298.3" text-anchor="end" class="tick">RSEM 基因长度: Short (T1) (n=6046)</text>
+<rect x="245" y="283.9" width="412.2" height="9.4" fill="#2563eb" rx="2"/>
+<text x="661.2" y="292.8" class="tick">0.670</text>
+<rect x="245" y="295.3" width="375.3" height="9.4" fill="#0d9488" rx="2"/>
+<text x="624.3" y="305.2" class="tick">0.610</text>
+<text x="237" y="324.5" text-anchor="end" class="tick">RSEM 基因长度: Medium (T2) (n=6044)</text>
+<rect x="245" y="310.0" width="514.9" height="9.4" fill="#2563eb" rx="2"/>
+<text x="763.9" y="319.0" class="tick">0.837</text>
+<rect x="245" y="321.5" width="491.0" height="9.4" fill="#0d9488" rx="2"/>
+<text x="740.0" y="331.4" class="tick">0.798</text>
+<text x="237" y="350.6" text-anchor="end" class="tick">RSEM 基因长度: Long (T3) (n=6045)</text>
+<rect x="245" y="336.2" width="554.1" height="9.4" fill="#2563eb" rx="2"/>
+<text x="803.1" y="345.1" class="tick">0.901</text>
+<rect x="245" y="347.6" width="513.6" height="9.4" fill="#0d9488" rx="2"/>
+<text x="762.6" y="357.5" class="tick">0.835</text>
+<text x="237" y="376.8" text-anchor="end" class="tick">基因类型: ncRNA/other (n=869)</text>
+<rect x="245" y="362.4" width="252.5" height="9.4" fill="#2563eb" rx="2"/>
+<text x="501.5" y="371.3" class="tick">0.410</text>
+<rect x="245" y="373.8" width="296.3" height="9.4" fill="#0d9488" rx="2"/>
+<text x="545.3" y="383.7" class="tick">0.482</text>
+<text x="237" y="402.9" text-anchor="end" class="tick">基因类型: protein-coding (n=17266)</text>
+<rect x="245" y="388.5" width="511.6" height="9.4" fill="#2563eb" rx="2"/>
+<text x="760.6" y="397.4" class="tick">0.832</text>
+<rect x="245" y="399.9" width="474.2" height="9.4" fill="#0d9488" rx="2"/>
+<text x="723.2" y="409.8" class="tick">0.771</text>
+<line x1="245" y1="72" x2="245" y2="412" class="axis"/>
+<line x1="245" y1="412" x2="860" y2="412" class="axis"/>
+<rect x="605" y="78" width="12" height="10" fill="#2563eb"/><text x="622" y="87" class="tick">跨平台: ImmVar 芯片 vs GSE137143 RNA-seq</text>
+<rect x="605" y="94" width="12" height="10" fill="#0d9488"/><text x="622" y="103" class="tick">同平台: GSE137143 vs Monaco RNA-seq</text>
+<text x="552.5" y="448" text-anchor="middle" class="axis-label">CD14+ 单核 vs CD4+ T log2FC Spearman ρ</text>
+</svg>

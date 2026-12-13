@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="420" viewBox="0 0 940 420">
+<style>
+  text { font-family: "Segoe UI", Arial, "Microsoft YaHei", sans-serif; fill: #1e293b; }
+  .title { font-size: 15px; font-weight: 700; }
+  .subtitle { font-size: 11.5px; fill: #475569; }
+  .axis-label { font-size: 11.5px; font-weight: 600; }
+  .tick { font-size: 10px; fill: #475569; }
+  .grid { stroke: #e2e8f0; stroke-width: 1; }
+  .axis { stroke: #334155; stroke-width: 1.2; }
+  .anno { font-size: 10.5px; fill: #0f172a; }
+</style>
+<rect width="940" height="420" fill="#ffffff"/>
+<title>CD34+ Gating Mismatch, Dropout Rate, and Cell-Cycle Confounding</title>
+<text x="24" y="28" class="title">Fig 2. 单细胞 Pseudo-bulk 设门陷阱与细胞周期混杂量化（GSE116256 骨髓队列）</text>
+<text x="24" y="47" class="subtitle">左：HSPC/LSC 细胞内部 CD34 mRNA 的单细胞 dropout 率（平均超 70% 丢失！）；右：4 种设门策略与物理分选 Bulk 的一致性对比</text>
+<line x1="135.0" y1="76" x2="135.0" y2="366" class="grid"/>
+<text x="135.0" y="382" text-anchor="middle" class="tick">0%</text>
+<line x1="217.5" y1="76" x2="217.5" y2="366" class="grid"/>
+<text x="217.5" y="382" text-anchor="middle" class="tick">25%</text>
+<line x1="300.0" y1="76" x2="300.0" y2="366" class="grid"/>
+<text x="300.0" y="382" text-anchor="middle" class="tick">50%</text>
+<line x1="382.5" y1="76" x2="382.5" y2="366" class="grid"/>
+<text x="382.5" y="382" text-anchor="middle" class="tick">75%</text>
+<line x1="465.0" y1="76" x2="465.0" y2="366" class="grid"/>
+<text x="465.0" y="382" text-anchor="middle" class="tick">100%</text>
+<text x="129" y="89.2" text-anchor="end" class="tick">AML870-D0</text>
+<rect x="135" y="79.7" width="330.0" height="12" fill="#dc2626" opacity="0.85" rx="2"/>
+<text x="469.0" y="89.2" class="tick">100.0%</text>
+<text x="129" y="108.5" text-anchor="end" class="tick">AML997-D0</text>
+<rect x="135" y="99.0" width="330.0" height="12" fill="#dc2626" opacity="0.85" rx="2"/>
+<text x="469.0" y="108.5" class="tick">100.0%</text>
+<text x="129" y="127.8" text-anchor="end" class="tick">AML556-D0</text>
+<rect x="135" y="118.3" width="330.0" height="12" fill="#dc2626" opacity="0.85" rx="2"/>
+<text x="469.0" y="127.8" class="tick">100.0%</text>
+<text x="129" y="147.2" text-anchor="end" class="tick">AML419A-D0</text>
+<rect x="135" y="137.7" width="328.5" height="12" fill="#dc2626" opacity="0.85" rx="2"/>
+<text x="467.5" y="147.2" class="tick">99.5%</text>
+<text x="129" y="166.5" text-anchor="end" class="tick">AML210A-D0</text>
+<rect x="135" y="157.0" width="327.8" height="12" fill="#dc2626" opacity="0.85" rx="2"/>
+<text x="466.8" y="166.5" class="tick">99.3%</text>
+<text x="129" y="185.8" text-anchor="end" class="tick">AML329-D0</text>
+<rect x="135" y="176.3" width="324.5" height="12" fill="#dc2626" opacity="0.85" rx="2"/>
+<text x="463.5" y="185.8" class="tick">98.3%</text>
+<text x="129" y="205.2" text-anchor="end" class="tick">AML722B-D0</text>
+<rect x="135" y="195.7" width="315.6" height="12" fill="#dc2626" opacity="0.85" rx="2"/>
+<text x="454.6" y="205.2" class="tick">95.7%</text>
+<text x="129" y="224.5" text-anchor="end" class="tick">AML475-D0</text>
+<rect x="135" y="215.0" width="308.6" height="12" fill="#dc2626" opacity="0.85" rx="2"/>
+<text x="447.6" y="224.5" class="tick">93.5%</text>
+<text x="129" y="243.8" text-anchor="end" class="tick">AML314-D0</text>
+<rect x="135" y="234.3" width="297.9" height="12" fill="#dc2626" opacity="0.85" rx="2"/>
+<text x="436.9" y="243.8" class="tick">90.3%</text>
+<text x="129" y="263.2" text-anchor="end" class="tick">AML921A-D0</text>
+<rect x="135" y="253.7" width="294.6" height="12" fill="#dc2626" opacity="0.85" rx="2"/>
+<text x="433.6" y="263.2" class="tick">89.3%</text>
+<text x="129" y="282.5" text-anchor="end" class="tick">BM3</text>
+<rect x="135" y="273.0" width="271.0" height="12" fill="#0d9488" opacity="0.85" rx="2"/>
+<text x="410.0" y="282.5" class="tick">82.1%</text>
+<text x="129" y="301.8" text-anchor="end" class="tick">AML371-D0</text>
+<rect x="135" y="292.3" width="260.1" height="12" fill="#dc2626" opacity="0.85" rx="2"/>
+<text x="399.1" y="301.8" class="tick">78.8%</text>
+<text x="129" y="321.2" text-anchor="end" class="tick">BM5-34p</text>
+<rect x="135" y="311.7" width="259.0" height="12" fill="#0d9488" opacity="0.85" rx="2"/>
+<text x="398.0" y="321.2" class="tick">78.5%</text>
+<text x="129" y="340.5" text-anchor="end" class="tick">BM5-34p38n</text>
+<rect x="135" y="331.0" width="252.8" height="12" fill="#0d9488" opacity="0.85" rx="2"/>
+<text x="391.8" y="340.5" class="tick">76.6%</text>
+<text x="129" y="359.8" text-anchor="end" class="tick">AML420B-D0</text>
+<rect x="135" y="350.3" width="239.5" height="12" fill="#dc2626" opacity="0.85" rx="2"/>
+<text x="378.5" y="359.8" class="tick">72.6%</text>
+<line x1="135" y1="76" x2="135" y2="366" class="axis"/>
+<line x1="135" y1="366" x2="465" y2="366" class="axis"/>
+<text x="300.0" y="402" text-anchor="middle" class="axis-label">真实 HSPC/LSC 细胞中 CD34 UMI = 0 的比例（Dropout 率）</text>
+<line x1="550" y1="366.0" x2="910" y2="366.0" class="grid"/>
+<text x="542" y="370.0" text-anchor="end" class="tick">0.0</text>
+<line x1="550" y1="308.0" x2="910" y2="308.0" class="grid"/>
+<text x="542" y="312.0" text-anchor="end" class="tick">0.2</text>
+<line x1="550" y1="250.0" x2="910" y2="250.0" class="grid"/>
+<text x="542" y="254.0" text-anchor="end" class="tick">0.4</text>
+<line x1="550" y1="192.0" x2="910" y2="192.0" class="grid"/>
+<text x="542" y="196.0" text-anchor="end" class="tick">0.6</text>
+<line x1="550" y1="134.0" x2="910" y2="134.0" class="grid"/>
+<text x="542" y="138.0" text-anchor="end" class="tick">0.8</text>
+<line x1="550" y1="76.0" x2="910" y2="76.0" class="grid"/>
+<text x="542" y="80.0" text-anchor="end" class="tick">1.0</text>
+<rect x="567.0" y="119.3" width="26" height="246.7" fill="#2563eb" rx="2"/>
+<text x="580.0" y="115.3" text-anchor="middle" class="tick" font-weight="600">0.851</text>
+<rect x="597.0" y="292.3" width="26" height="73.7" fill="#7c3aed" rx="2"/>
+<text x="610.0" y="288.3" text-anchor="middle" class="tick" font-weight="600">0.254</text>
+<text x="595.0" y="384" text-anchor="middle" class="tick" font-weight="600">HSPC_Anno</text>
+<rect x="657.0" y="120.3" width="26" height="245.7" fill="#2563eb" rx="2"/>
+<text x="670.0" y="116.3" text-anchor="middle" class="tick" font-weight="600">0.847</text>
+<rect x="687.0" y="293.4" width="26" height="72.6" fill="#7c3aed" rx="2"/>
+<text x="700.0" y="289.4" text-anchor="middle" class="tick" font-weight="600">0.250</text>
+<text x="685.0" y="384" text-anchor="middle" class="tick" font-weight="600">HSPC_NonCycling</text>
+<rect x="747.0" y="121.6" width="26" height="244.4" fill="#2563eb" rx="2"/>
+<text x="760.0" y="117.6" text-anchor="middle" class="tick" font-weight="600">0.843</text>
+<rect x="777.0" y="315.9" width="26" height="50.1" fill="#7c3aed" rx="2"/>
+<text x="790.0" y="311.9" text-anchor="middle" class="tick" font-weight="600">0.173</text>
+<text x="775.0" y="384" text-anchor="middle" class="tick" font-weight="600">CD34_mRNA_gt0</text>
+<rect x="837.0" y="116.9" width="26" height="249.1" fill="#2563eb" rx="2"/>
+<text x="850.0" y="112.9" text-anchor="middle" class="tick" font-weight="600">0.859</text>
+<rect x="867.0" y="265.3" width="26" height="100.7" fill="#7c3aed" rx="2"/>
+<text x="880.0" y="261.3" text-anchor="middle" class="tick" font-weight="600">0.347</text>
+<text x="865.0" y="384" text-anchor="middle" class="tick" font-weight="600">WholeBM</text>
+<line x1="550" y1="76" x2="550" y2="366" class="axis"/>
+<line x1="550" y1="366" x2="910" y2="366" class="axis"/>
+<rect x="560" y="84" width="12" height="10" fill="#2563eb"/><text x="576" y="93" class="tick">HD 丰度 ρ (vs Bulk RNA-seq TPM)</text>
+<rect x="560" y="100" width="12" height="10" fill="#7c3aed"/><text x="576" y="109" class="tick">AML vs HD log2FC r (vs GSE30029 芯片)</text>
+<text x="730.0" y="402" text-anchor="middle" class="axis-label">Pseudo-bulk 设门与细胞周期控制策略</text>
+</svg>

@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="440" viewBox="0 0 950 440">
+<style>
+  text { font-family: "Segoe UI", Arial, "Microsoft YaHei", sans-serif; fill: #1e293b; }
+  .title { font-size: 15px; font-weight: 700; }
+  .subtitle { font-size: 11.5px; fill: #475569; }
+  .axis-label { font-size: 11.5px; font-weight: 600; }
+  .tick { font-size: 10px; fill: #475569; }
+  .grid { stroke: #e2e8f0; stroke-width: 1; }
+  .axis { stroke: #334155; stroke-width: 1.2; }
+  .anno { font-size: 10.5px; fill: #0f172a; }
+</style>
+<rect width="950" height="440" fill="#ffffff"/>
+<title>HD CD34+ 4-Platform Concordance Matrix &amp; Gene-Length Scaling Mismatch</title>
+<text x="24" y="28" class="title">Fig 1. 健康骨髓 CD34+ 四平台一致性矩阵与“3' UMI vs 全长 Bulk”基因长度标度错配</text>
+<text x="24" y="47" class="subtitle">左：健康骨髓 CD34+ 全转录组平均丰度 Spearman ρ 热图；右：短/中/长基因上 3' scRNA-seq 与 Bulk TPM vs CPM 的系统偏离</text>
+<text x="167" y="106.0" text-anchor="end" class="tick">PB_10x_SortedCD34</text>
+<text x="197.0" y="404" text-anchor="end" class="tick" transform="rotate(-35 197.0 404)">PB_10x_SortedCD34</text>
+<rect x="175" y="80" width="42" height="42" fill="rgb(30,64,175)" rx="3"/>
+<text x="196.0" y="106.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">1.00</text>
+<rect x="219" y="80" width="42" height="42" fill="rgb(91,112,186)" rx="3"/>
+<text x="240.0" y="106.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.86</text>
+<rect x="263" y="80" width="42" height="42" fill="rgb(85,107,185)" rx="3"/>
+<text x="284.0" y="106.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.88</text>
+<rect x="307" y="80" width="42" height="42" fill="rgb(83,106,185)" rx="3"/>
+<text x="328.0" y="106.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.88</text>
+<rect x="351" y="80" width="42" height="42" fill="rgb(83,105,184)" rx="3"/>
+<text x="372.0" y="106.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.88</text>
+<rect x="395" y="80" width="42" height="42" fill="rgb(106,124,189)" rx="3"/>
+<text x="416.0" y="106.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.83</text>
+<rect x="439" y="80" width="42" height="42" fill="rgb(131,144,194)" rx="3"/>
+<text x="460.0" y="106.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#0f172a;">0.77</text>
+<text x="167" y="150.0" text-anchor="end" class="tick">PB_SeqWell_SortedCD34</text>
+<text x="241.0" y="404" text-anchor="end" class="tick" transform="rotate(-35 241.0 404)">PB_SeqWell_SortedCD34</text>
+<rect x="175" y="124" width="42" height="42" fill="rgb(91,112,186)" rx="3"/>
+<text x="196.0" y="150.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.86</text>
+<rect x="219" y="124" width="42" height="42" fill="rgb(30,64,175)" rx="3"/>
+<text x="240.0" y="150.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">1.00</text>
+<rect x="263" y="124" width="42" height="42" fill="rgb(51,80,178)" rx="3"/>
+<text x="284.0" y="150.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.95</text>
+<rect x="307" y="124" width="42" height="42" fill="rgb(104,122,188)" rx="3"/>
+<text x="328.0" y="150.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.83</text>
+<rect x="351" y="124" width="42" height="42" fill="rgb(89,110,186)" rx="3"/>
+<text x="372.0" y="150.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.87</text>
+<rect x="395" y="124" width="42" height="42" fill="rgb(111,127,190)" rx="3"/>
+<text x="416.0" y="150.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.82</text>
+<rect x="439" y="124" width="42" height="42" fill="rgb(157,164,198)" rx="3"/>
+<text x="460.0" y="150.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#0f172a;">0.71</text>
+<text x="167" y="194.0" text-anchor="end" class="tick">PB_SeqWell_HSPC_Anno</text>
+<text x="285.0" y="404" text-anchor="end" class="tick" transform="rotate(-35 285.0 404)">PB_SeqWell_HSPC_Anno</text>
+<rect x="175" y="168" width="42" height="42" fill="rgb(85,107,185)" rx="3"/>
+<text x="196.0" y="194.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.88</text>
+<rect x="219" y="168" width="42" height="42" fill="rgb(51,80,178)" rx="3"/>
+<text x="240.0" y="194.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.95</text>
+<rect x="263" y="168" width="42" height="42" fill="rgb(30,64,175)" rx="3"/>
+<text x="284.0" y="194.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">1.00</text>
+<rect x="307" y="168" width="42" height="42" fill="rgb(99,118,188)" rx="3"/>
+<text x="328.0" y="194.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.85</text>
+<rect x="351" y="168" width="42" height="42" fill="rgb(87,108,185)" rx="3"/>
+<text x="372.0" y="194.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.87</text>
+<rect x="395" y="168" width="42" height="42" fill="rgb(106,124,189)" rx="3"/>
+<text x="416.0" y="194.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.83</text>
+<rect x="439" y="168" width="42" height="42" fill="rgb(147,156,197)" rx="3"/>
+<text x="460.0" y="194.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#0f172a;">0.74</text>
+<text x="167" y="238.0" text-anchor="end" class="tick">Bulk_RNAseq_TPM</text>
+<text x="329.0" y="404" text-anchor="end" class="tick" transform="rotate(-35 329.0 404)">Bulk_RNAseq_TPM</text>
+<rect x="175" y="212" width="42" height="42" fill="rgb(83,106,185)" rx="3"/>
+<text x="196.0" y="238.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.88</text>
+<rect x="219" y="212" width="42" height="42" fill="rgb(104,122,188)" rx="3"/>
+<text x="240.0" y="238.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.83</text>
+<rect x="263" y="212" width="42" height="42" fill="rgb(99,118,188)" rx="3"/>
+<text x="284.0" y="238.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.85</text>
+<rect x="307" y="212" width="42" height="42" fill="rgb(30,64,175)" rx="3"/>
+<text x="328.0" y="238.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">1.00</text>
+<rect x="351" y="212" width="42" height="42" fill="rgb(43,74,177)" rx="3"/>
+<text x="372.0" y="238.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.97</text>
+<rect x="395" y="212" width="42" height="42" fill="rgb(109,126,189)" rx="3"/>
+<text x="416.0" y="238.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.82</text>
+<rect x="439" y="212" width="42" height="42" fill="rgb(125,139,192)" rx="3"/>
+<text x="460.0" y="238.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#0f172a;">0.79</text>
+<text x="167" y="282.0" text-anchor="end" class="tick">Bulk_RNAseq_CPM</text>
+<text x="373.0" y="404" text-anchor="end" class="tick" transform="rotate(-35 373.0 404)">Bulk_RNAseq_CPM</text>
+<rect x="175" y="256" width="42" height="42" fill="rgb(83,105,184)" rx="3"/>
+<text x="196.0" y="282.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.88</text>
+<rect x="219" y="256" width="42" height="42" fill="rgb(89,110,186)" rx="3"/>
+<text x="240.0" y="282.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.87</text>
+<rect x="263" y="256" width="42" height="42" fill="rgb(87,108,185)" rx="3"/>
+<text x="284.0" y="282.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.87</text>
+<rect x="307" y="256" width="42" height="42" fill="rgb(43,74,177)" rx="3"/>
+<text x="328.0" y="282.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.97</text>
+<rect x="351" y="256" width="42" height="42" fill="rgb(30,64,175)" rx="3"/>
+<text x="372.0" y="282.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">1.00</text>
+<rect x="395" y="256" width="42" height="42" fill="rgb(102,120,188)" rx="3"/>
+<text x="416.0" y="282.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.84</text>
+<rect x="439" y="256" width="42" height="42" fill="rgb(132,144,194)" rx="3"/>
+<text x="460.0" y="282.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#0f172a;">0.77</text>
+<text x="167" y="326.0" text-anchor="end" class="tick">Bulk_Affy_GPL570</text>
+<text x="417.0" y="404" text-anchor="end" class="tick" transform="rotate(-35 417.0 404)">Bulk_Affy_GPL570</text>
+<rect x="175" y="300" width="42" height="42" fill="rgb(106,124,189)" rx="3"/>
+<text x="196.0" y="326.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.83</text>
+<rect x="219" y="300" width="42" height="42" fill="rgb(111,127,190)" rx="3"/>
+<text x="240.0" y="326.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.82</text>
+<rect x="263" y="300" width="42" height="42" fill="rgb(106,124,189)" rx="3"/>
+<text x="284.0" y="326.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.83</text>
+<rect x="307" y="300" width="42" height="42" fill="rgb(109,126,189)" rx="3"/>
+<text x="328.0" y="326.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.82</text>
+<rect x="351" y="300" width="42" height="42" fill="rgb(102,120,188)" rx="3"/>
+<text x="372.0" y="326.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">0.84</text>
+<rect x="395" y="300" width="42" height="42" fill="rgb(30,64,175)" rx="3"/>
+<text x="416.0" y="326.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">1.00</text>
+<rect x="439" y="300" width="42" height="42" fill="rgb(145,155,196)" rx="3"/>
+<text x="460.0" y="326.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#0f172a;">0.74</text>
+<text x="167" y="370.0" text-anchor="end" class="tick">Bulk_Ilmn_GPL6947</text>
+<text x="461.0" y="404" text-anchor="end" class="tick" transform="rotate(-35 461.0 404)">Bulk_Ilmn_GPL6947</text>
+<rect x="175" y="344" width="42" height="42" fill="rgb(131,144,194)" rx="3"/>
+<text x="196.0" y="370.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#0f172a;">0.77</text>
+<rect x="219" y="344" width="42" height="42" fill="rgb(157,164,198)" rx="3"/>
+<text x="240.0" y="370.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#0f172a;">0.71</text>
+<rect x="263" y="344" width="42" height="42" fill="rgb(147,156,197)" rx="3"/>
+<text x="284.0" y="370.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#0f172a;">0.74</text>
+<rect x="307" y="344" width="42" height="42" fill="rgb(125,139,192)" rx="3"/>
+<text x="328.0" y="370.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#0f172a;">0.79</text>
+<rect x="351" y="344" width="42" height="42" fill="rgb(132,144,194)" rx="3"/>
+<text x="372.0" y="370.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#0f172a;">0.77</text>
+<rect x="395" y="344" width="42" height="42" fill="rgb(145,155,196)" rx="3"/>
+<text x="416.0" y="370.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#0f172a;">0.74</text>
+<rect x="439" y="344" width="42" height="42" fill="rgb(30,64,175)" rx="3"/>
+<text x="460.0" y="370.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#ffffff;">1.00</text>
+<line x1="555" y1="345.0" x2="915" y2="345.0" class="grid"/>
+<text x="547" y="349.0" text-anchor="end" class="tick">-2.0</text>
+<line x1="555" y1="280.0" x2="915" y2="280.0" class="grid"/>
+<text x="547" y="284.0" text-anchor="end" class="tick">-1.0</text>
+<line x1="555" y1="215.0" x2="915" y2="215.0" class="grid"/>
+<text x="547" y="219.0" text-anchor="end" class="tick">+0.0</text>
+<line x1="555" y1="150.0" x2="915" y2="150.0" class="grid"/>
+<text x="547" y="154.0" text-anchor="end" class="tick">+1.0</text>
+<line x1="555" y1="85.0" x2="915" y2="85.0" class="grid"/>
+<text x="547" y="89.0" text-anchor="end" class="tick">+2.0</text>
+<line x1="555" y1="215.0" x2="915" y2="215.0" stroke="#0f172a" stroke-width="1.2"/>
+<rect x="582.0" y="215.0" width="30" height="56.1" fill="#2563eb" rx="2" opacity="0.88"/>
+<text x="597.0" y="283.1" text-anchor="middle" class="tick" font-weight="600">-0.86</text>
+<rect x="618.0" y="215.0" width="30" height="44.0" fill="#dc2626" rx="2" opacity="0.88"/>
+<text x="633.0" y="271.0" text-anchor="middle" class="tick" font-weight="600">-0.68</text>
+<text x="615.0" y="363" text-anchor="middle" class="tick" font-weight="600">Short (T1)</text>
+<rect x="702.0" y="215.0" width="30" height="28.6" fill="#2563eb" rx="2" opacity="0.88"/>
+<text x="717.0" y="255.6" text-anchor="middle" class="tick" font-weight="600">-0.44</text>
+<rect x="738.0" y="215.0" width="30" height="76.0" fill="#dc2626" rx="2" opacity="0.88"/>
+<text x="753.0" y="303.0" text-anchor="middle" class="tick" font-weight="600">-1.17</text>
+<text x="735.0" y="363" text-anchor="middle" class="tick" font-weight="600">Medium (T2)</text>
+<rect x="822.0" y="213.3" width="30" height="1.7" fill="#2563eb" rx="2" opacity="0.88"/>
+<text x="837.0" y="208.3" text-anchor="middle" class="tick" font-weight="600">+0.03</text>
+<rect x="858.0" y="215.0" width="30" height="96.3" fill="#dc2626" rx="2" opacity="0.88"/>
+<text x="873.0" y="323.3" text-anchor="middle" class="tick" font-weight="600">-1.48</text>
+<text x="855.0" y="363" text-anchor="middle" class="tick" font-weight="600">Long (T3)</text>
+<line x1="555" y1="85" x2="555" y2="345" class="axis"/>
+<line x1="555" y1="345" x2="915" y2="345" class="axis"/>
+<rect x="565" y="91" width="12" height="10" fill="#2563eb"/><text x="581" y="100" class="tick">PB_CPM − Bulk_TPM（长度已校正，近零平稳）</text>
+<rect x="565" y="107" width="12" height="10" fill="#dc2626"/><text x="581" y="116" class="tick">PB_CPM − Bulk_CPM（未校长度，短高长低剧烈偏移）</text>
+<text x="735.0" y="385" text-anchor="middle" class="axis-label">基因有效转录本长度三分位</text>
+<text x="511" y="215.0" text-anchor="middle" class="axis-label" transform="rotate(-90 511 215.0)">log2 表达系统偏移量 (PB − Bulk)</text>
+</svg>

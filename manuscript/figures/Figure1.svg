@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="880" viewBox="0 0 1360 880">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>.ftitle{font:700 18px "Segoe UI",Arial,Helvetica,sans-serif;fill:#0f172a}.fsub{font:400 12px "Segoe UI",Arial,Helvetica,sans-serif;fill:#475569}.ptitle{font:700 13.5px "Segoe UI",Arial,Helvetica,sans-serif;fill:#0f172a}.psub{font:400 11px "Segoe UI",Arial,Helvetica,sans-serif;fill:#475569}.lbl{font:400 10.5px "Segoe UI",Arial,Helvetica,sans-serif;fill:#334155}.lblb{font:600 10.5px "Segoe UI",Arial,Helvetica,sans-serif;fill:#0f172a}.num{font:600 10px "Segoe UI",Arial,Helvetica,sans-serif;fill:#0f172a}.badge{font:700 11px "Segoe UI",Arial,Helvetica,sans-serif;fill:#ffffff}</style>
+<text x="24" y="30" class="ftitle">Figure 1 | Study Design, Forensic Cohort Audit, Genome-Wide RT-qPCR Triad &amp; Quiescent Rat Liver Validation</text>
+<text x="24" y="48" class="fsub">Matched-RNA benchmarks across 15,492 PrimePCR RT-qPCR genes (SEQC), 939 TaqMan genes (MAQC), and 62 exact same-RNA-tube quiescent rat livers</text>
+<rect x="24" y="66" width="646" height="380" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="34" y="76" width="22" height="22" rx="5" fill="#0f172a"/>
+<text x="45" y="91" text-anchor="middle" class="badge">A</text>
+<text x="64" y="92" class="ptitle">Two-Stage Study Architecture &amp; Forensic GEO Metadata Audit</text>
+<text x="64" y="108" class="psub">Eliminating hidden sample re-analysis, lineage contamination, and GEO label swaps before benchmarking</text>
+<rect x="44" y="126" width="290" height="140" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.4"/>
+<text x="54" y="146" class="lblb" fill="#1d4ed8">STAGE 1: Quiescent &amp; Matched-RNA Reference</text>
+<text x="54" y="166" class="lbl">• SEQC 15,492-gene PrimePCR qPCR x Arrays x RNA-seq</text>
+<text x="54" y="185" class="lbl">• MAQC 939-gene TaqMan qPCR x GPL570 x RNA-seq</text>
+<text x="54" y="204" class="lbl">• SEQC Rat Liver: N=62 same RNA tubes (18 G0 Ctrl)</text>
+<text x="54" y="223" class="lbl">• Purified G0 PBMC: ImmVar (N=371) vs GSE137143 (40)</text>
+<text x="54" y="242" class="lbl">• Forensic QC: Caught 3 GEO label swaps in GSE137143!</text>
+<rect x="356" y="126" width="294" height="140" rx="6" fill="#f0fdf4" stroke="#0d9488" stroke-width="1.4"/>
+<text x="366" y="146" class="lblb" fill="#0d9488">STAGE 2: Clinical AML/MDS CD34+ &amp; CITE-seq</text>
+<text x="366" y="166" class="lbl">• TCGA-LAML: N=163 EXACT same patients + Survival</text>
+<text x="366" y="185" class="lbl">• Oxford MDS CD34+: 350 clean (243 Array + 107 RNA)</text>
+<text x="366" y="204" class="lbl">• Forensic QC: 133 re-analyzed .CELs + 41 non-CD34+</text>
+<text x="366" y="223" class="lbl">• Human BM CITE-seq: 33,454 cells (CD34+CD38- ADT)</text>
+<text x="366" y="242" class="lbl">• GSE116256 AML-D0 (CD34+ vs CD34-) vs GSE30029</text>
+<rect x="44" y="286" width="606" height="142" rx="6" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="54" y="306" class="lblb" fill="#7c3aed">INTEGRATIVE TRANSLATIONAL SYNTHESIS (Stages 1 -&gt; 2 Zero-Shot)</text>
+<text x="54" y="326" class="lbl">• Engine Robustness: Welch vs Smyth limma-eBayes vs TMM+limma-voom vs DESeq2-NB + 100x Equal-N Bootstrap</text>
+<text x="54" y="345" class="lbl">• Clinical Impact: Patient-level LSC17 risk reclassification (12.3–15.9% flipped, 4-group OS: 8.0 vs 28.1 mo)</text>
+<text x="54" y="364" class="lbl">• Pathway GSEA: Hallmark (50) partial rescue vs KEGG (320) collapse &amp; naive CD34&gt;0 hallmark inversion</text>
+<text x="54" y="383" class="lbl">• Reliability Atlas v2: 18,135 human genes (Logit-GRCh38+GC% zero-shot AUROC 0.70–0.89) + Offline Explorer</text>
+<rect x="690" y="66" width="646" height="380" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="700" y="76" width="22" height="22" rx="5" fill="#0f172a"/>
+<text x="711" y="91" text-anchor="middle" class="badge">B</text>
+<text x="730" y="92" class="ptitle">SEQC Genome-Wide PrimePCR RT-qPCR (15,492 Genes): Quartile Collapse</text>
+<text x="730" y="108" class="psub">Within-quartile correlation across extreme (A vs B) and mild 100% vs 75% (A vs C) matched-RNA contrasts</text>
+<line x1="746" y1="366.0" x2="1312" y2="366.0" stroke="#e2e8f0"/>
+<text x="738" y="370.0" text-anchor="end" class="lbl">0.00</text>
+<line x1="746" y1="308.0" x2="1312" y2="308.0" stroke="#e2e8f0"/>
+<text x="738" y="312.0" text-anchor="end" class="lbl">0.25</text>
+<line x1="746" y1="250.0" x2="1312" y2="250.0" stroke="#e2e8f0"/>
+<text x="738" y="254.0" text-anchor="end" class="lbl">0.50</text>
+<line x1="746" y1="192.0" x2="1312" y2="192.0" stroke="#e2e8f0"/>
+<text x="738" y="196.0" text-anchor="end" class="lbl">0.75</text>
+<line x1="746" y1="134.0" x2="1312" y2="134.0" stroke="#e2e8f0"/>
+<text x="738" y="138.0" text-anchor="end" class="lbl">1.00</text>
+<rect x="760.0" y="181.4" width="26.0" height="184.6" fill="#1d4ed8" rx="2"/>
+<text x="773.0" y="177.4" text-anchor="middle" class="num">0.80</text>
+<rect x="789.0" y="222.3" width="26.0" height="143.7" fill="#0284c7" rx="2"/>
+<text x="802.0" y="218.3" text-anchor="middle" class="num">0.62</text>
+<rect x="818.0" y="205.6" width="26.0" height="160.4" fill="#d97706" rx="2"/>
+<text x="831.0" y="201.6" text-anchor="middle" class="num">0.69</text>
+<rect x="847.0" y="253.2" width="26.0" height="112.8" fill="#dc2626" rx="2"/>
+<text x="860.0" y="249.2" text-anchor="middle" class="num">0.49</text>
+<text x="816.0" y="383" text-anchor="middle" class="lblb">Q1 (Low)</text>
+<text x="816.0" y="397" text-anchor="middle" class="lbl">slope=0.17</text>
+<rect x="901.5" y="149.2" width="26.0" height="216.8" fill="#1d4ed8" rx="2"/>
+<text x="914.5" y="145.2" text-anchor="middle" class="num">0.93</text>
+<rect x="930.5" y="174.3" width="26.0" height="191.7" fill="#0284c7" rx="2"/>
+<text x="943.5" y="170.3" text-anchor="middle" class="num">0.83</text>
+<rect x="959.5" y="164.5" width="26.0" height="201.5" fill="#d97706" rx="2"/>
+<text x="972.5" y="160.5" text-anchor="middle" class="num">0.87</text>
+<rect x="988.5" y="202.0" width="26.0" height="164.0" fill="#dc2626" rx="2"/>
+<text x="1001.5" y="198.0" text-anchor="middle" class="num">0.71</text>
+<text x="957.5" y="383" text-anchor="middle" class="lblb">Q2 (Mid-Low)</text>
+<text x="957.5" y="397" text-anchor="middle" class="lbl">slope=0.44</text>
+<rect x="1043.0" y="148.6" width="26.0" height="217.4" fill="#1d4ed8" rx="2"/>
+<text x="1056.0" y="144.6" text-anchor="middle" class="num">0.94</text>
+<rect x="1072.0" y="170.7" width="26.0" height="195.3" fill="#0284c7" rx="2"/>
+<text x="1085.0" y="166.7" text-anchor="middle" class="num">0.84</text>
+<rect x="1101.0" y="172.0" width="26.0" height="194.0" fill="#d97706" rx="2"/>
+<text x="1114.0" y="168.0" text-anchor="middle" class="num">0.84</text>
+<rect x="1130.0" y="205.2" width="26.0" height="160.8" fill="#dc2626" rx="2"/>
+<text x="1143.0" y="201.2" text-anchor="middle" class="num">0.69</text>
+<text x="1099.0" y="383" text-anchor="middle" class="lblb">Q3 (Mid-High)</text>
+<text x="1099.0" y="397" text-anchor="middle" class="lbl">slope=0.53</text>
+<rect x="1184.5" y="157.5" width="26.0" height="208.5" fill="#1d4ed8" rx="2"/>
+<text x="1197.5" y="153.5" text-anchor="middle" class="num">0.90</text>
+<rect x="1213.5" y="179.1" width="26.0" height="186.9" fill="#0284c7" rx="2"/>
+<text x="1226.5" y="175.1" text-anchor="middle" class="num">0.81</text>
+<rect x="1242.5" y="200.3" width="26.0" height="165.7" fill="#d97706" rx="2"/>
+<text x="1255.5" y="196.3" text-anchor="middle" class="num">0.71</text>
+<rect x="1271.5" y="228.9" width="26.0" height="137.1" fill="#dc2626" rx="2"/>
+<text x="1284.5" y="224.9" text-anchor="middle" class="num">0.59</text>
+<text x="1240.5" y="383" text-anchor="middle" class="lblb">Q4 (High)</text>
+<text x="1240.5" y="397" text-anchor="middle" class="lbl">slope=0.55</text>
+<rect x="746" y="420" width="11" height="11" fill="#1d4ed8" rx="2"/><text x="761" y="429" class="lbl">AB qPCR-RNA</text>
+<rect x="884" y="420" width="11" height="11" fill="#0284c7" rx="2"/><text x="899" y="429" class="lbl">AB qPCR-Array</text>
+<rect x="1022" y="420" width="11" height="11" fill="#d97706" rx="2"/><text x="1037" y="429" class="lbl">AC qPCR-RNA</text>
+<rect x="1160" y="420" width="11" height="11" fill="#dc2626" rx="2"/><text x="1175" y="429" class="lbl">AC qPCR-Array</text>
+<rect x="24" y="468" width="646" height="386" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="34" y="478" width="22" height="22" rx="5" fill="#0f172a"/>
+<text x="45" y="493" text-anchor="middle" class="badge">C</text>
+<text x="64" y="494" class="ptitle">Effect-Size Regime Breakdown on Identical RNA Tubes (SEQC PrimePCR)</text>
+<text x="64" y="510" class="psub">High global r is driven by extreme |FC| &gt;= 3 genes; subtle biology (|qPCR FC| &lt; 0.5) collapses to r = 0.30–0.42</text>
+<line x1="82" y1="768.0" x2="644" y2="768.0" stroke="#e2e8f0"/>
+<text x="74" y="772.0" text-anchor="end" class="lbl">0.00</text>
+<line x1="82" y1="710.0" x2="644" y2="710.0" stroke="#e2e8f0"/>
+<text x="74" y="714.0" text-anchor="end" class="lbl">0.25</text>
+<line x1="82" y1="652.0" x2="644" y2="652.0" stroke="#e2e8f0"/>
+<text x="74" y="656.0" text-anchor="end" class="lbl">0.50</text>
+<line x1="82" y1="594.0" x2="644" y2="594.0" stroke="#e2e8f0"/>
+<text x="74" y="598.0" text-anchor="end" class="lbl">0.75</text>
+<line x1="82" y1="536.0" x2="644" y2="536.0" stroke="#e2e8f0"/>
+<text x="74" y="540.0" text-anchor="end" class="lbl">1.00</text>
+<rect x="96.0" y="671.8" width="26.0" height="96.2" fill="#1d4ed8" rx="2"/>
+<text x="109.0" y="667.8" text-anchor="middle" class="num">0.41</text>
+<rect x="125.0" y="698.8" width="26.0" height="69.2" fill="#dc2626" rx="2"/>
+<text x="138.0" y="694.8" text-anchor="middle" class="num">0.30</text>
+<rect x="154.0" y="603.0" width="26.0" height="165.0" fill="#0d9488" rx="2"/>
+<text x="167.0" y="599.0" text-anchor="middle" class="num">71%</text>
+<rect x="183.0" y="628.3" width="26.0" height="139.7" fill="#d97706" rx="2"/>
+<text x="196.0" y="624.3" text-anchor="middle" class="num">60%</text>
+<text x="152.0" y="785" text-anchor="middle" class="lblb">Weak</text>
+<text x="152.0" y="799" text-anchor="middle" class="lblb">(n=3,084)</text>
+<rect x="236.5" y="583.2" width="26.0" height="184.8" fill="#1d4ed8" rx="2"/>
+<text x="249.5" y="579.2" text-anchor="middle" class="num">0.80</text>
+<rect x="265.5" y="612.6" width="26.0" height="155.4" fill="#dc2626" rx="2"/>
+<text x="278.5" y="608.6" text-anchor="middle" class="num">0.67</text>
+<rect x="294.5" y="552.3" width="26.0" height="215.7" fill="#0d9488" rx="2"/>
+<text x="307.5" y="548.3" text-anchor="middle" class="num">93%</text>
+<rect x="323.5" y="574.3" width="26.0" height="193.7" fill="#d97706" rx="2"/>
+<text x="336.5" y="570.3" text-anchor="middle" class="num">83%</text>
+<text x="292.5" y="785" text-anchor="middle" class="lblb">Mild</text>
+<text x="292.5" y="799" text-anchor="middle" class="lblb">(n=5,402)</text>
+<rect x="377.0" y="570.1" width="26.0" height="197.9" fill="#1d4ed8" rx="2"/>
+<text x="390.0" y="566.1" text-anchor="middle" class="num">0.85</text>
+<rect x="406.0" y="593.1" width="26.0" height="174.9" fill="#dc2626" rx="2"/>
+<text x="419.0" y="589.1" text-anchor="middle" class="num">0.75</text>
+<rect x="435.0" y="544.2" width="26.0" height="223.8" fill="#0d9488" rx="2"/>
+<text x="448.0" y="540.2" text-anchor="middle" class="num">96%</text>
+<rect x="464.0" y="557.9" width="26.0" height="210.1" fill="#d97706" rx="2"/>
+<text x="477.0" y="553.9" text-anchor="middle" class="num">91%</text>
+<text x="433.0" y="785" text-anchor="middle" class="lblb">Strong</text>
+<text x="433.0" y="799" text-anchor="middle" class="lblb">(n=3,852)</text>
+<rect x="517.5" y="565.6" width="26.0" height="202.4" fill="#1d4ed8" rx="2"/>
+<text x="530.5" y="561.6" text-anchor="middle" class="num">0.87</text>
+<rect x="546.5" y="590.2" width="26.0" height="177.8" fill="#dc2626" rx="2"/>
+<text x="559.5" y="586.2" text-anchor="middle" class="num">0.77</text>
+<rect x="575.5" y="541.8" width="26.0" height="226.2" fill="#0d9488" rx="2"/>
+<text x="588.5" y="537.8" text-anchor="middle" class="num">98%</text>
+<rect x="604.5" y="553.0" width="26.0" height="215.0" fill="#d97706" rx="2"/>
+<text x="617.5" y="549.0" text-anchor="middle" class="num">93%</text>
+<text x="573.5" y="785" text-anchor="middle" class="lblb">Extreme</text>
+<text x="573.5" y="799" text-anchor="middle" class="lblb">(n=3,154)</text>
+<rect x="82" y="828" width="11" height="11" fill="#1d4ed8" rx="2"/><text x="97" y="837" class="lbl">qPCR-RNA r</text>
+<rect x="220" y="828" width="11" height="11" fill="#dc2626" rx="2"/><text x="235" y="837" class="lbl">qPCR-Array r</text>
+<rect x="358" y="828" width="11" height="11" fill="#0d9488" rx="2"/><text x="373" y="837" class="lbl">qPCR-RNA Sign</text>
+<rect x="496" y="828" width="11" height="11" fill="#d97706" rx="2"/><text x="511" y="837" class="lbl">qPCR-Array Sign</text>
+<rect x="690" y="468" width="646" height="386" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="700" y="478" width="22" height="22" rx="5" fill="#0f172a"/>
+<text x="711" y="493" text-anchor="middle" class="badge">D</text>
+<text x="730" y="494" class="ptitle">SEQC Quiescent Rat Liver (Exact Same RNA Tubes: GSE55347 vs GSE47875)</text>
+<text x="730" y="510" class="psub">Independent quiescent solid organ confirms within-sample rho = 0.87 vs within-gene collapse (52.3% fail in G0 controls)</text>
+<line x1="746" y1="768.0" x2="1312" y2="768.0" stroke="#e2e8f0"/>
+<text x="738" y="772.0" text-anchor="end" class="lbl">0.00</text>
+<line x1="746" y1="710.0" x2="1312" y2="710.0" stroke="#e2e8f0"/>
+<text x="738" y="714.0" text-anchor="end" class="lbl">0.25</text>
+<line x1="746" y1="652.0" x2="1312" y2="652.0" stroke="#e2e8f0"/>
+<text x="738" y="656.0" text-anchor="end" class="lbl">0.50</text>
+<line x1="746" y1="594.0" x2="1312" y2="594.0" stroke="#e2e8f0"/>
+<text x="738" y="598.0" text-anchor="end" class="lbl">0.75</text>
+<line x1="746" y1="536.0" x2="1312" y2="536.0" stroke="#e2e8f0"/>
+<text x="738" y="540.0" text-anchor="end" class="lbl">1.00</text>
+<rect x="766.2" y="566.9" width="54.0" height="201.1" fill="#0d9488" rx="3"/>
+<text x="793.2" y="561.9" text-anchor="middle" class="num">0.867</text>
+<text x="793.2" y="785" text-anchor="middle" class="lbl">All Livers (N=62)</text>
+<text x="793.2" y="799" text-anchor="middle" class="lbl">Within-Sample rho</text>
+<rect x="860.5" y="618.3" width="54.0" height="149.7" fill="#1d4ed8" rx="3"/>
+<text x="887.5" y="613.3" text-anchor="middle" class="num">0.645</text>
+<text x="887.5" y="785" text-anchor="middle" class="lbl">All Livers (N=62)</text>
+<text x="887.5" y="799" text-anchor="middle" class="lbl">Within-Gene r</text>
+<rect x="954.8" y="655.9" width="54.0" height="112.1" fill="#d97706" rx="3"/>
+<text x="981.8" y="650.9" text-anchor="middle" class="num">0.483</text>
+<text x="981.8" y="785" text-anchor="middle" class="lbl">All Livers</text>
+<text x="981.8" y="799" text-anchor="middle" class="lbl">Q1 Low med r</text>
+<rect x="1049.2" y="567.1" width="54.0" height="200.9" fill="#16a34a" rx="3"/>
+<text x="1076.2" y="562.1" text-anchor="middle" class="num">0.866</text>
+<text x="1076.2" y="785" text-anchor="middle" class="lbl">G0 Controls (N=18)</text>
+<text x="1076.2" y="799" text-anchor="middle" class="lbl">Within-Sample rho</text>
+<rect x="1143.5" y="656.0" width="54.0" height="112.0" fill="#dc2626" rx="3"/>
+<text x="1170.5" y="651.0" text-anchor="middle" class="num">0.483</text>
+<text x="1170.5" y="785" text-anchor="middle" class="lbl">G0 Controls (N=18)</text>
+<text x="1170.5" y="799" text-anchor="middle" class="lbl">Within-Gene r</text>
+<rect x="1237.8" y="696.0" width="54.0" height="72.0" fill="#ea580c" rx="3"/>
+<text x="1264.8" y="691.0" text-anchor="middle" class="num">0.310</text>
+<text x="1264.8" y="785" text-anchor="middle" class="lbl">G0 Controls</text>
+<text x="1264.8" y="799" text-anchor="middle" class="lbl">Q1 Low med r</text>
+<text x="712" y="836" class="psub">Pure G0 Vehicle Control livers (N=18 identical RNA tubes, 13,142 genes): 52.3% fail r &lt; 0.5 despite within-sample rho = 0.866.</text>
+</svg>

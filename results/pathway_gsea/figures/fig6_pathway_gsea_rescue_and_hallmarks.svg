@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440">
+<style>
+  text { font-family: "Segoe UI", Arial, "Microsoft YaHei", sans-serif; fill: #1e293b; }
+  .title { font-size: 15px; font-weight: 700; }
+  .subtitle { font-size: 11.5px; fill: #475569; }
+  .axis-label { font-size: 11px; font-weight: 600; }
+  .tick { font-size: 9.5px; fill: #475569; }
+  .grid { stroke: #e2e8f0; stroke-width: 1; }
+  .axis { stroke: #334155; stroke-width: 1.2; }
+  .plbl { font-size: 8.8px; fill: #0f172a; font-weight: 600; }
+</style>
+<rect width="960" height="440" fill="#ffffff"/>
+<text x="20" y="26" class="title">Fig 6. 通路聚合（MSigDB 50 Hallmark &amp; 320 KEGG GSEA）能否挽救基因级跨平台分歧？</text>
+<text x="20" y="45" class="subtitle">左：三大队列基因级 log2FC r vs Hallmark / KEGG 通路 NES r 对比；中：牛津组 MDS Hallmark NES；右：AML PB vs Bulk 芯片 Hallmark NES</text>
+<line x1="55" y1="346.0" x2="320" y2="346.0" class="grid"/>
+<text x="49" y="349.5" text-anchor="end" class="tick">0.0</text>
+<line x1="55" y1="292.0" x2="320" y2="292.0" class="grid"/>
+<text x="49" y="295.5" text-anchor="end" class="tick">0.2</text>
+<line x1="55" y1="238.0" x2="320" y2="238.0" class="grid"/>
+<text x="49" y="241.5" text-anchor="end" class="tick">0.4</text>
+<line x1="55" y1="184.0" x2="320" y2="184.0" class="grid"/>
+<text x="49" y="187.5" text-anchor="end" class="tick">0.6</text>
+<line x1="55" y1="130.0" x2="320" y2="130.0" class="grid"/>
+<text x="49" y="133.5" text-anchor="end" class="tick">0.8</text>
+<line x1="55" y1="76.0" x2="320" y2="76.0" class="grid"/>
+<text x="49" y="79.5" text-anchor="end" class="tick">1.0</text>
+<rect x="70.2" y="104.1" width="18" height="241.9" fill="#94a3b8" rx="2"/>
+<text x="79.2" y="101.1" text-anchor="middle" class="tick">0.90</text>
+<rect x="90.2" y="143.5" width="18" height="202.5" fill="#2563eb" rx="2"/>
+<text x="99.2" y="140.5" text-anchor="middle" class="tick">0.75</text>
+<rect x="110.2" y="153.2" width="18" height="192.8" fill="#0d9488" rx="2"/>
+<text x="119.2" y="150.2" text-anchor="middle" class="tick">0.71</text>
+<text x="99.2" y="362" text-anchor="middle" class="tick" font-weight="600">Stage 1B 静息免疫</text>
+<rect x="158.5" y="190.0" width="18" height="156.0" fill="#94a3b8" rx="2"/>
+<text x="167.5" y="187.0" text-anchor="middle" class="tick">0.58</text>
+<rect x="178.5" y="199.4" width="18" height="146.6" fill="#2563eb" rx="2"/>
+<text x="187.5" y="196.4" text-anchor="middle" class="tick">0.54</text>
+<rect x="198.5" y="287.7" width="18" height="58.3" fill="#0d9488" rx="2"/>
+<text x="207.5" y="284.7" text-anchor="middle" class="tick">0.22</text>
+<text x="187.5" y="362" text-anchor="middle" class="tick" font-weight="600">Stage 2A MDS CD34+</text>
+<rect x="246.8" y="277.4" width="18" height="68.6" fill="#94a3b8" rx="2"/>
+<text x="255.8" y="274.4" text-anchor="middle" class="tick">0.25</text>
+<rect x="266.8" y="269.8" width="18" height="76.2" fill="#2563eb" rx="2"/>
+<text x="275.8" y="266.8" text-anchor="middle" class="tick">0.28</text>
+<rect x="286.8" y="325.4" width="18" height="20.6" fill="#0d9488" rx="2"/>
+<text x="295.8" y="322.4" text-anchor="middle" class="tick">0.08</text>
+<text x="275.8" y="362" text-anchor="middle" class="tick" font-weight="600">Stage 2B AML PB</text>
+<line x1="55" y1="76" x2="55" y2="346" class="axis"/>
+<line x1="55" y1="346" x2="320" y2="346" class="axis"/>
+<rect x="61" y="395" width="10" height="10" fill="#94a3b8" rx="1.5"/>
+<text x="74" y="404" class="tick">基因级 log2FC r</text>
+<rect x="149" y="395" width="10" height="10" fill="#2563eb" rx="1.5"/>
+<text x="162" y="404" class="tick">Hallmark NES r</text>
+<rect x="237" y="395" width="10" height="10" fill="#0d9488" rx="1.5"/>
+<text x="250" y="404" class="tick">KEGG NES r</text>
+<text x="15" y="211.0" text-anchor="middle" class="axis-label" transform="rotate(-90 15 211.0)">跨平台相关系数 (r)</text>
+<line x1="383.4" y1="76" x2="383.4" y2="346" class="grid"/>
+<line x1="375" y1="337.6" x2="645" y2="337.6" class="grid"/>
+<text x="383.4" y="360" text-anchor="middle" class="tick">-3</text>
+<text x="369" y="341.1" text-anchor="end" class="tick">-3</text>
+<line x1="425.6" y1="76" x2="425.6" y2="346" class="grid"/>
+<line x1="375" y1="295.4" x2="645" y2="295.4" class="grid"/>
+<text x="425.6" y="360" text-anchor="middle" class="tick">-2</text>
+<text x="369" y="298.9" text-anchor="end" class="tick">-2</text>
+<line x1="467.8" y1="76" x2="467.8" y2="346" class="grid"/>
+<line x1="375" y1="253.2" x2="645" y2="253.2" class="grid"/>
+<text x="467.8" y="360" text-anchor="middle" class="tick">-1</text>
+<text x="369" y="256.7" text-anchor="end" class="tick">-1</text>
+<line x1="510.0" y1="76" x2="510.0" y2="346" class="grid"/>
+<line x1="375" y1="211.0" x2="645" y2="211.0" class="grid"/>
+<text x="510.0" y="360" text-anchor="middle" class="tick">0</text>
+<text x="369" y="214.5" text-anchor="end" class="tick">0</text>
+<line x1="552.2" y1="76" x2="552.2" y2="346" class="grid"/>
+<line x1="375" y1="168.8" x2="645" y2="168.8" class="grid"/>
+<text x="552.2" y="360" text-anchor="middle" class="tick">1</text>
+<text x="369" y="172.3" text-anchor="end" class="tick">1</text>
+<line x1="594.4" y1="76" x2="594.4" y2="346" class="grid"/>
+<line x1="375" y1="126.6" x2="645" y2="126.6" class="grid"/>
+<text x="594.4" y="360" text-anchor="middle" class="tick">2</text>
+<text x="369" y="130.1" text-anchor="end" class="tick">2</text>
+<line x1="636.6" y1="76" x2="636.6" y2="346" class="grid"/>
+<line x1="375" y1="84.4" x2="645" y2="84.4" class="grid"/>
+<text x="636.6" y="360" text-anchor="middle" class="tick">3</text>
+<text x="369" y="87.9" text-anchor="end" class="tick">3</text>
+<line x1="510.0" y1="76" x2="510.0" y2="346" stroke="#64748b" stroke-width="1"/>
+<line x1="375" y1="211.0" x2="645" y2="211.0" stroke="#64748b" stroke-width="1"/>
+<line x1="375.0" y1="346.0" x2="645.0" y2="76.0" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="393.1" cy="311.0" r="4.0" fill="#059669" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<text x="398.1" y="307.0" text-anchor="start" class="plbl">TNF-alpha via NF-k</text>
+<circle cx="425.8" cy="281.2" r="4.0" fill="#059669" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="438.9" cy="265.3" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="446.2" cy="268.8" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="439.7" cy="268.6" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="414.2" cy="293.3" r="4.0" fill="#059669" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<text x="419.2" y="289.3" text-anchor="start" class="plbl">TGF-beta</text>
+<circle cx="425.2" cy="164.8" r="4.0" fill="#dc2626" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<text x="430.2" y="160.8" text-anchor="start" class="plbl">IL-6/JAK/STAT3</text>
+<circle cx="547.8" cy="166.0" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="463.2" cy="301.9" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="427.6" cy="276.0" r="4.0" fill="#059669" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="453.9" cy="161.3" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="473.7" cy="153.7" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="451.6" cy="167.1" r="4.0" fill="#dc2626" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="453.2" cy="165.2" r="4.0" fill="#dc2626" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="452.5" cy="253.4" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="451.1" cy="173.0" r="4.0" fill="#dc2626" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="542.3" cy="155.3" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="593.3" cy="111.5" r="4.0" fill="#059669" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<text x="588.3" y="107.5" text-anchor="end" class="plbl">Interferon Alpha</text>
+<circle cx="452.8" cy="141.0" r="4.0" fill="#dc2626" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<text x="457.8" y="137.0" text-anchor="start" class="plbl">Interferon Gamma</text>
+<circle cx="452.4" cy="160.2" r="4.0" fill="#dc2626" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="451.8" cy="250.9" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="447.2" cy="245.8" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="434.2" cy="153.1" r="4.0" fill="#dc2626" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<text x="439.2" y="149.1" text-anchor="start" class="plbl">Complement</text>
+<circle cx="452.3" cy="255.1" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="465.8" cy="173.8" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="460.3" cy="172.2" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="468.9" cy="313.1" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="547.5" cy="272.3" r="4.0" fill="#dc2626" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="578.4" cy="161.5" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="416.3" cy="267.0" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="407.8" cy="269.8" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="456.5" cy="152.3" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="559.2" cy="158.0" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="575.2" cy="151.5" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="463.8" cy="169.8" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="544.0" cy="146.4" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="442.7" cy="155.9" r="4.0" fill="#dc2626" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="448.4" cy="160.3" r="4.0" fill="#dc2626" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="444.7" cy="161.6" r="4.0" fill="#dc2626" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="423.4" cy="276.9" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="558.8" cy="125.6" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="433.3" cy="162.3" r="4.0" fill="#dc2626" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="421.3" cy="273.8" r="4.0" fill="#059669" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="559.5" cy="158.0" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="568.6" cy="158.3" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="430.5" cy="262.4" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="466.8" cy="254.7" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="422.2" cy="277.5" r="4.0" fill="#059669" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="446.9" cy="265.7" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="476.5" cy="181.7" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="375" y="76" width="270" height="270" fill="none" class="axis"/>
+<rect x="381" y="82" width="142" height="32" fill="#ffffff" opacity="0.93" stroke="#cbd5e1" rx="3"/>
+<text x="387" y="95" class="tick" font-weight="700">NES r = 0.543</text>
+<text x="387" y="108" class="tick">全通路同向率 = 62.0%</text>
+<text x="510.0" y="380" text-anchor="middle" class="axis-label">GSE114922 Bulk RNA-seq NES</text>
+<text x="341" y="211.0" text-anchor="middle" class="axis-label" transform="rotate(-90 341 211.0)">GSE19429 芯片 NES (MDS)</text>
+<line x1="690.4" y1="76" x2="690.4" y2="346" class="grid"/>
+<line x1="682" y1="337.6" x2="952" y2="337.6" class="grid"/>
+<text x="690.4" y="360" text-anchor="middle" class="tick">-3</text>
+<text x="676" y="341.1" text-anchor="end" class="tick">-3</text>
+<line x1="732.6" y1="76" x2="732.6" y2="346" class="grid"/>
+<line x1="682" y1="295.4" x2="952" y2="295.4" class="grid"/>
+<text x="732.6" y="360" text-anchor="middle" class="tick">-2</text>
+<text x="676" y="298.9" text-anchor="end" class="tick">-2</text>
+<line x1="774.8" y1="76" x2="774.8" y2="346" class="grid"/>
+<line x1="682" y1="253.2" x2="952" y2="253.2" class="grid"/>
+<text x="774.8" y="360" text-anchor="middle" class="tick">-1</text>
+<text x="676" y="256.7" text-anchor="end" class="tick">-1</text>
+<line x1="817.0" y1="76" x2="817.0" y2="346" class="grid"/>
+<line x1="682" y1="211.0" x2="952" y2="211.0" class="grid"/>
+<text x="817.0" y="360" text-anchor="middle" class="tick">0</text>
+<text x="676" y="214.5" text-anchor="end" class="tick">0</text>
+<line x1="859.2" y1="76" x2="859.2" y2="346" class="grid"/>
+<line x1="682" y1="168.8" x2="952" y2="168.8" class="grid"/>
+<text x="859.2" y="360" text-anchor="middle" class="tick">1</text>
+<text x="676" y="172.3" text-anchor="end" class="tick">1</text>
+<line x1="901.4" y1="76" x2="901.4" y2="346" class="grid"/>
+<line x1="682" y1="126.6" x2="952" y2="126.6" class="grid"/>
+<text x="901.4" y="360" text-anchor="middle" class="tick">2</text>
+<text x="676" y="130.1" text-anchor="end" class="tick">2</text>
+<line x1="943.6" y1="76" x2="943.6" y2="346" class="grid"/>
+<line x1="682" y1="84.4" x2="952" y2="84.4" class="grid"/>
+<text x="943.6" y="360" text-anchor="middle" class="tick">3</text>
+<text x="676" y="87.9" text-anchor="end" class="tick">3</text>
+<line x1="817.0" y1="76" x2="817.0" y2="346" stroke="#64748b" stroke-width="1"/>
+<line x1="682" y1="211.0" x2="952" y2="211.0" stroke="#64748b" stroke-width="1"/>
+<line x1="682.0" y1="346.0" x2="952.0" y2="76.0" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="769.5" cy="251.4" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="775.0" cy="276.3" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="783.0" cy="266.2" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="764.6" cy="291.6" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="760.7" cy="248.0" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="761.2" cy="261.8" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="886.2" cy="268.6" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<text x="881.2" y="264.6" text-anchor="end" class="plbl">IL-6/JAK/STAT3</text>
+<circle cx="784.4" cy="253.9" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="776.2" cy="304.3" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="774.5" cy="265.6" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="771.0" cy="242.4" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="782.9" cy="273.7" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="762.5" cy="276.9" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="769.6" cy="290.1" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="749.0" cy="264.5" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="774.2" cy="267.3" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="781.7" cy="235.2" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="872.1" cy="258.0" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="779.2" cy="268.9" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="767.5" cy="268.1" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="768.8" cy="273.7" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="765.2" cy="269.7" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="867.2" cy="289.9" r="4.0" fill="#dc2626" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<text x="872.2" y="285.9" text-anchor="start" class="plbl">Complement</text>
+<circle cx="778.9" cy="258.8" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="870.5" cy="177.4" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="777.8" cy="277.6" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="765.3" cy="306.0" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<text x="770.3" y="302.0" text-anchor="start" class="plbl">E2F</text>
+<circle cx="780.1" cy="255.3" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="761.5" cy="242.5" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="755.1" cy="295.6" r="4.0" fill="#059669" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<text x="760.1" y="291.6" text-anchor="start" class="plbl">Epithelial Mesench</text>
+<circle cx="773.7" cy="281.4" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="773.4" cy="285.8" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="779.7" cy="267.7" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="794.4" cy="237.7" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="774.7" cy="277.0" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="876.3" cy="260.2" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="863.0" cy="245.4" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="784.3" cy="265.7" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="744.7" cy="276.9" r="4.0" fill="#059669" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="778.9" cy="292.3" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="769.9" cy="316.6" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<text x="774.9" y="312.6" text-anchor="start" class="plbl">heme Metabolism</text>
+<circle cx="774.3" cy="285.2" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="765.9" cy="275.7" r="4.0" fill="#f59e0b" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="758.6" cy="264.7" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="770.9" cy="250.6" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="882.2" cy="279.6" r="4.0" fill="#dc2626" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<text x="877.2" y="275.6" text-anchor="end" class="plbl">Allograft Rejectio</text>
+<circle cx="761.9" cy="270.5" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="752.2" cy="286.2" r="4.0" fill="#059669" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="771.4" cy="258.7" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="761.0" cy="262.4" r="4.0" fill="#94a3b8" opacity="0.82" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="682" y="76" width="270" height="270" fill="none" class="axis"/>
+<rect x="688" y="82" width="142" height="32" fill="#ffffff" opacity="0.93" stroke="#cbd5e1" rx="3"/>
+<text x="694" y="95" class="tick" font-weight="700">NES r = 0.282</text>
+<text x="694" y="108" class="tick">全通路同向率 = 88.0%</text>
+<text x="817.0" y="380" text-anchor="middle" class="axis-label">GSE116256 PB_HSPC NES</text>
+<text x="648" y="211.0" text-anchor="middle" class="axis-label" transform="rotate(-90 648 211.0)">GSE30029 芯片 NES (AML)</text>
+<circle cx="375" cy="400" r="4" fill="#059669"/>
+<text x="383" y="404" class="tick">双平台显著同向</text>
+<circle cx="520" cy="400" r="4" fill="#dc2626"/>
+<text x="528" y="404" class="tick">至少单侧显著且反向</text>
+<circle cx="665" cy="400" r="4" fill="#f59e0b"/>
+<text x="673" y="404" class="tick">仅单平台显著</text>
+<circle cx="810" cy="400" r="4" fill="#94a3b8"/>
+<text x="818" y="404" class="tick">均不显著</text>
+</svg>

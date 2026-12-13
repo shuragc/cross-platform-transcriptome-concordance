@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use this codebase, the Human Gene Cross-Platform Reliability Atlas v2, or the interactive Atlas Explorer, please cite this work."
+type: software
+title: "Cross-Platform Transcriptome Concordance Atlas and Diagnostic Framework (RT-qPCR, Microarray, Bulk RNA-seq, and scRNA-seq Pseudo-Bulk)"
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT
+authors:
+  - family-names: Guo
+    given-names: Chao
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+    email: "guochao@zryhyy.org.cn"
+    orcid: "https://orcid.org/0000-0003-3729-4594"
+  - family-names: Gao
+    given-names: Ya-yue
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+  - family-names: Ju
+    given-names: Qian-qian
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+  - family-names: Wang
+    given-names: Min
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+  - family-names: Liu
+    given-names: Zi-xian
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+  - family-names: Huang
+    given-names: Yuan
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+  - family-names: Huang
+    given-names: Li-ling
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+  - family-names: Qiu
+    given-names: Yu
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+  - family-names: Wang
+    given-names: Jing-ya
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+  - family-names: Li
+    given-names: Yang
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+  - family-names: Zhang
+    given-names: Chun-xia
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+  - family-names: Gong
+    given-names: Ming
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+  - family-names: Li
+    given-names: Zhen-ling
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+keywords:
+  - cross-platform concordance
+  - RT-qPCR
+  - microarray
+  - bulk RNA-seq
+  - single-cell pseudo-bulk
+  - CITE-seq
+  - TCGA-LAML
+  - LSC17
+  - myelodysplastic syndromes
+  - reliability atlas
